@@ -9,7 +9,8 @@ repository's code:
 1. **AMYs**: the 15 most recent complete years of NOAA Global Hourly observations, with NSRDB (GOES
    v4) solar radiation in the US; Anchorage and Fairbanks, outside NSRDB's coverage, use PVGIS-ERA5.
    International cities use PVGIS-SARAH3 or PVGIS-ERA5 (NSRDB for Mexico City).
-2. **TMY**: ISO 15927-4 from those AMYs (`tmy/`).
+2. **TMY**: ISO 15927-4 from those AMYs (`tmy/`). The TMYs of the 216 cities with future files are in
+   [`../TMY`](../TMY).
 3. **RMY**: heat waves and cold spells detected with thresholds, GNN and EVT, the peak years' events
    inserted, and monthly means rebalanced within each month and, where a month is full of events,
    in the month before and after (at most 0.5 °C each; `rmy/`).
