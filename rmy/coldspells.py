@@ -28,27 +28,80 @@ from .utils import event_dates, event_spans, list_amys, list_epws, read_epw_raw,
 FIXED_TMIN_C = -7.0
 
 
+# Half-width (days) of the calendar window for the calendar-day percentile.
+CALENDAR_HALF_WINDOW = 2
+
+
 @dataclass(frozen=True)
 class ColdThresholds:
     """Cold-spell thresholds from all AMY years pooled (see cold_thresholds)."""
-    tmin_pct: float          # 'percentile' method: Tmin below this
-    tmin_abs: float          # 'temperature' method: Tmin below this
+    tmin_pct: float          # whole-year Tmin percentile; also the severity reference
+    tmin_abs: float          # legacy 'temperature' method: Tmin below this
+    tmin_cal: tuple = None   # calendar-day Tmin percentile, 365 values (day of year 1-365)
+    season: tuple = ()       # months in which threshold-method cold days count
 
     def describe(self):
+        if self.tmin_cal is not None:
+            return (f'Cold thresholds (all AMY years): Tmin < calendar-day 10th percentile '
+                    f'({min(self.tmin_cal):.1f} to {max(self.tmin_cal):.1f}), +-{CALENDAR_HALF_WINDOW}-day '
+                    f'window, months {list(self.season)}; severity below whole-year '
+                    f'{self.tmin_pct:.1f}')
         return (f'Cold thresholds (all AMY years): percentile Tmin < {self.tmin_pct:.1f}; '
                 f'temperature Tmin < {self.tmin_abs:.1f}')
 
 
-def cold_thresholds(pooled, tmin_q=0.1, fixed_tmin=FIXED_TMIN_C):
+def day_of_year_365(month, day):
+    """Day of year on a 365-day calendar (29 February counts as 28 February)."""
+    month = np.asarray(month, dtype=int)
+    day = np.where((month == 2) & (np.asarray(day, dtype=int) == 29), 28, np.asarray(day, dtype=int))
+    return pd.to_datetime(dict(year=2001, month=month, day=day)).dt.dayofyear.to_numpy()
+
+
+def calendar_quantile(dates, values, q, half=CALENDAR_HALF_WINDOW):
+    """Percentile of `values` for each calendar day, pooling +-`half` days across all years."""
+    d = pd.to_datetime(pd.Series(dates))
+    k = day_of_year_365(d.dt.month, d.dt.day)
+    v = np.asarray(values, dtype=float)
+    out = []
+    for j in range(1, 366):
+        window = [(j - 1 + o) % 365 + 1 for o in range(-half, half + 1)]
+        out.append(float(np.nanquantile(v[np.isin(k, window)], q)))
+    return tuple(out)
+
+
+def cold_season(winter_months):
+    """Months in which cold spells are sought: winter plus one month either side.
+
+    All twelve months where the site has no winter (equatorial sites).
+    """
+    ms = set(winter_months or ())
+    if not ms or len(ms) >= 12:
+        return tuple(range(1, 13))
+    ms |= {(m - 2) % 12 + 1 for m in ms} | {m % 12 + 1 for m in ms}
+    return tuple(sorted(ms))
+
+
+def cold_thresholds(pooled, tmin_q=0.1, fixed_tmin=FIXED_TMIN_C, winter_months=None, calendar=True):
     """Thresholds from the daily Tmin of all AMY years together.
 
-    Mirrors heatwaves.heat_thresholds: the percentile is of all days of all
-    years, and the fixed -7 C is lowered to that percentile where it is
-    colder, so that in cold climates (where -7 C is an ordinary winter night)
-    whole winters do not become one event.
+    Default (calendar=True): a cold day has Tmin below the 10th percentile of
+    Tmin for that calendar day (+-2 days, all years pooled; the ETCCDI CSDI
+    convention), counted only in winter plus one month either side. The bar
+    follows the seasonal cycle, so ordinary deep-winter nights are not events
+    and runs end when the cold anomaly ends. There is no fixed floor.
+
+    The whole-year percentile is kept as the severity reference, so the peak
+    year is still the one with the coldest absolute cold spells.
+
+    calendar=False gives the earlier rule: Tmin below the whole-year 10th
+    percentile or below -7 C (lowered to that percentile where colder), all year.
     """
     tmin_pct = float(pooled['Tmin (oC)'].quantile(tmin_q))
-    return ColdThresholds(tmin_pct, min(fixed_tmin, tmin_pct))
+    if not calendar:
+        return ColdThresholds(tmin_pct, min(fixed_tmin, tmin_pct))
+    return ColdThresholds(tmin_pct, min(fixed_tmin, tmin_pct),
+                          calendar_quantile(pooled['date'], pooled['Tmin (oC)'], tmin_q),
+                          cold_season(winter_months))
 
 
 # === DAILY AGGREGATION ===
@@ -76,11 +129,18 @@ def identify_cold_spells(df, method='ensemble', tmin_thres=FIXED_TMIN_C, max_dur
     sites; see rmy.seasons). With `thresholds` (ColdThresholds from all AMY
     years) its values replace `tmin_thres` and the file's own percentile.
     """
-    if thresholds is not None:
+    if (thresholds is not None and thresholds.tmin_cal is not None
+            and method in ('temperature', 'percentile', 'ensemble')):
+        cal = np.asarray(thresholds.tmin_cal)[day_of_year_365(df['MONTH'], df['DAY']) - 1]
+        condition = (df['Tmin (oC)'] < cal) & df['MONTH'].isin(list(thresholds.season))
+        method = 'calendar'
+    elif thresholds is not None:
         t_abs, t_pct = thresholds.tmin_abs, thresholds.tmin_pct
     else:
         t_abs, t_pct = tmin_thres, df['Tmin (oC)'].quantile(0.1)
-    if method == 'temperature':
+    if method == 'calendar':
+        pass
+    elif method == 'temperature':
         condition = df['Tmin (oC)'] < t_abs
     elif method == 'percentile':
         condition = df['Tmin (oC)'] < t_pct
@@ -344,8 +404,8 @@ def run_full_pipeline_cold(epw_dir, base_dir, output_dir, winter_months=None, us
     if not base_files:
         raise FileNotFoundError("No base EPW file found.")
     base_path = os.path.join(base_dir, base_files[0])
+    plan = season_plan_for_epw(base_path)
     if winter_months is None:
-        plan = season_plan_for_epw(base_path)
         winter_months = plan.cold_months
         print(f" Seasons: {plan.describe()}")
 
@@ -353,7 +413,7 @@ def run_full_pipeline_cold(epw_dir, base_dir, output_dir, winter_months=None, us
     pooled = pooled_daily_cold(list_amys(epw_dir))
     if pooled.empty:
         raise ValueError(f"No usable AMY data in {epw_dir}")
-    thresholds = cold_thresholds(pooled)
+    thresholds = cold_thresholds(pooled, winter_months=plan.winter_months)
     print(thresholds.describe())
     evt = select_pot_threshold(pooled['Tmin (oC)'], pooled['date'], tail='lower')
     print(evt.describe('Tmin') if evt else " EVT: no valid Tmin threshold; EVT skipped.")
