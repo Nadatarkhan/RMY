@@ -31,6 +31,11 @@ FIXED_TMIN_C = -7.0
 # Half-width (days) of the calendar window for the calendar-day percentile.
 CALENDAR_HALF_WINDOW = 2
 
+# Percentile of the calendar-day Tmin threshold. The 15th (rather than ETCCDI's
+# 10th) keeps the anomaly-based rule but lets the RMY carry enough cold: with the
+# 10th, the selected cold spells left the RMY about as cold as the TMY.
+CALENDAR_Q = 0.15
+
 
 @dataclass(frozen=True)
 class ColdThresholds:
@@ -39,10 +44,11 @@ class ColdThresholds:
     tmin_abs: float          # legacy 'temperature' method: Tmin below this
     tmin_cal: tuple = None   # calendar-day Tmin percentile, 365 values (day of year 1-365)
     season: tuple = ()       # months in which threshold-method cold days count
+    cal_q: float = CALENDAR_Q  # percentile of tmin_cal
 
     def describe(self):
         if self.tmin_cal is not None:
-            return (f'Cold thresholds (all AMY years): Tmin < calendar-day 10th percentile '
+            return (f'Cold thresholds (all AMY years): Tmin < calendar-day {self.cal_q * 100:.0f}th percentile '
                     f'({min(self.tmin_cal):.1f} to {max(self.tmin_cal):.1f}), +-{CALENDAR_HALF_WINDOW}-day '
                     f'window, months {list(self.season)}; severity below whole-year '
                     f'{self.tmin_pct:.1f}')
@@ -81,17 +87,20 @@ def cold_season(winter_months):
     return tuple(sorted(ms))
 
 
-def cold_thresholds(pooled, tmin_q=0.1, fixed_tmin=FIXED_TMIN_C, winter_months=None, calendar=True):
+def cold_thresholds(pooled, tmin_q=0.1, fixed_tmin=FIXED_TMIN_C, winter_months=None, calendar=True,
+                    cal_q=CALENDAR_Q):
     """Thresholds from the daily Tmin of all AMY years together.
 
-    Default (calendar=True): a cold day has Tmin below the 10th percentile of
-    Tmin for that calendar day (+-2 days, all years pooled; the ETCCDI CSDI
-    convention), counted only in winter plus one month either side. The bar
-    follows the seasonal cycle, so ordinary deep-winter nights are not events
-    and runs end when the cold anomaly ends. There is no fixed floor.
+    Default (calendar=True): a cold day has Tmin below the `cal_q` (15th)
+    percentile of Tmin for that calendar day (+-2 days, all years pooled; as in
+    the ETCCDI CSDI index, which uses the 10th), counted only in winter plus
+    one month either side. The bar follows the seasonal cycle, so ordinary
+    deep-winter nights are not events and runs end when the cold anomaly ends.
+    There is no fixed floor.
 
-    The whole-year percentile is kept as the severity reference, so the peak
-    year is still the one with the coldest absolute cold spells.
+    The whole-year `tmin_q` (10th) percentile is kept as the severity
+    reference, so the peak year is still the one with the coldest absolute
+    cold spells. cal_q=0.1 gives the stricter ETCCDI threshold.
 
     calendar=False gives the earlier rule: Tmin below the whole-year 10th
     percentile or below -7 C (lowered to that percentile where colder), all year.
@@ -100,8 +109,8 @@ def cold_thresholds(pooled, tmin_q=0.1, fixed_tmin=FIXED_TMIN_C, winter_months=N
     if not calendar:
         return ColdThresholds(tmin_pct, min(fixed_tmin, tmin_pct))
     return ColdThresholds(tmin_pct, min(fixed_tmin, tmin_pct),
-                          calendar_quantile(pooled['date'], pooled['Tmin (oC)'], tmin_q),
-                          cold_season(winter_months))
+                          calendar_quantile(pooled['date'], pooled['Tmin (oC)'], cal_q),
+                          cold_season(winter_months), cal_q=cal_q)
 
 
 # === DAILY AGGREGATION ===
