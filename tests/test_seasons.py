@@ -85,22 +85,20 @@ def test_equatorial_run_brings_monthly_means_back(tmp_path):
     base = read_epw_file(next((tmp_path / 'base').glob('*.epw')))
     rmy = read_epw_file(rmy_path)
     dev = (rmy.groupby('month')['temp_air'].mean() - base.groupby('month')['temp_air'].mean()).abs()
-    # The February 2015 cold spell is inserted in winter; whatever a month
+    # February is almost entirely cold-spell days in 2015 (21 inserted days
+    # plus 23-28 Feb), leaving almost no days to compensate with, so what it
     # cannot take back goes to January and March, each moved by at most
     # SPILL_CAP. The other months are compensated to within 0.25 C; the
     # boundary smoothing applied afterwards can move a month by a few tenths more.
     from rmy.rmy_generation import SPILL_CAP
     assert dev.drop([1, 2, 3]).max() < 0.5, dev.round(2).to_dict()
     assert dev[[1, 3]].max() < SPILL_CAP + 0.5, dev.round(2).to_dict()
-    # The adjacent-month step never moves the annual mean further from the TMY.
-    # (With the calendar-day cold rule the inserted spell is short enough for
-    # February to balance on its own; the spill itself is unit-tested in
-    # test_pipeline.test_month_without_room_spills_only_into_adjacent_months.)
+    # Without the adjacent-month step, the annual mean is further from the TMY.
     no_spill = read_epw_file(run_full_rmy_pipeline(tmp_path / 'EPWs', tmp_path / 'base',
                                                    tmp_path / 'out_no_spill', spill_cap=0))
     gap = abs(rmy['temp_air'].mean() - base['temp_air'].mean())
     gap_no_spill = abs(no_spill['temp_air'].mean() - base['temp_air'].mean())
-    assert gap <= gap_no_spill + 1e-9, (gap, gap_no_spill)
+    assert gap < gap_no_spill - 0.03, (gap, gap_no_spill)
 
 
 def test_long_runs_are_kept_whole():
@@ -112,3 +110,20 @@ def test_long_runs_are_kept_whole():
                        'Tmin (oC)': tmin, 'Wind Speed (m/s)': 3.0})
     events = identify_cold_spells(df, method='temperature')
     assert len(events) == 1 and events.End[0] - events.Start[0] + 1 == 25
+
+
+def test_calendar_rule_is_kept_as_an_option():
+    """The calendar-day cold rule is off by default but still works when switched on."""
+    import numpy as np
+    from rmy.coldspells import cold_thresholds
+    dates = pd.date_range('2001-01-01', '2010-12-31', freq='D')
+    rng = np.random.default_rng(0)
+    tmin = -10 * np.cos(2 * np.pi * (dates.dayofyear - 15) / 365) + rng.normal(0, 3, len(dates))
+    pooled = pd.DataFrame({'date': dates, 'Tmin (oC)': tmin})
+    assert cold_thresholds(pooled).tmin_cal is None
+    cal = cold_thresholds(pooled, winter_months=(12, 1, 2), calendar=True)
+    assert len(cal.tmin_cal) == 365 and cal.season == (1, 2, 3, 11, 12)
+    assert cal.tmin_cal[14] < cal.tmin_cal[195]          # mid-January bar below mid-July bar
+    day = pd.DataFrame({'YEAR': 2005, 'MONTH': 1, 'DAY': [10, 11, 12, 13],
+                        'Tmin (oC)': [cal.tmin_cal[9] - 1] * 4, 'Tmax (oC)': 0.0})
+    assert len(identify_cold_spells(day, thresholds=cal)) == 1

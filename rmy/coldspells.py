@@ -28,6 +28,12 @@ from .utils import event_dates, event_spans, list_amys, list_epws, read_epw_raw,
 FIXED_TMIN_C = -7.0
 
 
+# Cold-spell rule. False (default): Tmin below the whole-year 10th percentile or
+# below -7 C, all year; long cold spells are kept whole. True: the calendar-day
+# rule (Tmin below the 15th percentile for that calendar day, winter plus one month
+# either side), which finds shorter cold anomalies. Set True to switch back to it.
+CALENDAR_RULE = False
+
 # Half-width (days) of the calendar window for the calendar-day percentile.
 CALENDAR_HALF_WINDOW = 2
 
@@ -87,11 +93,15 @@ def cold_season(winter_months):
     return tuple(sorted(ms))
 
 
-def cold_thresholds(pooled, tmin_q=0.1, fixed_tmin=FIXED_TMIN_C, winter_months=None, calendar=True,
+def cold_thresholds(pooled, tmin_q=0.1, fixed_tmin=FIXED_TMIN_C, winter_months=None, calendar=None,
                     cal_q=CALENDAR_Q):
     """Thresholds from the daily Tmin of all AMY years together.
 
-    Default (calendar=True): a cold day has Tmin below the `cal_q` (15th)
+    Default (calendar=False, set by CALENDAR_RULE): a cold day has Tmin below
+    the whole-year `tmin_q` (10th) percentile or below -7 C (lowered to that
+    percentile where colder), all year. Long cold spells stay whole.
+
+    calendar=True: a cold day has Tmin below the `cal_q` (15th)
     percentile of Tmin for that calendar day (+-2 days, all years pooled; as in
     the ETCCDI CSDI index, which uses the 10th), counted only in winter plus
     one month either side. The bar follows the seasonal cycle, so ordinary
@@ -101,10 +111,9 @@ def cold_thresholds(pooled, tmin_q=0.1, fixed_tmin=FIXED_TMIN_C, winter_months=N
     The whole-year `tmin_q` (10th) percentile is kept as the severity
     reference, so the peak year is still the one with the coldest absolute
     cold spells. cal_q=0.1 gives the stricter ETCCDI threshold.
-
-    calendar=False gives the earlier rule: Tmin below the whole-year 10th
-    percentile or below -7 C (lowered to that percentile where colder), all year.
     """
+    if calendar is None:
+        calendar = CALENDAR_RULE
     tmin_pct = float(pooled['Tmin (oC)'].quantile(tmin_q))
     if not calendar:
         return ColdThresholds(tmin_pct, min(fixed_tmin, tmin_pct))

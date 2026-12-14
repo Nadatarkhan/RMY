@@ -1,7 +1,7 @@
 📂 Running full RMY pipeline:
    AMY Folder: /home/user/RMY/data/cities/Dulles_Washington/AMY
    Base Folder: /home/user/RMY/data/cities/Dulles_Washington/TMY
-   Output Folder: out/Dulles_Washington/RMY
+   Output Folder: rev/Dulles_Washington/RMY
 Starting hybrid method on EPWs in /home/user/RMY/data/cities/Dulles_Washington/AMY
 Heat thresholds (all AMY years): percentile Tmin >= 5.0 and Tmax >= 31.7; temperature Tmax >= 31.7; months [6, 7, 8]
 EVT heat index: threshold > 49.43 (quantile 0.990), GPD shape -0.032, scale 2.986, 3.7 exceedance days per year
@@ -54,14 +54,13 @@ Event Stats for Peak Year:
 ✅ Saved all 6 heat wave output CSVs
  Starting cold spell detection on EPWs in /home/user/RMY/data/cities/Dulles_Washington/AMY
  Seasons: Northern Hemisphere (lat +38.98): summer=[6, 7, 8], winter=[12, 1, 2]
-Cold thresholds (all AMY years): Tmin < calendar-day 15th percentile (-11.2 to 18.3), +-2-day window, months [1, 2, 3, 11, 12]; severity below whole-year -3.9
+Cold thresholds (all AMY years): percentile Tmin < -3.9; temperature Tmin < -7.0
 EVT Tmin: threshold < -11.70 (quantile 0.010), GPD shape -0.431, scale 3.529, 3.6 exceedance days per year
  Processing base EPW file: /home/user/RMY/data/cities/Dulles_Washington/TMY/Dulles_Washington_VA_724030_TMYx_2009-2023.epw
  Processing file: /home/user/RMY/data/cities/Dulles_Washington/AMY/Dulles_Washington_72403093738_2009_AMY.epw
  Processing file: /home/user/RMY/data/cities/Dulles_Washington/AMY/Dulles_Washington_72403093738_2010_AMY.epw
  Processing file: /home/user/RMY/data/cities/Dulles_Washington/AMY/Dulles_Washington_72403093738_2011_AMY.epw
  Processing file: /home/user/RMY/data/cities/Dulles_Washington/AMY/Dulles_Washington_72403093738_2012_AMY.epw
- No cold spells detected using any method in /home/user/RMY/data/cities/Dulles_Washington/AMY/Dulles_Washington_72403093738_2012_AMY.epw.
  Processing file: /home/user/RMY/data/cities/Dulles_Washington/AMY/Dulles_Washington_72403093738_2013_AMY.epw
  Processing file: /home/user/RMY/data/cities/Dulles_Washington/AMY/Dulles_Washington_72403093738_2014_AMY.epw
  Processing file: /home/user/RMY/data/cities/Dulles_Washington/AMY/Dulles_Washington_72403093738_2015_AMY.epw
@@ -70,49 +69,50 @@ EVT Tmin: threshold < -11.70 (quantile 0.010), GPD shape -0.431, scale 3.529, 3.
  Processing file: /home/user/RMY/data/cities/Dulles_Washington/AMY/Dulles_Washington_72403093738_2018_AMY.epw
  Processing file: /home/user/RMY/data/cities/Dulles_Washington/AMY/Dulles_Washington_72403093738_2019_AMY.epw
  Processing file: /home/user/RMY/data/cities/Dulles_Washington/AMY/Dulles_Washington_72403093738_2020_AMY.epw
- No cold spells detected using any method in /home/user/RMY/data/cities/Dulles_Washington/AMY/Dulles_Washington_72403093738_2020_AMY.epw.
  Processing file: /home/user/RMY/data/cities/Dulles_Washington/AMY/Dulles_Washington_72403093738_2021_AMY.epw
- No cold spells detected using any method in /home/user/RMY/data/cities/Dulles_Washington/AMY/Dulles_Washington_72403093738_2021_AMY.epw.
  Processing file: /home/user/RMY/data/cities/Dulles_Washington/AMY/Dulles_Washington_72403093738_2022_AMY.epw
  Processing file: /home/user/RMY/data/cities/Dulles_Washington/AMY/Dulles_Washington_72403093738_2023_AMY.epw
+ No cold spells detected using any method in /home/user/RMY/data/cities/Dulles_Washington/AMY/Dulles_Washington_72403093738_2023_AMY.epw.
  Processing file: /home/user/RMY/data/cities/Dulles_Washington/AMY/Dulles_Washington_72403093738_2024_AMY.epw
-Cold-spell peak year 2014; runner-up 2015 scores 15.8% lower
+Cold-spell peak year 2015; runner-up 2014 scores 15.8% lower
 
  Severity scores across all years:
-   - Year 2009: Severity = 50.40
-   - Year 2010: Severity = 87.10
-   - Year 2011: Severity = 43.20
-   - Year 2013: Severity = 18.90
-   - Year 2014: Severity = 176.10
-   - Year 2015: Severity = 148.20
-   - Year 2016: Severity = 37.20
-   - Year 2017: Severity = 63.30
-   - Year 2018: Severity = 70.70
-   - Year 2019: Severity = 65.50
-   - Year 2022: Severity = 43.00
-   - Year 2023: Severity = 0.00
-   - Year 2024: Severity = 9.00
+   - Year 2009: Severity = 141.10
+   - Year 2010: Severity = 141.80
+   - Year 2011: Severity = 86.70
+   - Year 2012: Severity = 16.80
+   - Year 2013: Severity = 67.30
+   - Year 2014: Severity = 223.00
+   - Year 2015: Severity = 264.80
+   - Year 2016: Severity = 131.60
+   - Year 2017: Severity = 79.40
+   - Year 2018: Severity = 108.90
+   - Year 2019: Severity = 110.60
+   - Year 2020: Severity = 28.60
+   - Year 2021: Severity = 4.50
+   - Year 2022: Severity = 78.90
+   - Year 2024: Severity = 47.70
 
  Ensemble method run complete.
- Peak severity year identified: 2014
+ Peak severity year identified: 2015
 
  Event Stats for Peak Year:
-   - cwn: 6.00
-   - cwf: 23.00
-   - cwd: 5.00
-   - cwdm: 3.83
-   - cwaa: -11.56
-   - severity: 176.10
+   - cwn: 8.00
+   - cwf: 45.00
+   - cwd: 11.00
+   - cwdm: 5.62
+   - cwaa: -9.78
+   - severity: 264.80
 
 ✅ Saved all 6 cold spell output CSVs.
 Seasons: Northern Hemisphere (lat +38.98): summer=[6, 7, 8], winter=[12, 1, 2]
 Invalid values in the input EPWs: no problems found.
 Heatwave events integrated. Days replaced: 33
-Coldspell events integrated. Days replaced: 23
+Coldspell events integrated. Days replaced: 45
 Monthly compensation (deviation from base TMY, °C / %RH):
-   - Month  1: -2.18 / -5.9 -> +0.01 / -1.0 (4 days)
-   - Month  2: -0.15 / +0.2 -> -0.15 / +0.2 (0 days)
-   - Month  3: -1.25 / +0.5 -> -0.02 / +0.2 (2 days)
+   - Month  1: -1.01 / +0.6 -> -0.02 / -0.2 (2 days)
+   - Month  2: -0.40 / -1.6 -> -0.06 / -1.1 (1 days)
+   - Month  3: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
    - Month  4: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
    - Month  5: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
    - Month  6: +1.03 / -4.0 -> +0.24 / -1.7 (2 days)
@@ -122,17 +122,17 @@ Monthly compensation (deviation from base TMY, °C / %RH):
    - Month 10: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
    - Month 11: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
    - Month 12: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
-   Annual mean deviation from base TMY after compensation: +0.04 °C
-Wind repair (inserted AMY hours): wind speed 1 h interpolated, 0 h from the TMY; wind direction 96 h interpolated, 14 h from the TMY
-Before smoothing: 27 jumps >8°C/h; largest 30.50°C/h
-After smoothing: 7 jumps >8°C/h; largest 16.20°C/h
-Calm hours given wind direction 0: 919
-Inserted AMY hours preserved: 1728
-Surrounding hours included in smoothing: 368
+   Annual mean deviation from base TMY after compensation: +0.05 °C
+Wind repair (inserted AMY hours): wind speed 2 h interpolated, 0 h from the TMY; wind direction 72 h interpolated, 0 h from the TMY
+Before smoothing: 15 jumps >8°C/h; largest 13.58°C/h
+After smoothing: 6 jumps >8°C/h; largest 9.40°C/h
+Calm hours given wind direction 0: 942
+Inserted AMY hours preserved: 2184
+Surrounding hours included in smoothing: 344
 Fields with more missing hours than the base TMY (written with the EPW missing code):
-   - zenith_luminance: 2808 -> 3552 hours
-Source of the RMY hours: TMY 6664 h, heat_wave 792 h, cold_spell 552 h, compensation 384 h, blend 368 h
-📄 Source year of every hour: out/Dulles_Washington/RMY/Dulles_Washington_VA_724030_RMY_2009-2023.sources.csv
-✅ Final RMY saved to: out/Dulles_Washington/RMY/Dulles_Washington_VA_724030_RMY_2009-2023.epw
+   - zenith_luminance: 2808 -> 3384 hours
+Source of the RMY hours: TMY 6232 h, heat_wave 792 h, cold_spell 1080 h, compensation 312 h, blend 344 h
+📄 Source year of every hour: rev/Dulles_Washington/RMY/Dulles_Washington_VA_724030_RMY_2009-2023.sources.csv
+✅ Final RMY saved to: rev/Dulles_Washington/RMY/Dulles_Washington_VA_724030_RMY_2009-2023.epw
 📂 Heatwave peak AMY: /home/user/RMY/data/cities/Dulles_Washington/AMY/Dulles_Washington_72403093738_2024_AMY.epw
-📂 Cold-spell peak AMY: /home/user/RMY/data/cities/Dulles_Washington/AMY/Dulles_Washington_72403093738_2014_AMY.epw
+📂 Cold-spell peak AMY: /home/user/RMY/data/cities/Dulles_Washington/AMY/Dulles_Washington_72403093738_2015_AMY.epw

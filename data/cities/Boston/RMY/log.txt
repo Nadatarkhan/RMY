@@ -1,7 +1,7 @@
 📂 Running full RMY pipeline:
    AMY Folder: /home/user/RMY/data/cities/Boston/AMY
    Base Folder: /home/user/RMY/data/cities/Boston/TMY
-   Output Folder: out/Boston/RMY
+   Output Folder: rev/Boston/RMY
 Starting hybrid method on EPWs in /home/user/RMY/data/cities/Boston/AMY
 Heat thresholds (all AMY years): percentile Tmin >= 5.0 and Tmax >= 28.9; temperature Tmax >= 30.0; months [6, 7, 8]
 EVT heat index: threshold > 43.67 (quantile 0.990), GPD shape -0.410, scale 5.436, 3.7 exceedance days per year
@@ -56,7 +56,7 @@ Event Stats for Peak Year:
 ✅ Saved all 6 heat wave output CSVs
  Starting cold spell detection on EPWs in /home/user/RMY/data/cities/Boston/AMY
  Seasons: Northern Hemisphere (lat +42.36): summer=[6, 7, 8], winter=[12, 1, 2]
-Cold thresholds (all AMY years): Tmin < calendar-day 15th percentile (-11.3 to 18.8), +-2-day window, months [1, 2, 3, 11, 12]; severity below whole-year -4.4
+Cold thresholds (all AMY years): percentile Tmin < -4.4; temperature Tmin < -7.0
 EVT Tmin: threshold < -12.80 (quantile 0.010), GPD shape -0.150, scale 3.104, 3.6 exceedance days per year
  Processing base EPW file: /home/user/RMY/data/cities/Boston/TMY/Boston_MA_725090_TMYx_2009-2023.epw
  Processing file: /home/user/RMY/data/cities/Boston/AMY/Boston_72509014739_2009_AMY.epw
@@ -75,46 +75,47 @@ EVT Tmin: threshold < -12.80 (quantile 0.010), GPD shape -0.150, scale 3.104, 3.
  Processing file: /home/user/RMY/data/cities/Boston/AMY/Boston_72509014739_2022_AMY.epw
  Processing file: /home/user/RMY/data/cities/Boston/AMY/Boston_72509014739_2023_AMY.epw
  Processing file: /home/user/RMY/data/cities/Boston/AMY/Boston_72509014739_2024_AMY.epw
-Cold-spell peak year 2015; runner-up 2014 scores 36.4% lower
+Cold-spell peak year 2015; runner-up 2014 scores 33.2% lower
 
  Severity scores across all years:
-   - Year 2009: Severity = 84.20
-   - Year 2010: Severity = 7.80
-   - Year 2011: Severity = 50.40
-   - Year 2012: Severity = 0.00
-   - Year 2013: Severity = 49.90
-   - Year 2014: Severity = 103.40
-   - Year 2015: Severity = 162.70
-   - Year 2016: Severity = 60.00
-   - Year 2017: Severity = 95.50
-   - Year 2018: Severity = 56.20
-   - Year 2019: Severity = 60.90
-   - Year 2020: Severity = 0.00
-   - Year 2021: Severity = 27.90
-   - Year 2022: Severity = 35.10
-   - Year 2023: Severity = 38.80
-   - Year 2024: Severity = 18.90
+   - Year 2009: Severity = 164.50
+   - Year 2010: Severity = 82.70
+   - Year 2011: Severity = 126.50
+   - Year 2012: Severity = 35.70
+   - Year 2013: Severity = 116.80
+   - Year 2014: Severity = 226.90
+   - Year 2015: Severity = 339.80
+   - Year 2016: Severity = 118.70
+   - Year 2017: Severity = 151.50
+   - Year 2018: Severity = 93.80
+   - Year 2019: Severity = 118.60
+   - Year 2020: Severity = 20.30
+   - Year 2021: Severity = 69.10
+   - Year 2022: Severity = 159.90
+   - Year 2023: Severity = 49.90
+   - Year 2024: Severity = 40.50
 
  Ensemble method run complete.
  Peak severity year identified: 2015
 
  Event Stats for Peak Year:
-   - cwn: 6.00
-   - cwf: 24.00
-   - cwd: 7.00
-   - cwdm: 4.00
-   - cwaa: -11.18
-   - severity: 162.70
+   - cwn: 7.00
+   - cwf: 54.00
+   - cwd: 28.00
+   - cwdm: 7.71
+   - cwaa: -10.69
+   - severity: 339.80
 
 ✅ Saved all 6 cold spell output CSVs.
 Seasons: Northern Hemisphere (lat +42.36): summer=[6, 7, 8], winter=[12, 1, 2]
 Invalid values in the input EPWs: no problems found.
+Coldspell 25 Jan 2015-21 Feb (28 days) inserted as its most severe 21 days: 01 Feb-21 Feb
 Heatwave events integrated. Days replaced: 30
-Coldspell events integrated. Days replaced: 24
+Coldspell events integrated. Days replaced: 47
 Monthly compensation (deviation from base TMY, °C / %RH):
-   - Month  1: +0.00 / +0.0 -> +0.50 / -0.0 (0 days; adjacent-month target +0.50 °C, 1 more days)
-   - Month  2: -4.84 / +3.5 -> -2.37 / +3.1 (9 days)
-   - Month  3: -2.06 / -2.7 -> +0.33 / -1.4 (4 days; adjacent-month target +0.50 °C, 1 more days)
+   - Month  1: -1.73 / -1.3 -> +0.34 / +1.1 (2 days; adjacent-month target +0.50 °C, 1 more days)
+   - Month  2: -7.18 / +5.2 -> -7.06 / +5.7 (1 days)
+   - Month  3: -2.71 / -3.3 -> +0.32 / -1.0 (7 days; adjacent-month target +0.50 °C, 1 more days)
    - Month  4: -0.00 / +0.0 -> -0.00 / +0.0 (0 days)
    - Month  5: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
    - Month  6: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
@@ -124,19 +125,19 @@ Monthly compensation (deviation from base TMY, °C / %RH):
    - Month 10: -0.00 / +0.0 -> -0.00 / +0.0 (0 days)
    - Month 11: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
    - Month 12: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
-   Annual mean deviation from base TMY after compensation: -0.08 °C
-Wind repair (inserted AMY hours): wind speed 0 h interpolated, 0 h from the TMY; wind direction 9 h interpolated, 0 h from the TMY
-Before smoothing: 17 jumps >8°C/h; largest 23.40°C/h
+   Annual mean deviation from base TMY after compensation: -0.46 °C
+Wind repair (inserted AMY hours): wind speed 0 h interpolated, 0 h from the TMY; wind direction 11 h interpolated, 0 h from the TMY
+Before smoothing: 17 jumps >8°C/h; largest 25.00°C/h
 After smoothing: 1 jumps >8°C/h; largest 8.30°C/h
-Calm hours given wind direction 0: 242
-Inserted AMY hours preserved: 1872
-Surrounding hours included in smoothing: 368
+Calm hours given wind direction 0: 234
+Inserted AMY hours preserved: 2352
+Surrounding hours included in smoothing: 416
 Fields with more missing hours than the base TMY (written with the EPW missing code):
-   - zenith_luminance: 0 -> 1872 hours
-   - total_sky_cover: 0 -> 28 hours
-   - opaque_sky_cover: 0 -> 28 hours
-Source of the RMY hours: TMY 6520 h, heat_wave 720 h, cold_spell 576 h, compensation 576 h, blend 368 h
-📄 Source year of every hour: out/Boston/RMY/Boston_MA_725090_RMY_2009-2023.sources.csv
-✅ Final RMY saved to: out/Boston/RMY/Boston_MA_725090_RMY_2009-2023.epw
+   - zenith_luminance: 0 -> 2352 hours
+   - total_sky_cover: 0 -> 41 hours
+   - opaque_sky_cover: 0 -> 41 hours
+Source of the RMY hours: TMY 5992 h, heat_wave 720 h, cold_spell 1128 h, compensation 504 h, blend 416 h
+📄 Source year of every hour: rev/Boston/RMY/Boston_MA_725090_RMY_2009-2023.sources.csv
+✅ Final RMY saved to: rev/Boston/RMY/Boston_MA_725090_RMY_2009-2023.epw
 📂 Heatwave peak AMY: /home/user/RMY/data/cities/Boston/AMY/Boston_72509014739_2022_AMY.epw
 📂 Cold-spell peak AMY: /home/user/RMY/data/cities/Boston/AMY/Boston_72509014739_2015_AMY.epw

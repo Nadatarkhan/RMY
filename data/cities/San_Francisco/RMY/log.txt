@@ -1,7 +1,7 @@
 📂 Running full RMY pipeline:
    AMY Folder: /home/user/RMY/data/cities/San_Francisco/AMY
    Base Folder: /home/user/RMY/data/cities/San_Francisco/TMY
-   Output Folder: out/San_Francisco/RMY
+   Output Folder: rev/San_Francisco/RMY
 Starting hybrid method on EPWs in /home/user/RMY/data/cities/San_Francisco/AMY
 Heat thresholds (all AMY years): percentile Tmin >= 10.6 and Tmax >= 24.4; temperature Tmax >= 30.0; months [6, 7, 8, 9]
 EVT heat index: threshold > 35.23 (quantile 0.990), GPD shape -0.170, scale 3.485, 3.7 exceedance days per year
@@ -57,9 +57,10 @@ Event Stats for Peak Year:
 ✅ Saved all 6 heat wave output CSVs
  Starting cold spell detection on EPWs in /home/user/RMY/data/cities/San_Francisco/AMY
  Seasons: Northern Hemisphere (lat +37.62): summer=[6, 7, 8], winter=[12, 1, 2]
-Cold thresholds (all AMY years): Tmin < calendar-day 15th percentile (3.9 to 13.3), +-2-day window, months [1, 2, 3, 11, 12]; severity below whole-year 6.7
+Cold thresholds (all AMY years): percentile Tmin < 6.7; temperature Tmin < -7.0
 EVT Tmin: threshold < 3.90 (quantile 0.010), GPD shape -0.458, scale 1.623, 3.0 exceedance days per year
  Processing base EPW file: /home/user/RMY/data/cities/San_Francisco/TMY/San_Francisco_CA_724940_TMYx_2009-2023.epw
+ No cold spells detected using any method in /home/user/RMY/data/cities/San_Francisco/TMY/San_Francisco_CA_724940_TMYx_2009-2023.epw.
  Processing file: /home/user/RMY/data/cities/San_Francisco/AMY/San_Francisco_72494023234_2009_AMY.epw
  Processing file: /home/user/RMY/data/cities/San_Francisco/AMY/San_Francisco_72494023234_2010_AMY.epw
  Processing file: /home/user/RMY/data/cities/San_Francisco/AMY/San_Francisco_72494023234_2011_AMY.epw
@@ -68,54 +69,57 @@ EVT Tmin: threshold < 3.90 (quantile 0.010), GPD shape -0.458, scale 1.623, 3.0 
  Processing file: /home/user/RMY/data/cities/San_Francisco/AMY/San_Francisco_72494023234_2014_AMY.epw
  No cold spells detected using any method in /home/user/RMY/data/cities/San_Francisco/AMY/San_Francisco_72494023234_2014_AMY.epw.
  Processing file: /home/user/RMY/data/cities/San_Francisco/AMY/San_Francisco_72494023234_2015_AMY.epw
- No cold spells detected using any method in /home/user/RMY/data/cities/San_Francisco/AMY/San_Francisco_72494023234_2015_AMY.epw.
  Processing file: /home/user/RMY/data/cities/San_Francisco/AMY/San_Francisco_72494023234_2016_AMY.epw
  Processing file: /home/user/RMY/data/cities/San_Francisco/AMY/San_Francisco_72494023234_2017_AMY.epw
  Processing file: /home/user/RMY/data/cities/San_Francisco/AMY/San_Francisco_72494023234_2018_AMY.epw
  Processing file: /home/user/RMY/data/cities/San_Francisco/AMY/San_Francisco_72494023234_2019_AMY.epw
  Processing file: /home/user/RMY/data/cities/San_Francisco/AMY/San_Francisco_72494023234_2020_AMY.epw
- No cold spells detected using any method in /home/user/RMY/data/cities/San_Francisco/AMY/San_Francisco_72494023234_2020_AMY.epw.
  Processing file: /home/user/RMY/data/cities/San_Francisco/AMY/San_Francisco_72494023234_2021_AMY.epw
- No cold spells detected using any method in /home/user/RMY/data/cities/San_Francisco/AMY/San_Francisco_72494023234_2021_AMY.epw.
  Processing file: /home/user/RMY/data/cities/San_Francisco/AMY/San_Francisco_72494023234_2022_AMY.epw
  Processing file: /home/user/RMY/data/cities/San_Francisco/AMY/San_Francisco_72494023234_2023_AMY.epw
  Processing file: /home/user/RMY/data/cities/San_Francisco/AMY/San_Francisco_72494023234_2024_AMY.epw
  No cold spells detected using any method in /home/user/RMY/data/cities/San_Francisco/AMY/San_Francisco_72494023234_2024_AMY.epw.
-Cold-spell peak year 2013; runner-up 2011 scores 10.4% lower
+Cold-spell peak year 2011; runner-up 2013 scores 3.8% lower  <- close: both years are plausible peaks
 
  Severity scores across all years:
-   - Year 2009: Severity = 29.40
+   - Year 2009: Severity = 41.40
    - Year 2010: Severity = 20.00
-   - Year 2011: Severity = 62.10
-   - Year 2012: Severity = 28.10
-   - Year 2013: Severity = 69.30
-   - Year 2016: Severity = 9.60
-   - Year 2017: Severity = 6.50
-   - Year 2018: Severity = 5.10
-   - Year 2019: Severity = 17.10
-   - Year 2022: Severity = 18.30
-   - Year 2023: Severity = 11.10
+   - Year 2011: Severity = 93.20
+   - Year 2012: Severity = 32.60
+   - Year 2013: Severity = 89.70
+   - Year 2015: Severity = 42.60
+   - Year 2016: Severity = 22.60
+   - Year 2017: Severity = 15.90
+   - Year 2018: Severity = 16.50
+   - Year 2019: Severity = 28.40
+   - Year 2020: Severity = 7.40
+   - Year 2021: Severity = 3.30
+   - Year 2022: Severity = 28.90
+   - Year 2023: Severity = 22.30
 
  Ensemble method run complete.
- Peak severity year identified: 2013
+ Peak severity year identified: 2011
 
  Event Stats for Peak Year:
-   - cwn: 3.00
-   - cwf: 25.00
-   - cwd: 11.00
-   - cwdm: 8.33
-   - cwaa: 3.93
-   - severity: 69.30
+   - cwn: 7.00
+   - cwf: 39.00
+   - cwd: 8.00
+   - cwdm: 5.57
+   - cwaa: 4.31
+   - severity: 93.20
 
+ Skipped empty file: rev/San_Francisco/RMY/coldspells/coldspells_events_base.csv
+ Skipped empty file: rev/San_Francisco/RMY/coldspells/coldspells_stats_base.csv
 ✅ Saved all 6 cold spell output CSVs.
 Seasons: Northern Hemisphere (lat +37.62): summer=[6, 7, 8], winter=[12, 1, 2]
 Invalid values in the input EPWs: no problems found.
+WARNING: missing events CSV: rev/San_Francisco/RMY/coldspells/coldspells_events_base.csv
 Heatwave events integrated. Days replaced: 16
-Coldspell events integrated. Days replaced: 25
+Coldspell events integrated. Days replaced: 39
 Monthly compensation (deviation from base TMY, °C / %RH):
-   - Month  1: -1.60 / -1.6 -> -0.19 / -1.6 (7 days)
-   - Month  2: -0.46 / -0.7 -> -0.23 / -0.1 (1 days)
-   - Month  3: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
+   - Month  1: -0.89 / -1.1 -> -0.17 / -0.8 (3 days)
+   - Month  2: -1.81 / +1.6 -> -0.22 / -0.1 (7 days)
+   - Month  3: -0.09 / -0.3 -> -0.09 / -0.3 (0 days)
    - Month  4: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
    - Month  5: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
    - Month  6: +0.46 / -0.8 -> +0.12 / -0.2 (1 days)
@@ -124,20 +128,20 @@ Monthly compensation (deviation from base TMY, °C / %RH):
    - Month  9: +1.11 / -2.1 -> +0.11 / -0.3 (6 days)
    - Month 10: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
    - Month 11: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
-   - Month 12: -1.61 / -6.2 -> -0.16 / -1.9 (6 days)
-   Annual mean deviation from base TMY after compensation: -0.02 °C
-Wind repair (inserted AMY hours): wind speed 0 h interpolated, 0 h from the TMY; wind direction 7 h interpolated, 0 h from the TMY
-Before smoothing: 4 jumps >8°C/h; largest 9.40°C/h
+   - Month 12: -1.61 / -5.3 -> -0.22 / -1.0 (7 days)
+   Annual mean deviation from base TMY after compensation: -0.03 °C
+Wind repair (inserted AMY hours): wind speed 1 h interpolated, 0 h from the TMY; wind direction 11 h interpolated, 0 h from the TMY
+Before smoothing: 3 jumps >8°C/h; largest 8.90°C/h
 After smoothing: 1 jumps >8°C/h; largest 8.30°C/h
-Calm hours given wind direction 0: 655
-Inserted AMY hours preserved: 1584
-Surrounding hours included in smoothing: 296
+Calm hours given wind direction 0: 608
+Inserted AMY hours preserved: 1992
+Surrounding hours included in smoothing: 320
 Fields with more missing hours than the base TMY (written with the EPW missing code):
-   - zenith_luminance: 0 -> 1584 hours
-   - total_sky_cover: 0 -> 2 hours
-   - opaque_sky_cover: 0 -> 2 hours
-Source of the RMY hours: TMY 6880 h, heat_wave 384 h, cold_spell 600 h, compensation 600 h, blend 296 h
-📄 Source year of every hour: out/San_Francisco/RMY/San_Francisco_CA_724940_RMY_2009-2023.sources.csv
-✅ Final RMY saved to: out/San_Francisco/RMY/San_Francisco_CA_724940_RMY_2009-2023.epw
+   - zenith_luminance: 0 -> 1992 hours
+   - total_sky_cover: 0 -> 35 hours
+   - opaque_sky_cover: 0 -> 35 hours
+Source of the RMY hours: TMY 6448 h, heat_wave 384 h, cold_spell 936 h, compensation 672 h, blend 320 h
+📄 Source year of every hour: rev/San_Francisco/RMY/San_Francisco_CA_724940_RMY_2009-2023.sources.csv
+✅ Final RMY saved to: rev/San_Francisco/RMY/San_Francisco_CA_724940_RMY_2009-2023.epw
 📂 Heatwave peak AMY: /home/user/RMY/data/cities/San_Francisco/AMY/San_Francisco_72494023234_2020_AMY.epw
-📂 Cold-spell peak AMY: /home/user/RMY/data/cities/San_Francisco/AMY/San_Francisco_72494023234_2013_AMY.epw
+📂 Cold-spell peak AMY: /home/user/RMY/data/cities/San_Francisco/AMY/San_Francisco_72494023234_2011_AMY.epw
