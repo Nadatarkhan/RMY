@@ -1,27 +1,27 @@
 📂 Running full RMY pipeline:
-   AMY Folder: data/cities/Chicago/AMY
-   Base Folder: data/cities/Chicago/TMY
-   Output Folder: data/cities/Chicago/RMY
-Starting hybrid method on EPWs in data/cities/Chicago/AMY
+   AMY Folder: /home/user/RMY/data/cities/Chicago/AMY
+   Base Folder: /home/user/RMY/data/cities/Chicago/TMY
+   Output Folder: out/Chicago/RMY
+Starting hybrid method on EPWs in /home/user/RMY/data/cities/Chicago/AMY
 Heat thresholds (all AMY years): percentile Tmin >= 3.3 and Tmax >= 30.0; temperature Tmax >= 30.0; months [6, 7, 8]
 EVT heat index: threshold > 43.61 (quantile 0.990), GPD shape -0.035, scale 4.028, 3.7 exceedance days per year
 GNN: 5844 days from 16 files; loss 7.189 -> 0.210; 231 anomalous days (138 hot, 100 cold)
-Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2009_AMY.epw
-Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2010_AMY.epw
-Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2011_AMY.epw
-Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2012_AMY.epw
-Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2013_AMY.epw
-Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2014_AMY.epw
-Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2015_AMY.epw
-Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2016_AMY.epw
-Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2017_AMY.epw
-Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2018_AMY.epw
-Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2019_AMY.epw
-Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2020_AMY.epw
-Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2021_AMY.epw
-Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2022_AMY.epw
-Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2023_AMY.epw
-Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2024_AMY.epw
+Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2009_AMY.epw
+Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2010_AMY.epw
+Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2011_AMY.epw
+Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2012_AMY.epw
+Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2013_AMY.epw
+Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2014_AMY.epw
+Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2015_AMY.epw
+Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2016_AMY.epw
+Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2017_AMY.epw
+Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2018_AMY.epw
+Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2019_AMY.epw
+Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2020_AMY.epw
+Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2021_AMY.epw
+Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2022_AMY.epw
+Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2023_AMY.epw
+Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2024_AMY.epw
 
 📈 Severity scores across all years:
    - Year 2009: Severity = 14.20
@@ -53,67 +53,67 @@ Event Stats for Peak Year:
    - severity: 145.60
 
 ✅ Saved all 6 heat wave output CSVs
- Starting cold spell detection on EPWs in data/cities/Chicago/AMY
+ Starting cold spell detection on EPWs in /home/user/RMY/data/cities/Chicago/AMY
  Seasons: Northern Hemisphere (lat +41.96): summer=[6, 7, 8], winter=[12, 1, 2]
-Cold thresholds (all AMY years): percentile Tmin < -7.6; temperature Tmin < -7.6
+Cold thresholds (all AMY years): Tmin < calendar-day 15th percentile (-17.9 to 17.7), +-2-day window, months [1, 2, 3, 11, 12]; severity below whole-year -7.6
 EVT Tmin: threshold < -18.90 (quantile 0.010), GPD shape -0.152, scale 3.335, 3.1 exceedance days per year
- Processing base EPW file: data/cities/Chicago/TMY/Chicago_IL_725300_TMYx_2009-2023.epw
- Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2009_AMY.epw
- Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2010_AMY.epw
- Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2011_AMY.epw
- Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2012_AMY.epw
- Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2013_AMY.epw
- Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2014_AMY.epw
- Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2015_AMY.epw
- Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2016_AMY.epw
- Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2017_AMY.epw
- Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2018_AMY.epw
- Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2019_AMY.epw
- Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2020_AMY.epw
- Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2021_AMY.epw
- Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2022_AMY.epw
- Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2023_AMY.epw
- Processing file: data/cities/Chicago/AMY/Chicago_72530094846_2024_AMY.epw
-Cold-spell peak year 2014; runner-up 2015 scores 23.2% lower
+ Processing base EPW file: /home/user/RMY/data/cities/Chicago/TMY/Chicago_IL_725300_TMYx_2009-2023.epw
+ Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2009_AMY.epw
+ Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2010_AMY.epw
+ Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2011_AMY.epw
+ Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2012_AMY.epw
+ No cold spells detected using any method in /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2012_AMY.epw.
+ Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2013_AMY.epw
+ Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2014_AMY.epw
+ Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2015_AMY.epw
+ Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2016_AMY.epw
+ Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2017_AMY.epw
+ Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2018_AMY.epw
+ Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2019_AMY.epw
+ Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2020_AMY.epw
+ No cold spells detected using any method in /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2020_AMY.epw.
+ Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2021_AMY.epw
+ Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2022_AMY.epw
+ Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2023_AMY.epw
+ Processing file: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2024_AMY.epw
+Cold-spell peak year 2014; runner-up 2015 scores 14.8% lower
 
  Severity scores across all years:
-   - Year 2009: Severity = 273.88
-   - Year 2010: Severity = 186.30
-   - Year 2011: Severity = 143.52
-   - Year 2012: Severity = 40.84
-   - Year 2013: Severity = 213.32
-   - Year 2014: Severity = 413.04
-   - Year 2015: Severity = 317.22
-   - Year 2016: Severity = 188.94
-   - Year 2017: Severity = 121.98
-   - Year 2018: Severity = 163.32
-   - Year 2019: Severity = 239.24
-   - Year 2020: Severity = 58.86
-   - Year 2021: Severity = 137.50
-   - Year 2022: Severity = 211.70
-   - Year 2023: Severity = 42.56
-   - Year 2024: Severity = 123.22
+   - Year 2009: Severity = 138.18
+   - Year 2010: Severity = 87.52
+   - Year 2011: Severity = 33.84
+   - Year 2013: Severity = 42.32
+   - Year 2014: Severity = 274.56
+   - Year 2015: Severity = 233.84
+   - Year 2016: Severity = 142.60
+   - Year 2017: Severity = 68.46
+   - Year 2018: Severity = 31.44
+   - Year 2019: Severity = 163.16
+   - Year 2021: Severity = 79.64
+   - Year 2022: Severity = 67.34
+   - Year 2023: Severity = 19.68
+   - Year 2024: Severity = 75.56
 
  Ensemble method run complete.
  Peak severity year identified: 2014
 
  Event Stats for Peak Year:
-   - cwn: 6.00
-   - cwf: 53.00
-   - cwd: 15.00
-   - cwdm: 8.83
-   - cwaa: -15.41
-   - severity: 413.04
+   - cwn: 8.00
+   - cwf: 40.00
+   - cwd: 9.00
+   - cwdm: 5.00
+   - cwaa: -14.41
+   - severity: 274.56
 
 ✅ Saved all 6 cold spell output CSVs.
 Seasons: Northern Hemisphere (lat +41.96): summer=[6, 7, 8], winter=[12, 1, 2]
 Invalid values in the input EPWs: no problems found.
 Heatwave events integrated. Days replaced: 40
-Coldspell events integrated. Days replaced: 53
+Coldspell events integrated. Days replaced: 40
 Monthly compensation (deviation from base TMY, °C / %RH):
-   - Month  1: -5.80 / -4.8 -> -2.45 / -2.7 (9 days; adjacent-month target +0.50 °C, 0 more days)
-   - Month  2: -4.57 / -9.2 -> -2.92 / -8.9 (4 days; adjacent-month target +0.50 °C, 0 more days)
-   - Month  3: -1.65 / -0.3 -> +0.49 / -0.0 (2 days; adjacent-month target +0.50 °C, 1 more days)
+   - Month  1: -5.56 / -4.7 -> -0.24 / -0.7 (9 days)
+   - Month  2: -2.33 / -6.5 -> -0.05 / -2.0 (5 days)
+   - Month  3: -3.10 / -4.1 -> +0.02 / -1.4 (5 days)
    - Month  4: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
    - Month  5: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
    - Month  6: +1.66 / -12.2 -> -0.05 / -5.1 (11 days; adjacent-month target -0.33 °C, 0 more days)
@@ -121,21 +121,21 @@ Monthly compensation (deviation from base TMY, °C / %RH):
    - Month  8: +0.91 / -1.4 -> -0.25 / -0.7 (2 days; adjacent-month target -0.33 °C, 1 more days)
    - Month  9: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
    - Month 10: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
-   - Month 11: -1.14 / +0.1 -> -0.00 / -0.1 (2 days)
-   - Month 12: -0.00 / +0.0 -> +0.49 / -0.1 (0 days; adjacent-month target +0.50 °C, 1 more days)
-   Annual mean deviation from base TMY after compensation: -0.32 °C
-Wind repair (inserted AMY hours): wind speed 1 h interpolated, 0 h from the TMY; wind direction 24 h interpolated, 0 h from the TMY
-Before smoothing: 27 jumps >8°C/h; largest 27.80°C/h
+   - Month 11: -1.31 / +0.4 -> -0.14 / -0.1 (2 days)
+   - Month 12: -0.00 / +0.0 -> -0.00 / +0.0 (0 days)
+   Annual mean deviation from base TMY after compensation: -0.00 °C
+Wind repair (inserted AMY hours): wind speed 0 h interpolated, 0 h from the TMY; wind direction 24 h interpolated, 0 h from the TMY
+Before smoothing: 33 jumps >8°C/h; largest 27.80°C/h
 After smoothing: 3 jumps >8°C/h; largest 10.40°C/h
-Calm hours given wind direction 0: 324
-Inserted AMY hours preserved: 3312
-Surrounding hours included in smoothing: 328
+Calm hours given wind direction 0: 329
+Inserted AMY hours preserved: 3048
+Surrounding hours included in smoothing: 424
 Fields with more missing hours than the base TMY (written with the EPW missing code):
-   - zenith_luminance: 0 -> 3312 hours
-   - total_sky_cover: 0 -> 23 hours
-   - opaque_sky_cover: 0 -> 23 hours
-Source of the RMY hours: TMY 5120 h, heat_wave 960 h, cold_spell 1272 h, compensation 1080 h, blend 328 h
-📄 Source year of every hour: data/cities/Chicago/RMY/Chicago_IL_725300_RMY_2009-2023.sources.csv
-✅ Final RMY saved to: data/cities/Chicago/RMY/Chicago_IL_725300_RMY_2009-2023.epw
-📂 Heatwave peak AMY: data/cities/Chicago/AMY/Chicago_72530094846_2012_AMY.epw
-📂 Cold-spell peak AMY: data/cities/Chicago/AMY/Chicago_72530094846_2014_AMY.epw
+   - zenith_luminance: 0 -> 3048 hours
+   - total_sky_cover: 0 -> 14 hours
+   - opaque_sky_cover: 0 -> 14 hours
+Source of the RMY hours: TMY 5288 h, heat_wave 960 h, cold_spell 960 h, compensation 1128 h, blend 424 h
+📄 Source year of every hour: out/Chicago/RMY/Chicago_IL_725300_RMY_2009-2023.sources.csv
+✅ Final RMY saved to: out/Chicago/RMY/Chicago_IL_725300_RMY_2009-2023.epw
+📂 Heatwave peak AMY: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2012_AMY.epw
+📂 Cold-spell peak AMY: /home/user/RMY/data/cities/Chicago/AMY/Chicago_72530094846_2014_AMY.epw
