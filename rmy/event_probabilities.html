@@ -181,9 +181,11 @@ function drawC(){
   document.getElementById('pC').innerHTML = `Bars: observed share of the ${r.Y} years. Line: Poisson with ${fmt(r.lam)} events a year. Chance of a year with none: <b>${pct(Math.exp(-r.lam))}</b>.`;
 }
 
+// Number of years in which at least one event starts in half-month bin b (so the share is at most 100%).
+const yearsStarting=(r,b)=>new Set(r.events.filter(e=>e.half===b).map(e=>e.year)).size;
 function drawD(){
   const r=rec(), c=COL[S.kind];
-  const bins=[...Array(24).keys()], cnt=bins.map(b=>r.events.filter(e=>e.half===b).length);
+  const bins=[...Array(24).keys()], cnt=bins.map(b=>yearsStarting(r,b));
   const theta=bins.map(b=>b*15+7.5), lab=bins.map(b=>`${b%2?'16':'1'}–${b%2?'end':'15'} ${MON[Math.floor(b/2)]}`);
   const pk=cnt.indexOf(Math.max(...cnt)), rAng=(pk*15+7.5+180)%360;
   const tr=[{type:'barpolar', r:cnt.map(n=>100*n/r.Y), theta, width:bins.map(()=>14), marker:{color:c.dot, line:{color:'#fff',width:1.5}}, customdata:lab, hovertemplate:'%{customdata}: an event starts here in %{r:.0f}% of years<extra></extra>'},
@@ -221,7 +223,7 @@ function highlight(ids){
   const obs = k => 100*r.per_year.filter(n=>n===k).length/r.per_year.length;
   Plotly.restyle('C', {x:[ks], y:[ks.map(obs)]}, [2]);
   const hs=[...new Set(ev.map(e=>e.half))];
-  Plotly.restyle('D', {r:[hs.map(b=>100*r.events.filter(e=>e.half===b).length/r.Y)], theta:[hs.map(b=>b*15+7.5)], width:[hs.map(()=>14)]}, [1]);
+  Plotly.restyle('D', {r:[hs.map(b=>100*yearsStarting(r,b)/r.Y)], theta:[hs.map(b=>b*15+7.5)], width:[hs.map(()=>14)]}, [1]);
 }
 function pin(kind, id){
   const same = kind===S.kind && S.sel===id;          // clicking the pinned event again clears it

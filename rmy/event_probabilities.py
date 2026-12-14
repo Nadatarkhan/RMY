@@ -22,6 +22,7 @@ Usage (after the RMY pipeline):
     event_probability_explorer(RMY_DIR)          # shows it in the notebook, writes event_probabilities.html
 """
 import html
+import os
 import json
 import re
 import warnings
@@ -257,9 +258,35 @@ def event_probability_explorer(rmy_dir, output_path=None, show=True, amy_dir=Non
     if show:
         try:
             from IPython.display import HTML, display
+            display(HTML(file_link_html(out)))
             # an iframe keeps the page's styles and scripts out of the notebook's own page
             display(HTML(f'<iframe srcdoc="{html.escape(page, quote=True)}" '
                          f'style="width:100%;height:{height}px;border:0"></iframe>'))
         except ImportError:
             pass
     return out
+
+
+def file_link_html(path):
+    """A notebook line with a link to the saved page.
+
+    In Colab, files on the runtime have no web address, so the link downloads the page through
+    a Colab callback; elsewhere (Jupyter) it links to the file relative to the notebook.
+    """
+    path = Path(path).resolve()
+    where = html.escape(str(path))
+    style = 'font:14px/1.4 system-ui,sans-serif;margin:6px 0 10px'
+    try:
+        from google.colab import files, output
+    except ImportError:
+        try:
+            href = html.escape(os.path.relpath(path).replace(os.sep, '/'), quote=True)
+        except ValueError:  # another drive on Windows
+            href = html.escape(path.as_uri(), quote=True)
+        return (f'<div style="{style}">Saved: <a href="{href}" target="_blank">{html.escape(path.name)}</a> '
+                f'({where}), opens in any browser.</div>')
+    key = 'rmy_download_' + re.sub(r'\W', '_', str(path))
+    output.register_callback(key, lambda: files.download(str(path)))
+    return (f'<div style="{style}">Saved: <a href="#" onclick="google.colab.kernel.invokeFunction('
+            f"'{key}', [], {{}}); return false;\">Download {html.escape(path.name)}</a> "
+            f'({where}; also in the zip of section 6), opens in any browser.</div>')
