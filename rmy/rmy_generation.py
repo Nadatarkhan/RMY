@@ -29,8 +29,10 @@ from .validation import audit_epws, print_report
 TRANSITION_HOURS = 8
 # Longest event inserted into the RMY, in days. Detection keeps events at
 # their full length; a longer event is inserted as its most severe window
-# (see clip_events_to_window). None inserts events whole.
-MAX_INSERT_DAYS = 21
+# (see clip_events_to_window). None inserts events whole. 30 days keeps a month
+# of persistent heat or cold (e.g. for pipe freezing) while the rest of the year
+# can still be balanced against the TMY.
+MAX_INSERT_DAYS = 30
 # Largest change in a neighboring month's mean temperature (degrees C) used to
 # take back what a month full of event days cannot (see compensate_monthly).
 SPILL_CAP = 0.5
@@ -522,7 +524,7 @@ def construct_final_rmy(base_epw_path, epw_dir, hot_dir, cold_dir, output_path,
         `run_full_pipeline_cold`.
     output_path : where to write the RMY EPW.
     transition_hours : width of the blend around each inserted block.
-    max_insert_days : longest event inserted, in days (default 21). A longer
+    max_insert_days : longest event inserted, in days (default 30). A longer
         event is inserted as its most severe window; None inserts it whole.
     spill_cap : largest temperature change (degrees C) asked of the month
         before and the month after, when a month cannot be rebalanced within

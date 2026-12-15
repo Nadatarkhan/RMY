@@ -1,7 +1,7 @@
 📂 Running full RMY pipeline:
    AMY Folder: /home/user/RMY/data/cities/Las_Vegas/AMY
    Base Folder: /home/user/RMY/data/cities/Las_Vegas/TMY
-   Output Folder: rev/Las_Vegas/RMY
+   Output Folder: new30/Las_Vegas/RMY
 Starting hybrid method on EPWs in /home/user/RMY/data/cities/Las_Vegas/AMY
 Heat thresholds (all AMY years): percentile Tmin >= 0.0 and Tmax >= 29.4; temperature Tmax >= 30.0; months [6, 7, 8]
 EVT heat index: threshold > 33.17 (quantile 0.990), GPD shape +0.073, scale 1.142, 3.7 exceedance days per year
@@ -75,45 +75,45 @@ EVT Tmin: threshold < -15.60 (quantile 0.010), GPD shape -0.070, scale 3.527, 3.
  Processing file: /home/user/RMY/data/cities/Las_Vegas/AMY/Las_Vegas_72367723054_2022_AMY.epw
  Processing file: /home/user/RMY/data/cities/Las_Vegas/AMY/Las_Vegas_72367723054_2023_AMY.epw
  Processing file: /home/user/RMY/data/cities/Las_Vegas/AMY/Las_Vegas_72367723054_2024_AMY.epw
-Cold-spell peak year 2011; runner-up 2022 scores 20.3% lower
+Cold-spell peak year 2011; runner-up 2013 scores 35.6% lower
 
  Severity scores across all years:
-   - Year 2009: Severity = 81.40
-   - Year 2010: Severity = 4.50
-   - Year 2011: Severity = 215.80
-   - Year 2012: Severity = 25.20
-   - Year 2013: Severity = 159.70
-   - Year 2014: Severity = 126.40
-   - Year 2015: Severity = 89.10
-   - Year 2016: Severity = 88.40
+   - Year 2009: Severity = 87.60
+   - Year 2010: Severity = 16.90
+   - Year 2011: Severity = 230.60
+   - Year 2012: Severity = 39.70
+   - Year 2013: Severity = 148.40
+   - Year 2014: Severity = 114.50
+   - Year 2015: Severity = 82.70
+   - Year 2016: Severity = 84.00
    - Year 2017: Severity = 47.10
-   - Year 2018: Severity = 87.40
-   - Year 2019: Severity = 93.50
-   - Year 2020: Severity = 33.90
-   - Year 2021: Severity = 71.20
-   - Year 2022: Severity = 172.10
-   - Year 2023: Severity = 70.50
-   - Year 2024: Severity = 36.60
+   - Year 2018: Severity = 68.00
+   - Year 2019: Severity = 101.10
+   - Year 2020: Severity = 32.90
+   - Year 2021: Severity = 60.00
+   - Year 2022: Severity = 145.60
+   - Year 2023: Severity = 68.90
+   - Year 2024: Severity = 40.50
 
  Ensemble method run complete.
  Peak severity year identified: 2011
 
  Event Stats for Peak Year:
-   - cwn: 7.00
-   - cwf: 30.00
-   - cwd: 7.00
-   - cwdm: 4.29
-   - cwaa: -14.99
-   - severity: 215.80
+   - cwn: 6.00
+   - cwf: 37.00
+   - cwd: 13.00
+   - cwdm: 6.17
+   - cwaa: -14.03
+   - severity: 230.60
 
 ✅ Saved all 6 cold spell output CSVs.
 Seasons: Northern Hemisphere (lat +35.65): summer=[6, 7, 8], winter=[12, 1, 2]
 Invalid values in the input EPWs: no problems found.
 Heatwave events integrated. Days replaced: 56
-Coldspell events integrated. Days replaced: 30
+Coldspell events integrated. Days replaced: 37
 Monthly compensation (deviation from base TMY, °C / %RH):
-   - Month  1: -1.11 / +0.6 -> -0.25 / -1.2 (2 days)
-   - Month  2: -5.27 / +6.9 -> -0.12 / -0.7 (13 days)
+   - Month  1: -1.71 / -0.8 -> -0.20 / -1.5 (5 days)
+   - Month  2: -5.59 / +8.1 -> -0.17 / -0.9 (15 days)
    - Month  3: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
    - Month  4: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
    - Month  5: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
@@ -123,20 +123,20 @@ Monthly compensation (deviation from base TMY, °C / %RH):
    - Month  9: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
    - Month 10: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
    - Month 11: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
-   - Month 12: -3.66 / +4.4 -> -0.12 / -1.5 (8 days)
+   - Month 12: -4.09 / +4.4 -> -0.17 / -0.7 (10 days)
    Annual mean deviation from base TMY after compensation: +0.04 °C
-Wind repair (inserted AMY hours): wind speed 37 h interpolated, 11 h from the TMY; wind direction 119 h interpolated, 15 h from the TMY
-Before smoothing: 46 jumps >8°C/h; largest 15.50°C/h
+Wind repair (inserted AMY hours): wind speed 38 h interpolated, 11 h from the TMY; wind direction 132 h interpolated, 15 h from the TMY
+Before smoothing: 44 jumps >8°C/h; largest 15.50°C/h
 After smoothing: 32 jumps >8°C/h; largest 11.00°C/h
-Calm hours given wind direction 0: 283
-Inserted AMY hours preserved: 3120
-Surrounding hours included in smoothing: 264
+Calm hours given wind direction 0: 269
+Inserted AMY hours preserved: 3456
+Surrounding hours included in smoothing: 240
 Fields with more missing hours than the base TMY (written with the EPW missing code):
-   - zenith_luminance: 0 -> 3120 hours
-   - total_sky_cover: 0 -> 21 hours
-   - opaque_sky_cover: 0 -> 21 hours
-Source of the RMY hours: TMY 5376 h, heat_wave 1344 h, cold_spell 720 h, compensation 1056 h, blend 264 h
-📄 Source year of every hour: rev/Las_Vegas/RMY/Las_Vegas_NM_723677_RMY_2009-2023.sources.csv
-✅ Final RMY saved to: rev/Las_Vegas/RMY/Las_Vegas_NM_723677_RMY_2009-2023.epw
+   - zenith_luminance: 0 -> 3456 hours
+   - total_sky_cover: 0 -> 31 hours
+   - opaque_sky_cover: 0 -> 31 hours
+Source of the RMY hours: TMY 5064 h, heat_wave 1344 h, cold_spell 888 h, compensation 1224 h, blend 240 h
+📄 Source year of every hour: new30/Las_Vegas/RMY/Las_Vegas_NM_723677_RMY_2009-2023.sources.csv
+✅ Final RMY saved to: new30/Las_Vegas/RMY/Las_Vegas_NM_723677_RMY_2009-2023.epw
 📂 Heatwave peak AMY: /home/user/RMY/data/cities/Las_Vegas/AMY/Las_Vegas_72367723054_2023_AMY.epw
 📂 Cold-spell peak AMY: /home/user/RMY/data/cities/Las_Vegas/AMY/Las_Vegas_72367723054_2011_AMY.epw

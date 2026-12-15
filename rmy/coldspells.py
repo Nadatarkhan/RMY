@@ -34,6 +34,11 @@ FIXED_TMIN_C = -7.0
 # either side), which finds shorter cold anomalies. Set True to switch back to it.
 CALENDAR_RULE = False
 
+# Mild days a cold run may continue through (whole-year rule): a gap of up to this
+# many days between cold days, with cold on both sides, is part of the cold spell,
+# so a month of persistent cold with a brief thaw is one event. 0 turns it off.
+BRIDGE_DAYS = 2
+
 # Half-width (days) of the calendar window for the calendar-day percentile.
 CALENDAR_HALF_WINDOW = 2
 
@@ -137,8 +142,13 @@ def calculate_daily_tmin_tmax_cold(epw_data):
 
 # === DETECTION METHOD ===
 def identify_cold_spells(df, method='ensemble', tmin_thres=FIXED_TMIN_C, max_duration=None,
-                         winter_months=(12, 1, 2), gnn_flags=None, thresholds=None):
+                         winter_months=(12, 1, 2), gnn_flags=None, thresholds=None,
+                         bridge_days=BRIDGE_DAYS):
     """Flag cold-spell runs of at least 3 days.
+
+    For the threshold methods ('temperature', 'percentile', 'ensemble') under
+    the whole-year rule, mild gaps of up to `bridge_days` days with cold days on
+    both sides are part of the run (see BRIDGE_DAYS).
 
     Methods: 'temperature' (Tmin below `tmin_thres`), 'percentile' (Tmin
     below the file's 10th percentile), 'ensemble' (either), and 'gnn' (days
@@ -171,6 +181,9 @@ def identify_cold_spells(df, method='ensemble', tmin_thres=FIXED_TMIN_C, max_dur
     else:
         raise ValueError("Invalid method")
 
+    if bridge_days and method in ('temperature', 'percentile', 'ensemble'):
+        condition = bridge_gaps(condition, bridge_days)
+
     spells = []
     grouped = condition.groupby((condition != condition.shift()).cumsum()).cumsum()
     for start in grouped[grouped == 1].index:
@@ -182,6 +195,23 @@ def identify_cold_spells(df, method='ensemble', tmin_thres=FIXED_TMIN_C, max_dur
             spells.append((start, end))
 
     return pd.DataFrame(spells, columns=['Start', 'End']) if spells else pd.DataFrame(columns=['Start', 'End'])
+
+
+def bridge_gaps(condition, max_gap):
+    """Set runs of up to `max_gap` False values to True when True lies on both sides."""
+    c = np.asarray(condition, dtype=bool).copy()
+    n, i = len(c), 0
+    while i < n:
+        if c[i]:
+            i += 1
+            continue
+        j = i
+        while j < n and not c[j]:
+            j += 1
+        if i > 0 and j < n and j - i <= max_gap:
+            c[i:j] = True
+        i = j
+    return pd.Series(c, index=condition.index)
 
 
 def identify_evt_cold_extremes(df, evt=None, min_duration=3):
