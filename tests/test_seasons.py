@@ -85,15 +85,14 @@ def test_equatorial_run_brings_monthly_means_back(tmp_path):
     base = read_epw_file(next((tmp_path / 'base').glob('*.epw')))
     rmy = read_epw_file(rmy_path)
     dev = (rmy.groupby('month')['temp_air'].mean() - base.groupby('month')['temp_air'].mean()).abs()
-    # January and February are almost entirely cold-spell days in 2015 (1-21 Jan
-    # and 26 Jan-24 Feb, up to 30 inserted days each), leaving almost no days
-    # to compensate with, so what they cannot take back goes to December and
-    # March, each moved by at most SPILL_CAP. The other months are compensated
-    # to within 0.25 C; the boundary smoothing applied afterwards can move a
-    # month by a few tenths more.
+    # February is almost entirely cold-spell days in 2015 (25 Jan-21 Feb
+    # inserted whole, plus 23-28 Feb), leaving almost no days to compensate with, so what it
+    # cannot take back goes to January and March, each moved by at most
+    # SPILL_CAP. The other months are compensated to within 0.25 C; the
+    # boundary smoothing applied afterwards can move a month by a few tenths more.
     from rmy.rmy_generation import SPILL_CAP
-    assert dev.drop([12, 1, 2, 3]).max() < 0.5, dev.round(2).to_dict()
-    assert dev[[12, 3]].max() < SPILL_CAP + 0.5, dev.round(2).to_dict()
+    assert dev.drop([1, 2, 3]).max() < 0.5, dev.round(2).to_dict()
+    assert dev[[1, 3]].max() < SPILL_CAP + 0.5, dev.round(2).to_dict()
     # Without the adjacent-month step, the annual mean is further from the TMY.
     no_spill = read_epw_file(run_full_rmy_pipeline(tmp_path / 'EPWs', tmp_path / 'base',
                                                    tmp_path / 'out_no_spill', spill_cap=0))
@@ -128,21 +127,3 @@ def test_calendar_rule_is_kept_as_an_option():
     day = pd.DataFrame({'YEAR': 2005, 'MONTH': 1, 'DAY': [10, 11, 12, 13],
                         'Tmin (oC)': [cal.tmin_cal[9] - 1] * 4, 'Tmax (oC)': 0.0})
     assert len(identify_cold_spells(day, thresholds=cal)) == 1
-
-
-def test_cold_runs_continue_through_short_mild_breaks():
-    """Up to BRIDGE_DAYS mild days inside a cold run do not split it; longer breaks do."""
-    from rmy.coldspells import BRIDGE_DAYS
-    dates = pd.date_range('2015-01-01', '2015-03-31')
-    tmin = pd.Series(0.0, index=range(len(dates)))
-    tmin[10:20] = -15.0
-    tmin[20:20 + BRIDGE_DAYS] = 2.0          # short thaw, bridged
-    tmin[20 + BRIDGE_DAYS:40] = -15.0
-    tmin[40:44] = 2.0                         # 4 mild days end the spell
-    tmin[44:50] = -15.0
-    df = pd.DataFrame({'YEAR': dates.year, 'MONTH': dates.month, 'DAY': dates.day,
-                       'Tmin (oC)': tmin, 'Wind Speed (m/s)': 3.0})
-    ev = identify_cold_spells(df, method='temperature')
-    assert [(s, e) for s, e in zip(ev.Start, ev.End)] == [(10, 39), (44, 49)]
-    ev0 = identify_cold_spells(df, method='temperature', bridge_days=0)
-    assert len(ev0) == 3

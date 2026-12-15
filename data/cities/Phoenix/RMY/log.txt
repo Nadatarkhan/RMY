@@ -1,7 +1,7 @@
 📂 Running full RMY pipeline:
    AMY Folder: /home/user/RMY/data/cities/Phoenix/AMY
    Base Folder: /home/user/RMY/data/cities/Phoenix/TMY
-   Output Folder: new30/Phoenix/RMY
+   Output Folder: cap30only/Phoenix/RMY
 Starting hybrid method on EPWs in /home/user/RMY/data/cities/Phoenix/AMY
 Heat thresholds (all AMY years): percentile Tmin >= 15.0 and Tmax >= 42.2; temperature Tmax >= 42.2; months [6, 7, 8]
 EVT heat index: threshold > 50.47 (quantile 0.990), GPD shape +0.112, scale 1.613, 3.7 exceedance days per year
@@ -76,49 +76,49 @@ EVT Tmin: threshold < 3.01 (quantile 0.010), GPD shape +0.046, scale 1.195, 3.7 
  Processing file: /home/user/RMY/data/cities/Phoenix/AMY/Phoenix_72278023183_2022_AMY.epw
  Processing file: /home/user/RMY/data/cities/Phoenix/AMY/Phoenix_72278023183_2023_AMY.epw
  Processing file: /home/user/RMY/data/cities/Phoenix/AMY/Phoenix_72278023183_2024_AMY.epw
-Cold-spell peak year 2013; runner-up 2011 scores 1.6% lower  <- close: both years are plausible peaks
+Cold-spell peak year 2013; runner-up 2011 scores 1.3% lower  <- close: both years are plausible peaks
 
  Severity scores across all years:
-   - Year 2009: Severity = 67.50
-   - Year 2010: Severity = 22.80
-   - Year 2011: Severity = 145.30
-   - Year 2012: Severity = 42.90
-   - Year 2013: Severity = 147.70
-   - Year 2014: Severity = 45.80
+   - Year 2009: Severity = 71.00
+   - Year 2010: Severity = 17.40
+   - Year 2011: Severity = 148.50
+   - Year 2012: Severity = 32.50
+   - Year 2013: Severity = 150.50
+   - Year 2014: Severity = 38.60
    - Year 2015: Severity = 97.10
-   - Year 2016: Severity = 63.10
-   - Year 2017: Severity = 38.80
+   - Year 2016: Severity = 62.00
+   - Year 2017: Severity = 37.80
    - Year 2018: Severity = 51.30
-   - Year 2019: Severity = 117.10
-   - Year 2020: Severity = 82.20
-   - Year 2021: Severity = 51.00
-   - Year 2022: Severity = 67.50
-   - Year 2023: Severity = 69.00
-   - Year 2024: Severity = 52.20
+   - Year 2019: Severity = 107.50
+   - Year 2020: Severity = 86.90
+   - Year 2021: Severity = 52.90
+   - Year 2022: Severity = 53.30
+   - Year 2023: Severity = 69.30
+   - Year 2024: Severity = 51.00
 
  Ensemble method run complete.
  Peak severity year identified: 2013
 
  Event Stats for Peak Year:
-   - cwn: 7.00
-   - cwf: 55.00
-   - cwd: 19.00
-   - cwdm: 7.86
-   - cwaa: 5.11
-   - severity: 147.70
+   - cwn: 10.00
+   - cwf: 47.00
+   - cwd: 9.00
+   - cwdm: 4.70
+   - cwaa: 4.60
+   - severity: 150.50
 
- Skipped empty file: new30/Phoenix/RMY/coldspells/coldspells_events_base.csv
- Skipped empty file: new30/Phoenix/RMY/coldspells/coldspells_stats_base.csv
+ Skipped empty file: cap30only/Phoenix/RMY/coldspells/coldspells_events_base.csv
+ Skipped empty file: cap30only/Phoenix/RMY/coldspells/coldspells_stats_base.csv
 ✅ Saved all 6 cold spell output CSVs.
 Seasons: Northern Hemisphere (lat +33.43): summer=[6, 7, 8], winter=[12, 1, 2]
 Invalid values in the input EPWs: no problems found.
-WARNING: missing events CSV: new30/Phoenix/RMY/coldspells/coldspells_events_base.csv
+WARNING: missing events CSV: cap30only/Phoenix/RMY/coldspells/coldspells_events_base.csv
 Heatwave 30 Jun 2023-30 Jul (31 days) inserted as its most severe 30 days: 01 Jul-30 Jul
 Heatwave events integrated. Days replaced: 52
-Coldspell events integrated. Days replaced: 55
+Coldspell events integrated. Days replaced: 47
 Monthly compensation (deviation from base TMY, °C / %RH):
-   - Month  1: -1.70 / -20.8 -> -0.70 / -9.0 (9 days)
-   - Month  2: -1.89 / -4.0 -> +0.16 / -1.0 (4 days; adjacent-month target +0.37 °C, 1 more days)
+   - Month  1: -1.62 / -17.8 -> -0.50 / -5.1 (12 days)
+   - Month  2: -1.83 / -2.5 -> +0.25 / -0.0 (4 days; adjacent-month target +0.26 °C, 1 more days)
    - Month  3: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
    - Month  4: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
    - Month  5: -0.00 / +0.0 -> -0.00 / +0.0 (0 days)
@@ -128,20 +128,20 @@ Monthly compensation (deviation from base TMY, °C / %RH):
    - Month  9: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
    - Month 10: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
    - Month 11: +0.00 / +0.0 -> +0.00 / +0.0 (0 days)
-   - Month 12: -0.12 / -9.2 -> +0.26 / -0.8 (6 days; adjacent-month target +0.37 °C, 1 more days)
-   Annual mean deviation from base TMY after compensation: +0.22 °C
+   - Month 12: -0.30 / -6.1 -> +0.23 / -0.2 (4 days; adjacent-month target +0.26 °C, 1 more days)
+   Annual mean deviation from base TMY after compensation: +0.24 °C
 Wind repair (inserted AMY hours): wind speed 0 h interpolated, 0 h from the TMY; wind direction 131 h interpolated, 4 h from the TMY
-Before smoothing: 26 jumps >8°C/h; largest 12.30°C/h
+Before smoothing: 27 jumps >8°C/h; largest 12.30°C/h
 After smoothing: 23 jumps >8°C/h; largest 10.80°C/h
-Calm hours given wind direction 0: 805
-Inserted AMY hours preserved: 3288
-Surrounding hours included in smoothing: 192
+Calm hours given wind direction 0: 830
+Inserted AMY hours preserved: 3120
+Surrounding hours included in smoothing: 224
 Fields with more missing hours than the base TMY (written with the EPW missing code):
-   - zenith_luminance: 0 -> 3288 hours
-   - total_sky_cover: 0 -> 2 hours
-   - opaque_sky_cover: 0 -> 2 hours
-Source of the RMY hours: TMY 5280 h, heat_wave 1248 h, cold_spell 1320 h, compensation 720 h, blend 192 h
-📄 Source year of every hour: new30/Phoenix/RMY/Phoenix_AZ_722780_RMY_2009-2023.sources.csv
-✅ Final RMY saved to: new30/Phoenix/RMY/Phoenix_AZ_722780_RMY_2009-2023.epw
+   - zenith_luminance: 0 -> 3120 hours
+   - total_sky_cover: 0 -> 1 hours
+   - opaque_sky_cover: 0 -> 1 hours
+Source of the RMY hours: TMY 5416 h, heat_wave 1248 h, cold_spell 1128 h, compensation 744 h, blend 224 h
+📄 Source year of every hour: cap30only/Phoenix/RMY/Phoenix_AZ_722780_RMY_2009-2023.sources.csv
+✅ Final RMY saved to: cap30only/Phoenix/RMY/Phoenix_AZ_722780_RMY_2009-2023.epw
 📂 Heatwave peak AMY: /home/user/RMY/data/cities/Phoenix/AMY/Phoenix_72278023183_2023_AMY.epw
 📂 Cold-spell peak AMY: /home/user/RMY/data/cities/Phoenix/AMY/Phoenix_72278023183_2013_AMY.epw
