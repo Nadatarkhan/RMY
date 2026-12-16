@@ -1,8 +1,8 @@
-# Representative Meteorological Years (RMYs): 500 cities
+# Representative Meteorological Years (RMYs): 543 cities
 
 20 US cities, one per US climate zone (ASHRAE 169, 1A to 8), 20 international cities, 56 world
-capitals, 20 US state capitals, 100 more capitals and major cities, 100 more US major cities and 184
-more US cities. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
+capitals, 20 US state capitals, 100 more capitals and major cities, 100 more US major cities, 184
+more US cities and 43 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
 years inserted (Tarkhan et al. 2025), built end to end from a NOAA station number with this
 repository's code:
 
@@ -687,6 +687,70 @@ hours of dry-bulb temperature over 15 years (Bend OR).
 | Kenosha WI | 726505-04845 Kenosha Regional Airport | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Kenosha_WI_RMY_2010-2024.epw` |
 | Racine WI | 726424-94818 John H Batten Airport | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Racine_WI_RMY_2010-2024.epw` |
 | Waukesha WI | 726409-04897 Waukesha County Airport | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Waukesha_WI_RMY_2010-2024.epw` |
+
+## ASHRAE design-condition stations, batch 1 (43)
+
+Built in December 2026 toward 1,000 US stations, each a station of the 2021 ASHRAE Handbook (Fundamentals,
+Chapter 14) climatic design tables, so that the RMYs can be compared with ASHRAE design temperatures. Stations were
+ranked from the 2,212 US land stations in that list, leaving out stations already published here and harbor and
+offshore stations, and keeping those with at least 10 complete years of NOAA records in 2010-2024. The ranking puts
+first the stations that cover the most people in large cities more than 25 km from any station here, then smaller
+cities by population, then the largest gaps on the map. File names give the main city a station covers.
+
+Built with the current code: the whole-year cold-spell rule, and events longer than 30 days inserted as their most
+severe 30 days. The first 50 stations were built; 7 were left out because NOAA's records contain sensor failures
+that the AMY builder does not remove: Buchanan Field CA (dry bulb and dew point reading 0.0 °C), Watsonville CA
+(drift to 48-51 °C at night), New Braunfels TX (-4 °C on an April afternoon), Wichita Falls Kickapoo TX (drift to -38 °C),
+Galveston TX (about 200 implausible hours), Draughon-Miller, Temple TX (50 °C at 3 am) and Chester Catawba, Rock
+Hill SC (-38 °C in May). Hours far
+outside a station's normal range were compared with ERA5 at the station; storms, the 2021 heat dome, Hurricane
+Hilary and valley cold pools differ from ERA5 too and are kept.
+
+| State | ASHRAE station (NOAA) | AMY years | Solar | Peak heat / cold year | File |
+|---|---|---|---|---|---|
+| Illinois | Chicago Midway (725340-14819) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Chicago_IL_725340_RMY_2010-2024.epw` |
+| California | Sacramento Mcclellan (724836-23208) | 2012-2024 (12 years) | NSRDB | 2024 / 2013 | `Roseville_CA_RMY_2012-2024.epw` |
+| Texas | Georgetown (722547-53942) | 2008-2024 (15 years) | NSRDB | 2023 / 2022 | `Round_Rock_TX_RMY_2008-2024.epw` |
+| Colorado | Northern Colorado (724769-94035) | 2009-2024 (15 years) | NSRDB | 2012 / 2022 | `Fort_Collins_CO_RMY_2009-2024.epw` |
+| Florida | Orlando Sanford (722057-12854) | 2010-2024 (15 years) | NSRDB | 2016 / 2010 | `Deltona_FL_RMY_2010-2024.epw` |
+| California | Gnoss Field (720406-00135) | 2015-2024 (10 years) | NSRDB | 2020 / 2018 | `Petaluma_CA_RMY_2015-2024.epw` |
+| Ohio | Butler County Regional (725217-53855) | 2009-2024 (15 years) | NSRDB | 2012 / 2014 | `Hamilton_OH_RMY_2009-2024.epw` |
+| Indiana | Indianapolis Executive (720575-00173) | 2014-2024 (11 years) | NSRDB | 2022 / 2014 | `Fishers_IN_RMY_2014-2024.epw` |
+| Texas | Ft Hood Aaf (722570-03933) | 2007-2024 (12 years) | NSRDB | 2023 / 2022 | `Killeen_TX_RMY_2007-2024.epw` |
+| Idaho | Caldwell (726813-94195) | 2006-2024 (15 years) | NSRDB | 2024 / 2017 | `Nampa_ID_RMY_2006-2024.epw` |
+| Maryland | Gaithersburg Montgomery (720334-93764) | 2008-2023 (11 years) | NSRDB | 2021 / 2015 | `Gaithersburg_MD_RMY_2008-2023.epw` |
+| Connecticut | Meriden Markham (725027-54788) | 2010-2024 (15 years) | NSRDB | 2016 / 2015 | `Bristol_CT_RMY_2010-2024.epw` |
+| Tennessee | Tri-Cities (723350-13877) | 2010-2024 (15 years) | NSRDB | 2010 / 2010 | `Johnson_City_TN_RMY_2010-2024.epw` |
+| Mississippi | Gulfport-Biloxi (747570-93874) | 2010-2024 (15 years) | NSRDB | 2023 / 2010 | `Gulfport_MS_RMY_2010-2024.epw` |
+| Missouri | Columbia (724450-03945) | 2009-2024 (15 years) | NSRDB | 2012 / 2010 | `Columbia_MO_RMY_2009-2024.epw` |
+| Iowa | Waterloo (725480-94910) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Waterloo_IA_RMY_2010-2024.epw` |
+| Oregon | Corvallis (726945-24202) | 2008-2023 (13 years) | NSRDB | 2015 / 2013 | `Corvallis_OR_RMY_2008-2023.epw` |
+| North Carolina | Rocky Mount Wilson (723068-93759) | 2010-2024 (15 years) | NSRDB | 2010 / 2010 | `Rocky_Mount_NC_RMY_2010-2024.epw` |
+| Ohio | Youngstown-Warren (725250-14852) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Youngstown_OH_RMY_2010-2024.epw` |
+| Ohio | Beckley (724295-63888) | 2007-2024 (12 years) | NSRDB | 2024 / 2014 | `Springfield_OH_RMY_2007-2024.epw` |
+| California | Palm Springs (722868-93138) | 2010-2024 (15 years) | NSRDB | 2024 / 2011 | `Cathedral_City_CA_RMY_2010-2024.epw` |
+| Washington | Gray Aff (742071-24201) | 2011-2024 (14 years) | NSRDB | 2022 / 2013 | `Olympia_WA_RMY_2011-2024.epw` |
+| Michigan | Mbs Intl (726379-14845) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Saginaw_MI_RMY_2010-2024.epw` |
+| Colorado | Boulder (720533-00160) | 2011-2024 (14 years) | NSRDB | 2012 / 2014 | `Longmont_CO_RMY_2011-2024.epw` |
+| California | El Centro Naf (722810-23199) | 2008-2024 (15 years) | NSRDB | 2024 / 2013 | `El_Centro_CA_RMY_2008-2024.epw` |
+| Massachusetts | Fitchburg (725107-04780) | 2010-2024 (15 years) | NSRDB | 2016 / 2015 | `Leominster_MA_RMY_2010-2024.epw` |
+| Arizona | Prescott (723723-23184) | 2010-2024 (15 years) | NSRDB | 2024 / 2013 | `Prescott_AZ_RMY_2010-2024.epw` |
+| Arkansas | Drake Field (723445-93993) | 2010-2024 (15 years) | NSRDB | 2011 / 2014 | `Fayetteville_AR_723445_RMY_2010-2024.epw` |
+| Florida | Orlando Executive (722053-12841) | 2010-2024 (15 years) | NSRDB | 2022 / 2010 | `Ocoee_FL_RMY_2010-2024.epw` |
+| Utah | St George (724754-23186) | 2008-2024 (15 years) | NSRDB | 2024 / 2013 | `St_George_UT_RMY_2008-2024.epw` |
+| Texas | Ellington Field (722436-12906) | 2006-2024 (15 years) | NSRDB | 2013 / 2022 | `Baytown_TX_RMY_2006-2024.epw` |
+| Arkansas | Jonesboro (723407-03953) | 2009-2024 (15 years) | NSRDB | 2011 / 2014 | `Jonesboro_AR_RMY_2009-2024.epw` |
+| Delaware | New Castle (724180-13781) | 2010-2024 (15 years) | NSRDB | 2010 / 2015 | `Wilmington_DE_RMY_2010-2024.epw` |
+| Indiana | Purdue University (724386-14835) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Lafayette_IN_RMY_2010-2024.epw` |
+| Indiana | Delaware County Ap (725336-94895) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Muncie_IN_RMY_2010-2024.epw` |
+| Montana | Missoula (727730-24153) | 2010-2024 (15 years) | NSRDB | 2022 / 2022 | `Missoula_MT_RMY_2010-2024.epw` |
+| North Carolina | New River Mcas (723096-93727) | 2010-2024 (15 years) | NSRDB | 2010 / 2010 | `Jacksonville_NC_RMY_2010-2024.epw` |
+| Arizona | Flagstaff Pulliam (723750-03103) | 2010-2024 (15 years) | NSRDB | 2023 / 2013 | `Flagstaff_AZ_RMY_2010-2024.epw` |
+| Alabama | Dothan (722268-13839) | 2010-2024 (15 years) | NSRDB | 2011 / 2010 | `Dothan_AL_RMY_2010-2024.epw` |
+| Tennessee | Mckellar-Sipes (723346-03811) | 2009-2024 (15 years) | NSRDB | 2010 / 2014 | `Jackson_TN_RMY_2009-2024.epw` |
+| Wisconsin | Chippewa Valley (726435-14991) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Eau_Claire_WI_RMY_2010-2024.epw` |
+| Wisconsin | Oshkosh Whittman (726456-94855) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Oshkosh_WI_RMY_2010-2024.epw` |
+| Minnesota | St Cloud (726550-14926) | 2010-2024 (15 years) | NSRDB | 2021 / 2014 | `St_Cloud_MN_RMY_2010-2024.epw` |
 
 ## Quality assurance
 
