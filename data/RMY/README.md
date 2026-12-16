@@ -1,8 +1,8 @@
-# Representative Meteorological Years (RMYs): 543 cities
+# Representative Meteorological Years (RMYs): 595 cities
 
 20 US cities, one per US climate zone (ASHRAE 169, 1A to 8), 20 international cities, 56 world
 capitals, 20 US state capitals, 100 more capitals and major cities, 100 more US major cities, 184
-more US cities and 43 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
+more US cities and 95 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
 years inserted (Tarkhan et al. 2025), built end to end from a NOAA station number with this
 repository's code:
 
@@ -751,6 +751,69 @@ Hilary and valley cold pools differ from ERA5 too and are kept.
 | Wisconsin | Chippewa Valley (726435-14991) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Eau_Claire_WI_RMY_2010-2024.epw` |
 | Wisconsin | Oshkosh Whittman (726456-94855) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Oshkosh_WI_RMY_2010-2024.epw` |
 | Minnesota | St Cloud (726550-14926) | 2010-2024 (15 years) | NSRDB | 2021 / 2014 | `St_Cloud_MN_RMY_2010-2024.epw` |
+
+## ASHRAE design-condition stations, batch 2 (52)
+
+The next 57 stations of the same ranking, built the same way. Auburn University AL had only 9 complete
+years and was not built. 4 were left out for sensor failures in NOAA's records: Valley, Harlingen TX
+(49 °C at 3 am inside the July 2019 heat wave), Oakland County Intl, Novi MI (-5 °C on a July 2012 morning), Austin
+Executive, Pflugerville TX (47-58 °C in October 2016) and Goshen, Elkhart IN (-12.8 °C on a September 2011 morning).
+Each is more than 15 °C away from ERA5 at the station; no station kept here has an hour that far from ERA5.
+
+| State | ASHRAE station (NOAA) | AMY years | Solar | Peak heat / cold year | File |
+|---|---|---|---|---|---|
+| California | Beale Afb (724837-93216) | 2010-2024 (15 years) | NSRDB | 2024 / 2013 | `Yuba_City_CA_RMY_2010-2024.epw` |
+| Texas | Victoria (722550-12912) | 2010-2024 (15 years) | NSRDB | 2023 / 2022 | `Victoria_TX_RMY_2010-2024.epw` |
+| Ohio | Lorain County Regional (725214-04849) | 2009-2023 (15 years) | NSRDB | 2010 / 2014 | `Lorain_OH_RMY_2009-2023.epw` |
+| California | Madera (745046-93242) | 2010-2024 (15 years) | NSRDB | 2024 / 2013 | `Madera_CA_RMY_2010-2024.epw` |
+| Texas | Conroe-North Houston Regional (722444-53902) | 2010-2024 (15 years) | NSRDB | 2023 / 2011 | `Conroe_TX_RMY_2010-2024.epw` |
+| New York | Griffiss Intl (725196-64775) | 2010-2024 (15 years) | NSRDB | 2020 / 2015 | `Utica_NY_RMY_2010-2024.epw` |
+| Iowa | Ames (725472-94989) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Ames_IA_RMY_2010-2024.epw` |
+| Kentucky | Bowling Green (746716-93808) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Bowling_Green_KY_RMY_2010-2024.epw` |
+| New Jersey | Millville (724075-13735) | 2010-2024 (15 years) | NSRDB | 2010 / 2014 | `Vineland_NJ_RMY_2010-2024.epw` |
+| Indiana | Terre Haute (724373-03868) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Terre_Haute_IN_RMY_2010-2024.epw` |
+| Colorado | Grand Junction (724760-23066) | 2010-2024 (15 years) | NSRDB | 2024 / 2013 | `Grand_Junction_CO_RMY_2010-2024.epw` |
+| Wyoming | Casper Natrona County Intl (725690-24089) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Casper_WY_RMY_2010-2024.epw` |
+| Minnesota | Lakeville Airlake (726562-04943) | 2010-2024 (15 years) | NSRDB | 2021 / 2014 | `Lakeville_MN_RMY_2010-2024.epw` |
+| Kentucky | Owensboro-Daviess County Ap (724237-53803) | 2009-2024 (15 years) | NSRDB | 2012 / 2014 | `Owensboro_KY_RMY_2009-2024.epw` |
+| Idaho | Idaho Falls (725785-24145) | 2009-2024 (15 years) | NSRDB | 2022 / 2022 | `Idaho_Falls_ID_RMY_2009-2024.epw` |
+| Iowa | Dubuque (725470-94908) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Dubuque_IA_RMY_2010-2024.epw` |
+| Florida | Ocala (722055-12861) | 2009-2024 (15 years) | NSRDB | 2016 / 2018 | `Ocala_FL_RMY_2009-2024.epw` |
+| Indiana | Grissom Afb (725335-94833) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Kokomo_IN_RMY_2010-2024.epw` |
+| Arizona | Buckeye (720644-00226) | 2013-2024 (11 years) | NSRDB | 2020 / 2013 | `Buckeye_AZ_RMY_2013-2024.epw` |
+| California | Sacramento Intl (724839-93225) | 2010-2024 (15 years) | NSRDB | 2024 / 2013 | `Woodland_CA_RMY_2010-2024.epw` |
+| Georgia | Moody Afb (747810-13857) | 2009-2023 (15 years) | NSRDB | 2011 / 2010 | `Valdosta_GA_RMY_2009-2023.epw` |
+| Kansas | Manhattan (724555-03936) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Manhattan_KS_RMY_2010-2024.epw` |
+| California | Porterville (723895-23149) | 2006-2024 (13 years) | NSRDB | 2021 / 2007 | `Porterville_CA_RMY_2006-2024.epw` |
+| North Dakota | Grand Forks Intl (727570-14916) | 2011-2024 (14 years) | NSRDB | 2021 / 2019 | `Grand_Forks_ND_RMY_2011-2024.epw` |
+| Idaho | Pocatello (725780-24156) | 2010-2024 (15 years) | NSRDB | 2013 / 2013 | `Pocatello_ID_RMY_2010-2024.epw` |
+| Nevada | Carson (720549-00171) | 2011-2024 (13 years) | NSRDB | 2021 / 2013 | `Carson_City_NV_RMY_2011-2024.epw` |
+| Missouri | St Charles County Ap (724347-53904) | 2008-2024 (15 years) | NSRDB | 2012 / 2014 | `Florissant_MO_RMY_2008-2024.epw` |
+| Michigan | Battle Creek Kellogg (725396-14815) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Battle_Creek_MI_RMY_2010-2024.epw` |
+| Wisconsin | La Crosse (726430-14920) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `La_Crosse_WI_RMY_2010-2024.epw` |
+| North Carolina | Burlington Alamance (723174-93783) | 2010-2024 (15 years) | NSRDB | 2011 / 2010 | `Burlington_NC_RMY_2010-2024.epw` |
+| Virginia | Shenandoah Valley (724105-93760) | 2010-2024 (15 years) | NSRDB | 2010 / 2010 | `Harrisonburg_VA_RMY_2010-2024.epw` |
+| Missouri | Webb City Joplin (723495-13987) | 2010-2024 (15 years) | NSRDB | 2011 / 2014 | `Joplin_MO_RMY_2010-2024.epw` |
+| Oklahoma | Vance Afb (723535-13909) | 2010-2024 (15 years) | NSRDB | 2011 / 2014 | `Enid_OK_RMY_2010-2024.epw` |
+| Nebraska | Central Nebraska (725520-14935) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Grand_Island_NE_RMY_2010-2024.epw` |
+| Louisiana | Monroe (722486-13942) | 2010-2024 (15 years) | NSRDB | 2011 / 2014 | `Monroe_LA_RMY_2010-2024.epw` |
+| West Virginia | Huntington Tri-State (724250-03860) | 2010-2024 (15 years) | NSRDB | 2024 / 2014 | `Huntington_WV_RMY_2010-2024.epw` |
+| Utah | Logan-Cache (724796-94128) | 2009-2024 (15 years) | NSRDB | 2017 / 2013 | `Logan_UT_RMY_2009-2024.epw` |
+| Wisconsin | Sheboygan County Ap (726425-04841) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Sheboygan_WI_RMY_2010-2024.epw` |
+| New Mexico | Roswell (722680-23009) | 2010-2024 (15 years) | NSRDB | 2023 / 2011 | `Roswell_NM_RMY_2010-2024.epw` |
+| Louisiana | Alexandria Esler (722487-13935) | 2010-2024 (15 years) | NSRDB | 2023 / 2010 | `Alexandria_LA_RMY_2010-2024.epw` |
+| Kansas | Salina (724586-03919) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Salina_KS_RMY_2010-2024.epw` |
+| Ohio | Newark-Heath (725229-04858) | 2009-2023 (15 years) | NSRDB | 2012 / 2014 | `Newark_OH_RMY_2009-2023.epw` |
+| Mississippi | Hattiesburg (747590-13833) | 2010-2024 (15 years) | NSRDB | 2023 / 2010 | `Hattiesburg_MS_RMY_2010-2024.epw` |
+| Oklahoma | Stillwater (723545-03965) | 2010-2024 (15 years) | NSRDB | 2011 / 2014 | `Stillwater_OK_RMY_2010-2024.epw` |
+| Ohio | Mansfield Lahm (724200-14891) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Mansfield_OH_RMY_2010-2024.epw` |
+| New York | Greater Binghamton (725150-04725) | 2010-2024 (15 years) | NSRDB | 2011 / 2015 | `Binghamton_NY_RMY_2010-2024.epw` |
+| Idaho | Coeur D’Alene (727834-24136) | 2010-2024 (15 years) | NSRDB | 2021 / 2019 | `Coeur_d_Alene_ID_RMY_2010-2024.epw` |
+| California | San Luis Obispo (722897-93206) | 2010-2024 (15 years) | NSRDB | 2020 / 2013 | `San_Luis_Obispo_CA_RMY_2010-2024.epw` |
+| North Dakota | Minot Afb (727675-94011) | 2010-2024 (15 years) | NSRDB | 2021 / 2022 | `Minot_ND_RMY_2010-2024.epw` |
+| Arkansas | Grider Field (723417-93988) | 2010-2024 (15 years) | NSRDB | 2011 / 2014 | `Pine_Bluff_AR_RMY_2010-2024.epw` |
+| Idaho | Jerome County Ap (726816-04110) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `Twin_Falls_ID_RMY_2010-2024.epw` |
+| New Mexico | Four Corners (723658-23090) | 2010-2024 (15 years) | NSRDB | 2023 / 2013 | `Farmington_NM_RMY_2010-2024.epw` |
 
 ## Quality assurance
 
