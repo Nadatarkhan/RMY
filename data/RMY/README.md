@@ -1,8 +1,8 @@
-# Representative Meteorological Years (RMYs): 595 cities
+# Representative Meteorological Years (RMYs): 643 cities
 
 20 US cities, one per US climate zone (ASHRAE 169, 1A to 8), 20 international cities, 56 world
 capitals, 20 US state capitals, 100 more capitals and major cities, 100 more US major cities, 184
-more US cities and 95 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
+more US cities and 143 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
 years inserted (Tarkhan et al. 2025), built end to end from a NOAA station number with this
 repository's code:
 
@@ -814,6 +814,66 @@ Each is more than 15 °C away from ERA5 at the station; no station kept here has
 | Arkansas | Grider Field (723417-93988) | 2010-2024 (15 years) | NSRDB | 2011 / 2014 | `Pine_Bluff_AR_RMY_2010-2024.epw` |
 | Idaho | Jerome County Ap (726816-04110) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `Twin_Falls_ID_RMY_2010-2024.epw` |
 | New Mexico | Four Corners (723658-23090) | 2010-2024 (15 years) | NSRDB | 2023 / 2013 | `Farmington_NM_RMY_2010-2024.epw` |
+
+## ASHRAE design-condition stations, batch 3 (48)
+
+The next 58 stations of the same ranking, built the same way. Lompoc CA, North Central State RI, Stevensville MD and
+West Georgia GA had fewer than 10 complete years and were not built. 6 were left out for sensor failures in NOAA's
+records, each more than 15 °C away from ERA5 at the station: Auburn, Lincoln CA (58 °C on a December night), Groton-New
+London, Norwich CT (-36 °C in February, an hour after +10 °C), Los Angeles USC, San Gabriel CA (-17 °C on a July
+morning), Laughlin Bullhead, Bullhead City AZ (58 °C, and hours 20 °C below ERA5), NW Florida Beaches, Panama City FL
+(-6 °C on a May morning) and Frisco Mitchell, Frisco NC (-56 °C). No station kept here has an hour that far from ERA5.
+
+| State | ASHRAE station (NOAA) | AMY years | Solar | Peak heat / cold year | File |
+|---|---|---|---|---|---|
+| Arizona | Sierra Vista (722730-03124) | 2010-2024 (15 years) | NSRDB | 2023 / 2013 | `Sierra_Vista_AZ_RMY_2010-2024.epw` |
+| Massachusetts | Barnstable (725067-94720) | 2010-2024 (15 years) | NSRDB | 2022 / 2015 | `Barnstable_Town_MA_RMY_2010-2024.epw` |
+| Virginia | Charlottesville-Albemarle (724016-93736) | 2010-2024 (15 years) | NSRDB | 2010 / 2015 | `Charlottesville_VA_RMY_2010-2024.epw` |
+| Florida | Kennedy Space Center (747946-12886) | 2006-2024 (10 years) | NSRDB | 2015 / 2013 | `Titusville_FL_RMY_2006-2024.epw` |
+| Massachusetts | Pittsfield (744104-14763) | 2010-2024 (15 years) | NSRDB | 2018 / 2015 | `Pittsfield_MA_RMY_2010-2024.epw` |
+| Pennsylvania | York (725114-93778) | 2010-2024 (15 years) | NSRDB | 2024 / 2015 | `York_PA_RMY_2010-2024.epw` |
+| Illinois | Dekalb (722075-04871) | 2008-2024 (15 years) | NSRDB | 2012 / 2014 | `DeKalb_IL_RMY_2008-2024.epw` |
+| Virginia | Virginia Tech Montgomery (724113-53881) | 2010-2024 (15 years) | NSRDB | 2010 / 2015 | `Blacksburg_VA_RMY_2010-2024.epw` |
+| Missouri | Jefferson City (724458-03963) | 2008-2024 (15 years) | NSRDB | 2012 / 2014 | `Jefferson_City_MO_RMY_2008-2024.epw` |
+| Wisconsin | Fond Du Lac (726506-04840) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Fond_du_Lac_WI_RMY_2010-2024.epw` |
+| Virginia | Danville (724106-13728) | 2010-2024 (15 years) | NSRDB | 2010 / 2010 | `Danville_VA_RMY_2010-2024.epw` |
+| New Hampshire | Concord (726050-14745) | 2009-2024 (15 years) | NSRDB | 2016 / 2015 | `Concord_NH_RMY_2009-2024.epw` |
+| Kansas | Hutchinson (724506-13986) | 2010-2024 (15 years) | NSRDB | 2011 / 2014 | `Hutchinson_KS_RMY_2010-2024.epw` |
+| Pennsylvania | University Park (725128-54739) | 2010-2024 (15 years) | NSRDB | 2011 / 2015 | `State_College_PA_RMY_2010-2024.epw` |
+| Ohio | Findlay (725366-14825) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Findlay_OH_RMY_2010-2024.epw` |
+| South Carolina | Shaw Afb (747900-13849) | 2010-2024 (15 years) | NSRDB | 2015 / 2010 | `Sumter_SC_RMY_2010-2024.epw` |
+| Mississippi | Meridian (722340-13865) | 2010-2024 (15 years) | NSRDB | 2016 / 2010 | `Meridian_MS_RMY_2010-2024.epw` |
+| Illinois | Quincy (724430-93989) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Quincy_IL_RMY_2010-2024.epw` |
+| Texas | Cleburne (720320-53981) | 2006-2022 (13 years) | NSRDB | 2011 / 2022 | `Burleson_TX_RMY_2006-2022.epw` |
+| Minnesota | Mankato (726585-14954) | 2008-2023 (14 years) | NSRDB | 2012 / 2014 | `Mankato_MN_RMY_2008-2023.epw` |
+| Maryland | Hagerstown (724066-93706) | 2010-2024 (15 years) | NSRDB | 2010 / 2014 | `Hagerstown_MD_RMY_2010-2024.epw` |
+| North Carolina | Hickory (723010-03810) | 2010-2024 (15 years) | NSRDB | 2010 / 2010 | `Hickory_NC_RMY_2010-2024.epw` |
+| Alabama | Northwest Alabama (723235-13896) | 2010-2024 (15 years) | NSRDB | 2012 / 2010 | `Florence_AL_RMY_2010-2024.epw` |
+| Montana | Bozeman Yellowstone (726797-24132) | 2009-2024 (15 years) | NSRDB | 2021 / 2022 | `Bozeman_MT_RMY_2009-2024.epw` |
+| Texas | Huntsville (722447-53903) | 2010-2024 (15 years) | NSRDB | 2023 / 2010 | `Huntsville_TX_RMY_2010-2024.epw` |
+| New Jersey | Atlantic City Intl (724070-93730) | 2010-2024 (15 years) | NSRDB | 2010 / 2015 | `Atlantic_City_NJ_RMY_2010-2024.epw` |
+| New Mexico | Cannon Afb (722686-23008) | 2010-2024 (15 years) | NSRDB | 2011 / 2022 | `Clovis_NM_RMY_2010-2024.epw` |
+| South Carolina | Beaufort County Ap (720612-00203) | 2010-2024 (13 years) | NSRDB | 2011 / 2010 | `Hilton_Head_Island_SC_RMY_2010-2024.epw` |
+| Ohio | Fairfield County Ap (724294-53844) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Lancaster_OH_RMY_2010-2024.epw` |
+| Wisconsin | Central Wisconsin (726465-94890) | 2009-2024 (15 years) | NSRDB | 2012 / 2014 | `Wausau_WI_RMY_2009-2024.epw` |
+| Texas | North Texas Regional (720287-53967) | 2010-2024 (15 years) | NSRDB | 2011 / 2014 | `Sherman_TX_RMY_2010-2024.epw` |
+| Washington | Bremerton (727928-94263) | 2007-2022 (14 years) | NSRDB | 2021 / 2009 | `Bremerton_WA_RMY_2007-2022.epw` |
+| Oklahoma | Muskogee-Davis (723556-93953) | 2010-2024 (15 years) | NSRDB | 2011 / 2011 | `Muskogee_OK_RMY_2010-2024.epw` |
+| Missouri | Cape Girardeau (723290-03935) | 2011-2024 (14 years) | NSRDB | 2012 / 2015 | `Cape_Girardeau_MO_RMY_2011-2024.epw` |
+| Ohio | Allen County Ap (724298-04850) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Lima_OH_RMY_2010-2024.epw` |
+| South Carolina | Florence (723106-13744) | 2010-2024 (15 years) | NSRDB | 2011 / 2010 | `Florence_SC_RMY_2010-2024.epw` |
+| Arkansas | Texarkana (723418-13977) | 2010-2024 (15 years) | NSRDB | 2011 / 2014 | `Texarkana_AR_RMY_2010-2024.epw` |
+| Delaware | Dover Afb (724088-13707) | 2010-2024 (15 years) | NSRDB | 2010 / 2015 | `Dover_DE_RMY_2010-2024.epw` |
+| Michigan | Muskegon County Ap (726360-14840) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Muskegon_MI_RMY_2010-2024.epw` |
+| Iowa | Southeast Iowa (725420-14931) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Henderson_IA_RMY_2010-2024.epw` |
+| Michigan | Toledo Suburban (720275-04872) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Toledo_MI_RMY_2010-2024.epw` |
+| Illinois | Galesburg (722089-94959) | 2008-2023 (15 years) | NSRDB | 2012 / 2014 | `Warren_IL_RMY_2008-2023.epw` |
+| Kansas | Parsons Tri-City (745431-03998) | 2008-2024 (15 years) | NSRDB | 2011 / 2011 | `Independence_KS_RMY_2008-2024.epw` |
+| Illinois | Mt Vernon Outland (724335-93894) | 2006-2024 (15 years) | NSRDB | 2012 / 2015 | `Mount_Vernon_IL_RMY_2006-2024.epw` |
+| Illinois | Vermilion Regional (722076-94891) | 2007-2024 (15 years) | NSRDB | 2012 / 2014 | `Danville_IL_RMY_2007-2024.epw` |
+| Oregon | Aurora (726959-94281) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `Oregon_City_OR_RMY_2010-2024.epw` |
+| New Jersey | Monmouth Jet Center (724084-54760) | 2007-2024 (11 years) | NSRDB | 2021 / 2015 | `Long_Branch_NJ_RMY_2007-2024.epw` |
+| Pennsylvania | Allegheny County Ap (725205-14762) | 2010-2024 (15 years) | NSRDB | 2024 / 2014 | `Plum_borough_PA_RMY_2010-2024.epw` |
 
 ## Quality assurance
 
