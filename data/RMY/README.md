@@ -1,8 +1,8 @@
-# Representative Meteorological Years (RMYs): 643 cities
+# Representative Meteorological Years (RMYs): 693 cities
 
 20 US cities, one per US climate zone (ASHRAE 169, 1A to 8), 20 international cities, 56 world
 capitals, 20 US state capitals, 100 more capitals and major cities, 100 more US major cities, 184
-more US cities and 143 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
+more US cities and 193 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
 years inserted (Tarkhan et al. 2025), built end to end from a NOAA station number with this
 repository's code:
 
@@ -873,7 +873,70 @@ morning), Laughlin Bullhead, Bullhead City AZ (58 °C, and hours 20 °C below ER
 | Illinois | Vermilion Regional (722076-94891) | 2007-2024 (15 years) | NSRDB | 2012 / 2014 | `Danville_IL_RMY_2007-2024.epw` |
 | Oregon | Aurora (726959-94281) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `Oregon_City_OR_RMY_2010-2024.epw` |
 | New Jersey | Monmouth Jet Center (724084-54760) | 2007-2024 (11 years) | NSRDB | 2021 / 2015 | `Long_Branch_NJ_RMY_2007-2024.epw` |
-| Pennsylvania | Allegheny County Ap (725205-14762) | 2010-2024 (15 years) | NSRDB | 2024 / 2014 | `Plum_borough_PA_RMY_2010-2024.epw` |
+| Pennsylvania | Allegheny County Ap (725205-14762) | 2010-2024 (15 years) | NSRDB | 2024 / 2014 | `Plum_PA_RMY_2010-2024.epw` |
+
+## ASHRAE design-condition stations, batch 4 (50)
+
+The next 60 stations of the same ranking, built the same way. Northeast Alabama AL and Fairhope AL had fewer than 10
+complete years and were not built. 8 were left out for sensor failures in NOAA's records: New York Stewart, Newburgh NY
+(40 °C on a December afternoon), Newnan Coweta County AP, Peachtree City GA (51 °C in February, -27 °C in March),
+Hanford, Lemoore CA (-17 °C on a February afternoon), Dinwiddie, Petersburg VA (-36 °C in August), Olney-Noble, Richland
+IL (48 °C at 4 am in May), Kirsch, LaGrange MI (-38 °C in May) and Windham, Plainfield CT (-16 °C in September), each
+more than 15 °C away from ERA5 at the station, and Accomack County AP, Keller VA (34-36 °C on a January afternoon). No
+station kept here has an hour more than 15 °C from ERA5.
+
+| State | ASHRAE station (NOAA) | AMY years | Solar | Peak heat / cold year | File |
+|---|---|---|---|---|---|
+| North Carolina | Raleigh Executive (722201-03723) | 2007-2024 (15 years) | NSRDB | 2007 / 2010 | `Sanford_NC_RMY_2007-2024.epw` |
+| Florida | Hernando County Ap (722014-12818) | 2009-2023 (15 years) | NSRDB | 2023 / 2010 | `Pasco_FL_RMY_2009-2023.epw` |
+| Indiana | Porter County Ap (725327-04846) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Portage_IN_RMY_2010-2024.epw` |
+| Wisconsin | West Bend (726413-04875) | 2008-2023 (15 years) | NSRDB | 2012 / 2014 | `West_Bend_WI_RMY_2008-2023.epw` |
+| Oklahoma | Claremore (722091-53940) | 2007-2024 (15 years) | NSRDB | 2011 / 2011 | `Rogers_OK_RMY_2007-2024.epw` |
+| Illinois | Pontiac (722171-04889) | 2006-2022 (15 years) | NSRDB | 2012 / 2014 | `Pontiac_IL_RMY_2006-2022.epw` |
+| Florida | Winter Haven (747931-12876) | 2009-2024 (15 years) | NSRDB | 2019 / 2010 | `Winter_Haven_FL_RMY_2009-2024.epw` |
+| Kansas | Garden City (724515-23064) | 2010-2024 (15 years) | NSRDB | 2011 / 2022 | `Garden_City_KS_RMY_2010-2024.epw` |
+| Texas | San Antonio Intl (722530-12921) | 2010-2024 (15 years) | NSRDB | 2023 / 2022 | `Schertz_TX_RMY_2010-2024.epw` |
+| Illinois | Rock Falls (725326-04894) | 2006-2023 (13 years) | NSRDB | 2021 / 2014 | `Dixon_IL_RMY_2006-2023.epw` |
+| Ohio | Akron Fulton (724303-14813) | 2010-2024 (15 years) | NSRDB | 2020 / 2014 | `Stow_OH_RMY_2010-2024.epw` |
+| Georgia | Wright Aaf (722090-03875) | 2010-2024 (15 years) | NSRDB | 2011 / 2010 | `Hinesville_GA_RMY_2010-2024.epw` |
+| Alabama | Shelby County Ap (722300-53864) | 2010-2024 (15 years) | NSRDB | 2011 / 2010 | `Alabaster_AL_RMY_2010-2024.epw` |
+| Maine | Auburn-Lewiston (726184-94709) | 2006-2021 (14 years) | NSRDB | 2021 / 2009 | `Lewiston_ME_RMY_2006-2021.epw` |
+| North Carolina | Charlotte-Monroe (723194-53872) | 2010-2024 (15 years) | NSRDB | 2015 / 2010 | `Indian_Trail_NC_RMY_2010-2024.epw` |
+| Maine | Bangor (726070-14606) | 2011-2024 (14 years) | NSRDB | 2021 / 2015 | `Bangor_ME_RMY_2011-2024.epw` |
+| Kentucky | Capital City (724233-53841) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Frankfort_KY_RMY_2010-2024.epw` |
+| California | Oroville (745048-93210) | 2010-2024 (15 years) | NSRDB | 2024 / 2013 | `James_CA_RMY_2010-2024.epw` |
+| California | Paso Robles (723965-93209) | 2010-2024 (15 years) | NSRDB | 2017 / 2013 | `Paso_Robles_CA_RMY_2010-2024.epw` |
+| Oklahoma | Watonga (720342-53947) | 2009-2024 (11 years) | NSRDB | 2022 / 2022 | `Blaine_OK_RMY_2009-2024.epw` |
+| Texas | Texas Gulf Coast Regional (722527-12976) | 2009-2024 (15 years) | NSRDB | 2023 / 2014 | `Lake_Jackson_TX_RMY_2009-2024.epw` |
+| Illinois | Lincoln (744672-04862) | 2009-2024 (15 years) | NSRDB | 2012 / 2014 | `Logan_IL_RMY_2009-2024.epw` |
+| California | California Redwood Coast (725945-24283) | 2010-2024 (15 years) | NSRDB | 2010 / 2013 | `Eureka_CA_RMY_2010-2024.epw` |
+| Mississippi | Moss Point Trent Lott (747688-53858) | 2010-2024 (15 years) | NSRDB | 2023 / 2010 | `Pascagoula_MS_RMY_2010-2024.epw` |
+| Virginia | Winchester (724053-03717) | 2010-2024 (15 years) | NSRDB | 2010 / 2014 | `Winchester_VA_RMY_2010-2024.epw` |
+| West Virginia | Wheeling Ohio County Ap (724275-14894) | 2010-2024 (15 years) | NSRDB | 2024 / 2014 | `Wheeling_WV_RMY_2010-2024.epw` |
+| Texas | Bay City (720273-12981) | 2009-2024 (15 years) | NSRDB | 2023 / 2022 | `Bay_City_TX_RMY_2009-2024.epw` |
+| North Carolina | Coastal Carolina (723095-93719) | 2010-2024 (15 years) | NSRDB | 2011 / 2010 | `New_Bern_NC_RMY_2010-2024.epw` |
+| Ohio | Dayton Wright Brothers (724276-53859) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Miamisburg_OH_RMY_2010-2024.epw` |
+| New York | Farmingdale Republic (744864-54787) | 2010-2024 (15 years) | NSRDB | 2010 / 2015 | `Northport_NY_RMY_2010-2024.epw` |
+| Wyoming | Riverton (726720-24061) | 2008-2024 (15 years) | NSRDB | 2012 / 2023 | `Riverton_WY_RMY_2008-2024.epw` |
+| Washington | Whidbey Island Nas (720749-24255) | 2010-2024 (15 years) | NSRDB | 2010 / 2011 | `Oak_Harbor_WA_RMY_2010-2024.epw` |
+| Minnesota | Owatonna Degner (726568-04961) | 2009-2024 (15 years) | NSRDB | 2012 / 2014 | `Owatonna_MN_RMY_2009-2024.epw` |
+| Pennsylvania | New Castle (720378-00122) | 2008-2024 (13 years) | NSRDB | 2011 / 2015 | `New_Castle_PA_RMY_2008-2024.epw` |
+| New York | Elmira Corning (725156-14748) | 2010-2024 (15 years) | NSRDB | 2020 / 2015 | `Elmira_NY_RMY_2010-2024.epw` |
+| Washington | Walla Walla (727846-24160) | 2010-2024 (15 years) | NSRDB | 2021 / 2017 | `Walla_Walla_WA_RMY_2010-2024.epw` |
+| Virginia | Shannon (724033-03706) | 2006-2024 (15 years) | NSRDB | 2010 / 2015 | `Fredericksburg_VA_RMY_2006-2024.epw` |
+| Oregon | Mcminnville (726881-94273) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `McMinnville_OR_RMY_2010-2024.epw` |
+| West Virginia | North Central West Virginia (724175-03802) | 2010-2024 (15 years) | NSRDB | 2024 / 2014 | `Fairmont_WV_RMY_2010-2024.epw` |
+| Washington | Wenatchee Pangborn (727825-94239) | 2010-2024 (15 years) | NSRDB | 2015 / 2022 | `Wenatchee_WA_RMY_2010-2024.epw` |
+| North Carolina | Davidson County Ap (722079-53888) | 2009-2024 (15 years) | NSRDB | 2015 / 2010 | `Thomasville_NC_RMY_2009-2024.epw` |
+| Wisconsin | Manitowoc County Ap (726455-94897) | 2006-2023 (14 years) | NSRDB | 2006 / 2009 | `Manitowoc_WI_RMY_2006-2023.epw` |
+| Florida | Destin Executive (722069-53853) | 2010-2024 (15 years) | NSRDB | 2023 / 2010 | `Fort_Walton_Beach_FL_RMY_2010-2024.epw` |
+| Arkansas | Hot Springs (723415-03962) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Hot_Springs_AR_RMY_2010-2024.epw` |
+| Illinois | Southern Illinois (724336-93810) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Carbondale_IL_RMY_2010-2024.epw` |
+| South Carolina | Grand Strand (747915-93718) | 2010-2024 (15 years) | NSRDB | 2010 / 2010 | `Myrtle_Beach_SC_RMY_2010-2024.epw` |
+| Illinois | Macomb (722157-04949) | 2006-2024 (15 years) | NSRDB | 2012 / 2014 | `McDonough_IL_RMY_2006-2024.epw` |
+| New Mexico | Socorro (723620-93040) | 2010-2024 (14 years) | NSRDB | 2024 / 2011 | `Socorro_NM_RMY_2010-2024.epw` |
+| Wisconsin | Stevens Point (726426-04895) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Stevens_Point_WI_RMY_2010-2024.epw` |
+| Michigan | Western Michigan (725394-04839) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Holland_MI_RMY_2010-2024.epw` |
 
 ## Quality assurance
 
