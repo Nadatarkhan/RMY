@@ -865,10 +865,10 @@ morning), Laughlin Bullhead, Bullhead City AZ (58 °C, and hours 20 °C below ER
 | Arkansas | Texarkana (723418-13977) | 2010-2024 (15 years) | NSRDB | 2011 / 2014 | `Texarkana_AR_RMY_2010-2024.epw` |
 | Delaware | Dover Afb (724088-13707) | 2010-2024 (15 years) | NSRDB | 2010 / 2015 | `Dover_DE_RMY_2010-2024.epw` |
 | Michigan | Muskegon County Ap (726360-14840) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Muskegon_MI_RMY_2010-2024.epw` |
-| Iowa | Southeast Iowa (725420-14931) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Henderson_IA_RMY_2010-2024.epw` |
+| Iowa | Southeast Iowa (725420-14931) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Burlington_IA_RMY_2010-2024.epw` |
 | Michigan | Toledo Suburban (720275-04872) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Toledo_MI_RMY_2010-2024.epw` |
-| Illinois | Galesburg (722089-94959) | 2008-2023 (15 years) | NSRDB | 2012 / 2014 | `Warren_IL_RMY_2008-2023.epw` |
-| Kansas | Parsons Tri-City (745431-03998) | 2008-2024 (15 years) | NSRDB | 2011 / 2011 | `Independence_KS_RMY_2008-2024.epw` |
+| Illinois | Galesburg (722089-94959) | 2008-2023 (15 years) | NSRDB | 2012 / 2014 | `Galesburg_IL_RMY_2008-2023.epw` |
+| Kansas | Parsons Tri-City (745431-03998) | 2008-2024 (15 years) | NSRDB | 2011 / 2011 | `Parsons_KS_RMY_2008-2024.epw` |
 | Illinois | Mt Vernon Outland (724335-93894) | 2006-2024 (15 years) | NSRDB | 2012 / 2015 | `Mount_Vernon_IL_RMY_2006-2024.epw` |
 | Illinois | Vermilion Regional (722076-94891) | 2007-2024 (15 years) | NSRDB | 2012 / 2014 | `Danville_IL_RMY_2007-2024.epw` |
 | Oregon | Aurora (726959-94281) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `Oregon_City_OR_RMY_2010-2024.epw` |
@@ -888,10 +888,10 @@ station kept here has an hour more than 15 °C from ERA5.
 | State | ASHRAE station (NOAA) | AMY years | Solar | Peak heat / cold year | File |
 |---|---|---|---|---|---|
 | North Carolina | Raleigh Executive (722201-03723) | 2007-2024 (15 years) | NSRDB | 2007 / 2010 | `Sanford_NC_RMY_2007-2024.epw` |
-| Florida | Hernando County Ap (722014-12818) | 2009-2023 (15 years) | NSRDB | 2023 / 2010 | `Pasco_FL_RMY_2009-2023.epw` |
+| Florida | Hernando County Ap (722014-12818) | 2009-2023 (15 years) | NSRDB | 2023 / 2010 | `Spring_Hill_FL_RMY_2009-2023.epw` |
 | Indiana | Porter County Ap (725327-04846) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Portage_IN_RMY_2010-2024.epw` |
 | Wisconsin | West Bend (726413-04875) | 2008-2023 (15 years) | NSRDB | 2012 / 2014 | `West_Bend_WI_RMY_2008-2023.epw` |
-| Oklahoma | Claremore (722091-53940) | 2007-2024 (15 years) | NSRDB | 2011 / 2011 | `Rogers_OK_RMY_2007-2024.epw` |
+| Oklahoma | Claremore (722091-53940) | 2007-2024 (15 years) | NSRDB | 2011 / 2011 | `Claremore_OK_RMY_2007-2024.epw` |
 | Illinois | Pontiac (722171-04889) | 2006-2022 (15 years) | NSRDB | 2012 / 2014 | `Pontiac_IL_RMY_2006-2022.epw` |
 | Florida | Winter Haven (747931-12876) | 2009-2024 (15 years) | NSRDB | 2019 / 2010 | `Winter_Haven_FL_RMY_2009-2024.epw` |
 | Kansas | Garden City (724515-23064) | 2010-2024 (15 years) | NSRDB | 2011 / 2022 | `Garden_City_KS_RMY_2010-2024.epw` |
@@ -904,11 +904,11 @@ station kept here has an hour more than 15 °C from ERA5.
 | North Carolina | Charlotte-Monroe (723194-53872) | 2010-2024 (15 years) | NSRDB | 2015 / 2010 | `Indian_Trail_NC_RMY_2010-2024.epw` |
 | Maine | Bangor (726070-14606) | 2011-2024 (14 years) | NSRDB | 2021 / 2015 | `Bangor_ME_RMY_2011-2024.epw` |
 | Kentucky | Capital City (724233-53841) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Frankfort_KY_RMY_2010-2024.epw` |
-| California | Oroville (745048-93210) | 2010-2024 (15 years) | NSRDB | 2024 / 2013 | `James_CA_RMY_2010-2024.epw` |
+| California | Oroville (745048-93210) | 2010-2024 (15 years) | NSRDB | 2024 / 2013 | `Oroville_CA_RMY_2010-2024.epw` |
 | California | Paso Robles (723965-93209) | 2010-2024 (15 years) | NSRDB | 2017 / 2013 | `Paso_Robles_CA_RMY_2010-2024.epw` |
-| Oklahoma | Watonga (720342-53947) | 2009-2024 (11 years) | NSRDB | 2022 / 2022 | `Blaine_OK_RMY_2009-2024.epw` |
+| Oklahoma | Watonga (720342-53947) | 2009-2024 (11 years) | NSRDB | 2022 / 2022 | `Watonga_OK_RMY_2009-2024.epw` |
 | Texas | Texas Gulf Coast Regional (722527-12976) | 2009-2024 (15 years) | NSRDB | 2023 / 2014 | `Lake_Jackson_TX_RMY_2009-2024.epw` |
-| Illinois | Lincoln (744672-04862) | 2009-2024 (15 years) | NSRDB | 2012 / 2014 | `Logan_IL_RMY_2009-2024.epw` |
+| Illinois | Lincoln (744672-04862) | 2009-2024 (15 years) | NSRDB | 2012 / 2014 | `Lincoln_IL_RMY_2009-2024.epw` |
 | California | California Redwood Coast (725945-24283) | 2010-2024 (15 years) | NSRDB | 2010 / 2013 | `Eureka_CA_RMY_2010-2024.epw` |
 | Mississippi | Moss Point Trent Lott (747688-53858) | 2010-2024 (15 years) | NSRDB | 2023 / 2010 | `Pascagoula_MS_RMY_2010-2024.epw` |
 | Virginia | Winchester (724053-03717) | 2010-2024 (15 years) | NSRDB | 2010 / 2014 | `Winchester_VA_RMY_2010-2024.epw` |
@@ -933,7 +933,7 @@ station kept here has an hour more than 15 °C from ERA5.
 | Arkansas | Hot Springs (723415-03962) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Hot_Springs_AR_RMY_2010-2024.epw` |
 | Illinois | Southern Illinois (724336-93810) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Carbondale_IL_RMY_2010-2024.epw` |
 | South Carolina | Grand Strand (747915-93718) | 2010-2024 (15 years) | NSRDB | 2010 / 2010 | `Myrtle_Beach_SC_RMY_2010-2024.epw` |
-| Illinois | Macomb (722157-04949) | 2006-2024 (15 years) | NSRDB | 2012 / 2014 | `McDonough_IL_RMY_2006-2024.epw` |
+| Illinois | Macomb (722157-04949) | 2006-2024 (15 years) | NSRDB | 2012 / 2014 | `Macomb_IL_RMY_2006-2024.epw` |
 | New Mexico | Socorro (723620-93040) | 2010-2024 (14 years) | NSRDB | 2024 / 2011 | `Socorro_NM_RMY_2010-2024.epw` |
 | Wisconsin | Stevens Point (726426-04895) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Stevens_Point_WI_RMY_2010-2024.epw` |
 | Michigan | Western Michigan (725394-04839) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Holland_MI_RMY_2010-2024.epw` |
