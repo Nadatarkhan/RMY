@@ -1,8 +1,8 @@
-# Representative Meteorological Years (RMYs): 746 cities
+# Representative Meteorological Years (RMYs): 796 cities
 
 20 US cities, one per US climate zone (ASHRAE 169, 1A to 8), 20 international cities, 56 world
 capitals, 20 US state capitals, 100 more capitals and major cities, 100 more US major cities, 184
-more US cities and 246 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
+more US cities and 296 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
 years inserted (Tarkhan et al. 2025), built end to end from a NOAA station number with this
 repository's code:
 
@@ -1002,6 +1002,69 @@ July evening), Pullman-Moscow WA (-17 °C on a June night), Jacksonville IL (-38
 | Michigan | St Clair County Intl (725384-04888) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Port_Huron_MI_RMY_2010-2024.epw` |
 | Pennsylvania | Williamsport (725140-14778) | 2010-2024 (15 years) | NSRDB | 2020 / 2014 | `Williamsport_PA_RMY_2010-2024.epw` |
 | Georgia | Statesboro (747805-63818) | 2007-2024 (15 years) | NSRDB | 2008 / 2010 | `Statesboro_GA_RMY_2007-2024.epw` |
+
+## ASHRAE design-condition stations, batch 6 (50)
+
+The next 60 stations of the same ranking, built the same way and named after the town each station serves. 10 were left
+out for sensor failures in NOAA's records, each more than 15 °C away from ERA5 at the station: Burlington WI (43 °C in
+January), Big Spring TX (61 °C in April), McCampbell-Porter, Ingleside TX (about 40 summer hours more than 15 °C too
+cold), Kingsville NAS TX (-17 °C on a January evening), North Bend, Coos Bay OR (0 °C on an October afternoon), Twentynine
+Palms CA (43 °C on a December night), Metropolis IL (-38 °C in April), Seattle King County Intl WA (-17 °C in January),
+Newton KS (-24 °C on a March morning, about 19 °C below ERA5) and Rock Springs WY (+6 to +18 °C over a December night and
+day, about 17 °C above ERA5). No station kept here has an hour more than 15 °C from ERA5.
+
+| State | ASHRAE station (NOAA) | AMY years | Solar | Peak heat / cold year | File |
+|---|---|---|---|---|---|
+| Tennessee | Oak Ridge (724270-53868) | 2011-2024 (14 years) | NSRDB | 2016 / 2014 | `Oak_Ridge_TN_RMY_2011-2024.epw` |
+| Alabama | Folsom Field (722031-63839) | 2008-2024 (15 years) | NSRDB | 2012 / 2010 | `Cullman_AL_RMY_2008-2024.epw` |
+| North Carolina | Johnston (722131-03713) | 2006-2024 (15 years) | NSRDB | 2011 / 2010 | `Smithfield_NC_RMY_2006-2024.epw` |
+| Utah | Cedar City (724755-93129) | 2010-2024 (15 years) | NSRDB | 2020 / 2013 | `Cedar_City_UT_RMY_2010-2024.epw` |
+| North Carolina | Harnett Regional (746936-03712) | 2006-2024 (13 years) | NSRDB | 2007 / 2014 | `Lillington_NC_RMY_2006-2024.epw` |
+| Minnesota | Austin (727566-04902) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Austin_MN_RMY_2010-2024.epw` |
+| Iowa | Mason City (725485-14940) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Mason_City_IA_RMY_2010-2024.epw` |
+| California | China Lake (746120-93104) | 2008-2024 (14 years) | NSRDB | 2024 / 2013 | `Ridgecrest_CA_RMY_2008-2024.epw` |
+| Kansas | Dodge City (724510-13985) | 2010-2024 (15 years) | NSRDB | 2011 / 2014 | `Dodge_City_KS_RMY_2010-2024.epw` |
+| Minnesota | Winona (726588-04956) | 2008-2024 (15 years) | NSRDB | 2012 / 2014 | `Winona_MN_RMY_2008-2024.epw` |
+| Illinois | Greater Kankakee (722127-04880) | 2010-2024 (15 years) | NSRDB | 2010 / 2014 | `Kankakee_IL_RMY_2010-2024.epw` |
+| Alabama | Cairns Aaf (722269-03850) | 2010-2024 (15 years) | NSRDB | 2011 / 2010 | `Enterprise_AL_RMY_2010-2024.epw` |
+| Minnesota | Buffalo (722114-54901) | 2007-2024 (15 years) | NSRDB | 2007 / 2014 | `Buffalo_MN_RMY_2007-2024.epw` |
+| Minnesota | Worthington (726587-94927) | 2006-2024 (15 years) | NSRDB | 2012 / 2014 | `Worthington_MN_RMY_2006-2024.epw` |
+| New Hampshire | Laconia (726155-54736) | 2006-2023 (15 years) | NSRDB | 2018 / 2015 | `Laconia_NH_RMY_2006-2023.epw` |
+| Idaho | Rexburg Madison County Ap (726818-94194) | 2008-2024 (15 years) | NSRDB | 2022 / 2022 | `Rexburg_ID_RMY_2008-2024.epw` |
+| New Jersey | Aeroflex-Andover (724077-54779) | 2010-2024 (15 years) | NSRDB | 2022 / 2015 | `Andover_NJ_RMY_2010-2024.epw` |
+| Virginia | Blue Ridge (745985-63806) | 2010-2024 (15 years) | NSRDB | 2011 / 2016 | `Martinsville_VA_RMY_2010-2024.epw` |
+| Ohio | Zanesville (724286-93824) | 2010-2024 (15 years) | NSRDB | 2016 / 2014 | `Zanesville_OH_RMY_2010-2024.epw` |
+| South Dakota | Aberdeen (726590-14929) | 2010-2024 (15 years) | NSRDB | 2021 / 2014 | `Aberdeen_SD_RMY_2010-2024.epw` |
+| North Carolina | Asheboro (746935-03709) | 2008-2024 (15 years) | NSRDB | 2008 / 2015 | `Asheboro_NC_RMY_2008-2024.epw` |
+| Iowa | Fort Dodge (725490-94933) | 2009-2023 (15 years) | NSRDB | 2012 / 2014 | `Fort_Dodge_IA_RMY_2009-2023.epw` |
+| Oklahoma | Ponca City (724530-13969) | 2010-2024 (15 years) | NSRDB | 2011 / 2014 | `Ponca_City_OK_RMY_2010-2024.epw` |
+| Kansas | Emporia (724556-13989) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Emporia_KS_RMY_2010-2024.epw` |
+| North Carolina | Statesville (723055-63816) | 2009-2024 (15 years) | NSRDB | 2015 / 2010 | `Statesville_NC_RMY_2009-2024.epw` |
+| Mississippi | Columbus Afb (723306-13825) | 2009-2024 (15 years) | NSRDB | 2010 / 2010 | `Columbus_MS_RMY_2009-2024.epw` |
+| Kansas | Strother Field (724502-13932) | 2010-2024 (15 years) | NSRDB | 2011 / 2014 | `Winfield_KS_RMY_2010-2024.epw` |
+| Nebraska | North Platte (725620-24023) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `North_Platte_NE_RMY_2010-2024.epw` |
+| Virginia | Mountian Empire (724056-63805) | 2006-2024 (14 years) | NSRDB | 2007 / 2022 | `Marion_VA_RMY_2006-2024.epw` |
+| Arkansas | Little Rock Afb (723405-03930) | 2010-2024 (15 years) | NSRDB | 2012 / 2010 | `Jacksonville_AR_RMY_2010-2024.epw` |
+| West Virginia | Greenbrier Valley (724127-53801) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Lewisburg_WV_RMY_2010-2024.epw` |
+| Texas | Corsicana (722469-53912) | 2009-2024 (15 years) | NSRDB | 2011 / 2011 | `Corsicana_TX_RMY_2009-2024.epw` |
+| Iowa | Muscatine (725487-04950) | 2006-2024 (15 years) | NSRDB | 2012 / 2014 | `Muscatine_IA_RMY_2006-2024.epw` |
+| North Carolina | Boone (722198-63819) | 2005-2022 (15 years) | NSRDB | 2006 / 2014 | `Boone_NC_RMY_2005-2022.epw` |
+| Nebraska | Western Nebraska (725660-24028) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Scottsbluff_NE_RMY_2010-2024.epw` |
+| New Hampshire | Keene Dillant-Hopkins (726165-94721) | 2007-2024 (12 years) | NSRDB | 2012 / 2015 | `Keene_NH_RMY_2007-2024.epw` |
+| Wisconsin | Door County Cherryland Ap (726458-04824) | 2007-2024 (15 years) | NSRDB | 2022 / 2019 | `Sturgeon_Bay_WI_RMY_2007-2024.epw` |
+| Kansas | Hill City (724655-93990) | 2009-2023 (15 years) | NSRDB | 2012 / 2022 | `Hill_City_KS_RMY_2009-2023.epw` |
+| Kentucky | Fort Knox (724240-13807) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Fort_Knox_KY_RMY_2010-2024.epw` |
+| California | Barstow-Daggett (723815-23161) | 2010-2024 (15 years) | NSRDB | 2024 / 2013 | `Barstow_CA_RMY_2010-2024.epw` |
+| Alabama | Anniston (722287-13871) | 2010-2024 (15 years) | NSRDB | 2011 / 2010 | `Anniston_AL_RMY_2010-2024.epw` |
+| California | Tehachapi (749171-00479) | 2010-2024 (12 years) | NSRDB | 2024 / 2011 | `Tehachapi_CA_RMY_2010-2024.epw` |
+| Texas | Kerrville (722537-12961) | 2010-2024 (15 years) | NSRDB | 2023 / 2022 | `Kerrville_TX_RMY_2010-2024.epw` |
+| New Mexico | Gallup (723627-23081) | 2008-2024 (15 years) | NSRDB | 2020 / 2011 | `Gallup_NM_RMY_2008-2024.epw` |
+| Texas | Hale County Ap (722174-23097) | 2009-2024 (15 years) | NSRDB | 2011 / 2022 | `Plainview_TX_RMY_2009-2024.epw` |
+| South Dakota | Brookings (726515-94902) | 2006-2024 (15 years) | NSRDB | 2012 / 2008 | `Brookings_SD_RMY_2006-2024.epw` |
+| Louisiana | Ruston (722251-53958) | 2007-2020 (11 years) | NSRDB | 2011 / 2014 | `Ruston_LA_RMY_2007-2020.epw` |
+| Georgia | Winder Borrow (747809-03832) | 2006-2024 (14 years) | NSRDB | 2011 / 2010 | `Winder_GA_RMY_2006-2024.epw` |
+| Louisiana | Polk Aaf (722390-03931) | 2010-2024 (15 years) | NSRDB | 2011 / 2014 | `Leesville_LA_RMY_2010-2024.epw` |
+| Florida | Jacksonville Craig (747820-53860) | 2010-2024 (15 years) | NSRDB | 2011 / 2010 | `Jacksonville_FL_747820_RMY_2010-2024.epw` |
 
 ## Quality assurance
 
