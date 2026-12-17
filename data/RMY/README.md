@@ -1,8 +1,8 @@
-# Representative Meteorological Years (RMYs): 693 cities
+# Representative Meteorological Years (RMYs): 746 cities
 
 20 US cities, one per US climate zone (ASHRAE 169, 1A to 8), 20 international cities, 56 world
 capitals, 20 US state capitals, 100 more capitals and major cities, 100 more US major cities, 184
-more US cities and 193 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
+more US cities and 246 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
 years inserted (Tarkhan et al. 2025), built end to end from a NOAA station number with this
 repository's code:
 
@@ -937,6 +937,71 @@ station kept here has an hour more than 15 °C from ERA5.
 | New Mexico | Socorro (723620-93040) | 2010-2024 (14 years) | NSRDB | 2024 / 2011 | `Socorro_NM_RMY_2010-2024.epw` |
 | Wisconsin | Stevens Point (726426-04895) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Stevens_Point_WI_RMY_2010-2024.epw` |
 | Michigan | Western Michigan (725394-04839) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Holland_MI_RMY_2010-2024.epw` |
+
+## ASHRAE design-condition stations, batch 5 (53)
+
+The next 60 stations of the same ranking, built the same way; from this batch on, files are named after the town the
+station serves. 7 were left out for sensor failures in NOAA's records, each more than 15 °C away from ERA5 at the
+station: Baldwin County AP, Milledgeville GA (about 80 hours 10-15 °C too cold in summer), Bainbridge GA (-7 °C on a June
+afternoon), Triangle North Executive, Wake Forest NC (59 °C on a November night), Alamogordo White Sands NM (-7 °C on a
+July evening), Pullman-Moscow WA (-17 °C on a June night), Jacksonville IL (-38 °C in October) and Cairo IL (39 °C at
+3 am). No station kept here has an hour more than 15 °C from ERA5.
+
+| State | ASHRAE station (NOAA) | AMY years | Solar | Peak heat / cold year | File |
+|---|---|---|---|---|---|
+| Nebraska | Kearney (725526-14905) | 2009-2024 (15 years) | NSRDB | 2012 / 2014 | `Kearney_NE_RMY_2009-2024.epw` |
+| Illinois | Coles County Ap (725317-53802) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Mattoon_IL_RMY_2010-2024.epw` |
+| Arkansas | Russellville (723429-53920) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Russellville_AR_RMY_2010-2024.epw` |
+| Louisiana | Slidell (722330-53865) | 2010-2024 (15 years) | NSRDB | 2023 / 2010 | `Slidell_LA_RMY_2010-2024.epw` |
+| Wisconsin | Clintonville (726502-54832) | 2008-2024 (15 years) | NSRDB | 2012 / 2014 | `Clintonville_WI_RMY_2008-2024.epw` |
+| Illinois | Albertus (722082-04876) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Freeport_IL_RMY_2010-2024.epw` |
+| Georgia | Cartersville (722156-53873) | 2009-2023 (15 years) | NSRDB | 2010 / 2014 | `Cartersville_GA_RMY_2009-2023.epw` |
+| Texas | Fort Worth Nas (722595-13911) | 2009-2024 (15 years) | NSRDB | 2011 / 2011 | `Weatherford_TX_RMY_2009-2024.epw` |
+| Iowa | Oskaloosa (720351-54919) | 2006-2024 (14 years) | NSRDB | 2012 / 2014 | `Ottumwa_IA_RMY_2006-2024.epw` |
+| Oklahoma | Bartlesville (723565-03959) | 2010-2024 (15 years) | NSRDB | 2011 / 2011 | `Bartlesville_OK_RMY_2010-2024.epw` |
+| Texas | Del Rio (722610-22010) | 2010-2024 (15 years) | NSRDB | 2023 / 2011 | `Del_Rio_TX_RMY_2010-2024.epw` |
+| North Carolina | Goldsboro-Wayne (746940-03708) | 2009-2024 (15 years) | NSRDB | 2010 / 2010 | `Goldsboro_NC_RMY_2009-2024.epw` |
+| Wisconsin | Langlade County Ap (726626-04864) | 2009-2023 (15 years) | NSRDB | 2011 / 2014 | `Antigo_WI_RMY_2009-2023.epw` |
+| Delaware | Delaware Coastal (724093-13764) | 2010-2024 (15 years) | NSRDB | 2012 / 2015 | `Georgetown_DE_RMY_2010-2024.epw` |
+| California | Hollister (749179-00392) | 2010-2024 (14 years) | NSRDB | 2020 / 2013 | `Hollister_CA_RMY_2010-2024.epw` |
+| Texas | Angelina County Ap (722446-93987) | 2010-2024 (15 years) | NSRDB | 2011 / 2010 | `Lufkin_TX_RMY_2010-2024.epw` |
+| Mississippi | Tupelo (723320-93862) | 2010-2024 (15 years) | NSRDB | 2022 / 2010 | `Tupelo_MS_RMY_2010-2024.epw` |
+| Oregon | Sexton Summit (725975-24235) | 2009-2023 (15 years) | NSRDB | 2021 / 2013 | `Grants_Pass_OR_RMY_2009-2023.epw` |
+| Ohio | Wayne County Ap (725216-04842) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Wooster_OH_RMY_2010-2024.epw` |
+| Maine | Augusta (726185-14605) | 2010-2024 (15 years) | NSRDB | 2021 / 2015 | `Augusta_ME_RMY_2010-2024.epw` |
+| Virginia | Culpeper (723098-93798) | 2009-2024 (15 years) | NSRDB | 2010 / 2015 | `Culpeper_VA_RMY_2009-2024.epw` |
+| South Carolina | Pickens County Ap (720744-00271) | 2011-2024 (10 years) | NSRDB | 2011 / 2018 | `Easley_SC_RMY_2011-2024.epw` |
+| New York | Glenn Falls Bennett (725220-14750) | 2010-2024 (15 years) | NSRDB | 2010 / 2015 | `Glens_Falls_NY_RMY_2010-2024.epw` |
+| Arizona | Payson (723745-00374) | 2011-2024 (13 years) | NSRDB | 2020 / 2013 | `Payson_AZ_RMY_2011-2024.epw` |
+| North Carolina | Lumberton (723108-13776) | 2006-2024 (15 years) | NSRDB | 2015 / 2010 | `Lumberton_NC_RMY_2006-2024.epw` |
+| Arkansas | Baxter County Ap (723439-53918) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Mountain_Home_AR_RMY_2010-2024.epw` |
+| Texas | Nacogdoches (722499-53948) | 2007-2023 (11 years) | NSRDB | 2023 / 2014 | `Nacogdoches_TX_RMY_2007-2023.epw` |
+| Montana | Butte Mooney (727740-24135) | 2009-2024 (15 years) | NSRDB | 2024 / 2022 | `Butte_MT_RMY_2009-2024.epw` |
+| Georgia | Dalton (722154-53885) | 2006-2024 (15 years) | NSRDB | 2007 / 2010 | `Dalton_GA_RMY_2006-2024.epw` |
+| Wisconsin | Marshfield (726574-94985) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Marshfield_WI_RMY_2010-2024.epw` |
+| Pennsylvania | Penn Valley (725105-14770) | 2010-2024 (15 years) | NSRDB | 2010 / 2015 | `Lewisburg_PA_RMY_2010-2024.epw` |
+| Pennsylvania | Chester County Ap (720408-00136) | 2009-2024 (15 years) | NSRDB | 2011 / 2015 | `West_Chester_PA_RMY_2009-2024.epw` |
+| Mississippi | Golden Triangle (723307-53893) | 2008-2024 (15 years) | NSRDB | 2011 / 2014 | `Starkville_MS_RMY_2008-2024.epw` |
+| Ohio | Northeast Ohio (725256-04857) | 2010-2024 (15 years) | NSRDB | 2012 / 2015 | `Ashtabula_OH_RMY_2010-2024.epw` |
+| Texas | Avenger Field (722192-23033) | 2008-2022 (14 years) | NSRDB | 2022 / 2022 | `Sweetwater_TX_RMY_2008-2022.epw` |
+| Wyoming | Laramie (725645-24022) | 2010-2024 (15 years) | NSRDB | 2024 / 2011 | `Laramie_WY_RMY_2010-2024.epw` |
+| West Virginia | Mid-Ohio Valley (724273-03804) | 2008-2024 (15 years) | NSRDB | 2024 / 2015 | `Parkersburg_WV_RMY_2008-2024.epw` |
+| Indiana | Michigan City Municipal (726358-00384) | 2012-2022 (10 years) | NSRDB | 2012 / 2014 | `Michigan_City_IN_RMY_2012-2022.epw` |
+| New York | Oswego County Ap (725146-54773) | 2010-2024 (15 years) | NSRDB | 2016 / 2015 | `Oswego_NY_RMY_2010-2024.epw` |
+| South Dakota | Black Hills (726605-00386) | 2011-2024 (12 years) | NSRDB | 2012 / 2014 | `Sturgis_SD_RMY_2011-2024.epw` |
+| New York | Hudson Valley (725036-14757) | 2010-2024 (15 years) | NSRDB | 2022 / 2015 | `Poughkeepsie_NY_RMY_2010-2024.epw` |
+| Arkansas | Searcy (722188-53985) | 2008-2024 (13 years) | NSRDB | 2010 / 2014 | `Searcy_AR_RMY_2008-2024.epw` |
+| Louisiana | Vicksburg Tallulah (722488-03996) | 2010-2024 (15 years) | NSRDB | 2023 / 2014 | `Vicksburg_MS_RMY_2010-2024.epw` |
+| Louisiana | Acadiana (722314-53915) | 2010-2024 (15 years) | NSRDB | 2023 / 2010 | `New_Iberia_LA_RMY_2010-2024.epw` |
+| Wyoming | Gillette Northeast Wyoming (726650-94023) | 2009-2024 (15 years) | NSRDB | 2012 / 2014 | `Gillette_WY_RMY_2009-2024.epw` |
+| Pennsylvania | Clearfield-Lawrence Township (725119-54792) | 2009-2024 (15 years) | NSRDB | 2024 / 2015 | `Clearfield_PA_RMY_2009-2024.epw` |
+| Texas | Mid-Way (720299-53966) | 2006-2022 (14 years) | NSRDB | 2022 / 2022 | `Waxahachie_TX_RMY_2006-2022.epw` |
+| New York | Ithaca Tompkins (725155-94761) | 2010-2024 (15 years) | NSRDB | 2012 / 2015 | `Ithaca_NY_RMY_2010-2024.epw` |
+| South Carolina | Aiken (720601-00193) | 2010-2024 (12 years) | NSRDB | 2010 / 2010 | `Aiken_SC_RMY_2010-2024.epw` |
+| Illinois | Centralia (744657-53887) | 2008-2024 (15 years) | NSRDB | 2012 / 2014 | `Centralia_IL_RMY_2008-2024.epw` |
+| Michigan | St Clair County Intl (725384-04888) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Port_Huron_MI_RMY_2010-2024.epw` |
+| Pennsylvania | Williamsport (725140-14778) | 2010-2024 (15 years) | NSRDB | 2020 / 2014 | `Williamsport_PA_RMY_2010-2024.epw` |
+| Georgia | Statesboro (747805-63818) | 2007-2024 (15 years) | NSRDB | 2008 / 2010 | `Statesboro_GA_RMY_2007-2024.epw` |
 
 ## Quality assurance
 
