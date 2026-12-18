@@ -1,8 +1,8 @@
-# Representative Meteorological Years (RMYs): 946 cities
+# Representative Meteorological Years (RMYs): 994 cities
 
 20 US cities, one per US climate zone (ASHRAE 169, 1A to 8), 20 international cities, 56 world
 capitals, 20 US state capitals, 100 more capitals and major cities, 100 more US major cities, 184
-more US cities and 446 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
+more US cities and 494 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
 years inserted (Tarkhan et al. 2025), built end to end from a NOAA station number with this
 repository's code:
 
@@ -1254,6 +1254,68 @@ coolest stations (most of Alaska) heat-wave severity is measured above the stati
 | Alaska | Yakutat (703610-25339) | 2010-2024 (15 years) | NSRDB | 2019 / 2012 | `Yakutat_AK_RMY_2010-2024.epw` |
 | Montana | Wolf Point Clayton (727686-94017) | 2010-2024 (15 years) | NSRDB | 2021 / 2011 | `Wolf_Point_MT_RMY_2010-2024.epw` |
 | Alaska | Sparrevohn (702350-26534) | 2006-2022 (13 years) | PVGIS-ERA5 | 2019 / 2009 | `Sparrevohn_AK_RMY_2006-2022.epw` |
+
+## ASHRAE design-condition stations, batch 10 (48)
+
+The next 60 stations of the same ranking, built the same way and named after the town each station serves, mostly in
+the Mountain West and Great Plains, plus Key West FL and Kahului HI. Heat-wave severity at the coolest stations is
+measured above the station's own hot-day threshold (see Updates). Anaktuvuk Pass, Selawik, Cape Romanzof and
+Minchumina AK, Cando ND and Saguache CO had fewer than 10 complete years and were not built. 6 were left out for
+sensor failures in NOAA's records, each with hours more than 15 °C away from ERA5 at the station: Middleton Island AK
+(29 °C in December), Cape Newenham AK (38 °C in July), Kekaha HI (Barking Sands, -14 °C in April), Flag Island MN (46 °C
+on a June evening), Terrell County TX (-17 °C in June) and Pagosa Springs CO (Stevens Field, -51 °C). No station kept
+here has an hour more than 15 °C from ERA5.
+
+| State | ASHRAE station (NOAA) | AMY years | Solar | Peak heat / cold year | File |
+|---|---|---|---|---|---|
+| Nevada | Tonopah (724855-23153) | 2008-2024 (15 years) | NSRDB | 2021 / 2013 | `Tonopah_NV_RMY_2008-2024.epw` |
+| Alaska | Nome Ap (702000-26617) | 2008-2022 (15 years) | PVGIS-ERA5 | 2014 / 2012 | `Nome_AK_RMY_2008-2022.epw` |
+| Texas | Alpine (720151-03049) | 2009-2023 (15 years) | NSRDB | 2023 / 2011 | `Alpine_TX_RMY_2009-2023.epw` |
+| Montana | Baker (726777-94055) | 2010-2024 (15 years) | NSRDB | 2021 / 2019 | `Baker_MT_RMY_2010-2024.epw` |
+| Colorado | Kit Carson County Ap (724689-03026) | 2009-2023 (15 years) | NSRDB | 2012 / 2014 | `Burlington_CO_RMY_2009-2023.epw` |
+| Idaho | Challis (722142-04114) | 2009-2024 (15 years) | NSRDB | 2018 / 2017 | `Challis_ID_RMY_2009-2024.epw` |
+| Nevada | Ely (724860-23154) | 2009-2024 (15 years) | NSRDB | 2020 / 2013 | `Ely_NV_RMY_2009-2024.epw` |
+| Oregon | Burns (726830-94185) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `Burns_OR_RMY_2010-2024.epw` |
+| Florida | Key West Intl (722010-12836) | 2010-2024 (15 years) | NSRDB | 2023 / 2010 | `Key_West_FL_RMY_2010-2024.epw` |
+| New Mexico | Raton (722678-23052) | 2009-2024 (15 years) | NSRDB | 2011 / 2022 | `Raton_NM_RMY_2009-2024.epw` |
+| Nebraska | Valentine (725670-24032) | 2009-2024 (15 years) | NSRDB | 2012 / 2009 | `Valentine_NE_RMY_2009-2024.epw` |
+| Nevada | Winnemucca (725830-24128) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `Winnemucca_NV_RMY_2010-2024.epw` |
+| Arizona | Page (723710-03162) | 2010-2024 (15 years) | NSRDB | 2024 / 2013 | `Page_AZ_RMY_2010-2024.epw` |
+| Montana | Havre (727770-94012) | 2010-2024 (15 years) | NSRDB | 2021 / 2019 | `Havre_MT_RMY_2010-2024.epw` |
+| Hawaii | Kahului Ap (911900-22516) | 2010-2024 (15 years) | NSRDB | 2019 / 2012 | `Kahului_HI_RMY_2010-2024.epw` |
+| Montana | Lewistown (726776-24036) | 2010-2024 (15 years) | NSRDB | 2021 / 2019 | `Lewistown_MT_RMY_2010-2024.epw` |
+| Wyoming | Yellowstone Regional (726700-24045) | 2007-2024 (15 years) | NSRDB | 2007 / 2022 | `Cody_WY_RMY_2007-2024.epw` |
+| Utah | Wendover (725810-24193) | 2006-2023 (15 years) | NSRDB | 2021 / 2009 | `Wendover_UT_RMY_2006-2023.epw` |
+| Idaho | Mccall (725864-94182) | 2009-2024 (15 years) | NSRDB | 2021 / 2009 | `McCall_ID_RMY_2009-2024.epw` |
+| Michigan | Gogebic-Iron County Ap (727445-94926) | 2007-2024 (15 years) | NSRDB | 2021 / 2019 | `Ironwood_MI_RMY_2007-2024.epw` |
+| Montana | Cut Bank (727690-24137) | 2010-2024 (15 years) | NSRDB | 2021 / 2019 | `Cut_Bank_MT_RMY_2010-2024.epw` |
+| Oregon | Rome State (726875-94107) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `Rome_OR_RMY_2010-2024.epw` |
+| North Dakota | Jamestown (727535-14919) | 2010-2024 (15 years) | NSRDB | 2021 / 2022 | `Jamestown_ND_RMY_2010-2024.epw` |
+| Wyoming | Big Piney-Marbleton (726710-24164) | 2009-2024 (15 years) | NSRDB | 2021 / 2019 | `Big_Piney_WY_RMY_2009-2024.epw` |
+| Arizona | Safford (722747-93084) | 2010-2024 (15 years) | NSRDB | 2020 / 2011 | `Safford_AZ_RMY_2010-2024.epw` |
+| Minnesota | International Falls (727470-14918) | 2009-2024 (15 years) | NSRDB | 2021 / 2014 | `International_Falls_MN_RMY_2009-2024.epw` |
+| Wyoming | Rawlins (726690-24057) | 2011-2024 (13 years) | NSRDB | 2021 / 2013 | `Rawlins_WY_RMY_2011-2024.epw` |
+| Colorado | Lamar (724636-03013) | 2010-2024 (15 years) | NSRDB | 2012 / 2011 | `Lamar_CO_RMY_2010-2024.epw` |
+| California | Eastern Sierra (724800-23157) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `Mammoth_Lakes_CA_RMY_2010-2024.epw` |
+| South Dakota | Pine Ridge (726517-94039) | 2008-2024 (15 years) | NSRDB | 2012 / 2014 | `Pine_Ridge_SD_RMY_2008-2024.epw` |
+| Utah | Vernal (725705-94030) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `Vernal_UT_RMY_2010-2024.epw` |
+| Idaho | Lowell (725784-04109) | 2009-2024 (15 years) | NSRDB | 2015 / 2009 | `Lowell_ID_RMY_2009-2024.epw` |
+| Montana | Jordan (727684-94051) | 2010-2024 (15 years) | NSRDB | 2021 / 2010 | `Jordan_MT_RMY_2010-2024.epw` |
+| Mississippi | Greenwood-Leflore (747580-13978) | 2010-2024 (15 years) | NSRDB | 2023 / 2014 | `Greenwood_MS_RMY_2010-2024.epw` |
+| South Dakota | Faith (726539-94056) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Faith_SD_RMY_2010-2024.epw` |
+| South Dakota | Mobridge (726685-94052) | 2010-2024 (15 years) | NSRDB | 2021 / 2011 | `Mobridge_SD_RMY_2010-2024.epw` |
+| Washington | Omak (727890-94197) | 2010-2024 (15 years) | NSRDB | 2021 / 2022 | `Omak_WA_RMY_2010-2024.epw` |
+| Montana | Miles City (742300-24037) | 2010-2024 (15 years) | NSRDB | 2012 / 2019 | `Miles_City_MT_RMY_2010-2024.epw` |
+| Colorado | Colorado Plains (724698-24015) | 2009-2024 (15 years) | NSRDB | 2012 / 2014 | `Akron_CO_RMY_2009-2024.epw` |
+| Wyoming | Sheridan (726660-24029) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Sheridan_WY_RMY_2010-2024.epw` |
+| North Dakota | Dickinson Roosevelt (727630-24012) | 2009-2024 (15 years) | NSRDB | 2012 / 2009 | `Dickinson_ND_RMY_2009-2024.epw` |
+| New Mexico | Clayton (723600-23051) | 2010-2024 (15 years) | NSRDB | 2012 / 2022 | `Clayton_NM_RMY_2010-2024.epw` |
+| California | Alturas (725958-94299) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `Alturas_CA_RMY_2010-2024.epw` |
+| Nebraska | O’Neill (725566-04957) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `ONeill_NE_RMY_2010-2024.epw` |
+| Oklahoma | West Woodward (722152-53957) | 2006-2024 (15 years) | NSRDB | 2011 / 2022 | `Woodward_OK_RMY_2006-2024.epw` |
+| Michigan | Pointe Aux Barques (725386-94898) | 2008-2023 (15 years) | NSRDB | 2013 / 2015 | `Port_Austin_MI_RMY_2008-2023.epw` |
+| Utah | Canyonlands Field (724776-93075) | 2009-2024 (15 years) | NSRDB | 2020 / 2009 | `Moab_UT_RMY_2009-2024.epw` |
+| New York | Massena (726223-94725) | 2010-2024 (15 years) | NSRDB | 2020 / 2015 | `Massena_NY_RMY_2010-2024.epw` |
 
 ## Quality assurance
 
