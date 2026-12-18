@@ -1,8 +1,8 @@
-# Representative Meteorological Years (RMYs): 847 cities
+# Representative Meteorological Years (RMYs): 900 cities
 
 20 US cities, one per US climate zone (ASHRAE 169, 1A to 8), 20 international cities, 56 world
 capitals, 20 US state capitals, 100 more capitals and major cities, 100 more US major cities, 184
-more US cities and 347 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
+more US cities and 400 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
 years inserted (Tarkhan et al. 2025), built end to end from a NOAA station number with this
 repository's code:
 
@@ -1128,6 +1128,71 @@ afternoon), Currituck County Regional NC (-38 °C in January), Scott AFB, Bellev
 | Oregon | Pendleton Eastern Oregon (726880-24155) | 2010-2024 (15 years) | NSRDB | 2021 / 2017 | `Pendleton_OR_RMY_2010-2024.epw` |
 | Pennsylvania | Altoona-Blair County Ap (725126-14736) | 2010-2024 (15 years) | NSRDB | 2011 / 2015 | `Altoona_PA_RMY_2010-2024.epw` |
 | Pennsylvania | Lafayette Hill (720304-64752) | 2007-2024 (15 years) | NSRDB | 2010 / 2015 | `Blue_Bell_PA_RMY_2007-2024.epw` |
+
+## ASHRAE design-condition stations, batch 8 (53)
+
+The next 60 stations of the same ranking, built the same way and named after the town each station serves. Two had fewer
+than 10 complete years and were not built. 5 were left out for sensor failures in NOAA's records: Halifax Northampton,
+Roanoke Rapids NC (-36 °C in August), Monterey CA (-14 °C on a November night), Columbus Rickenbacker OH (49 °C on a July
+night) and Edwards AFB North, California City CA (-17 °C on a September afternoon), each more than 15 °C away from ERA5 at
+the station, and Calhoun County, Port Lavaca TX, whose RMY took a January day with a -39 °C dew point. No station kept
+here has an hour more than 15 °C from ERA5.
+
+| State | ASHRAE station (NOAA) | AMY years | Solar | Peak heat / cold year | File |
+|---|---|---|---|---|---|
+| Minnesota | Chisholm-Hibbing (727455-94931) | 2010-2024 (15 years) | NSRDB | 2013 / 2014 | `Hibbing_MN_RMY_2010-2024.epw` |
+| Wisconsin | Dodge County Ap (726509-04898) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Juneau_WI_RMY_2010-2024.epw` |
+| Oklahoma | Durant (742513-53937) | 2007-2024 (15 years) | NSRDB | 2011 / 2014 | `Durant_OK_RMY_2007-2024.epw` |
+| California | Truckee-Tahoe (725846-93201) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `Truckee_CA_RMY_2010-2024.epw` |
+| Wisconsin | Menomonie (720327-04995) | 2009-2024 (15 years) | NSRDB | 2012 / 2014 | `Menomonie_WI_RMY_2009-2024.epw` |
+| Oklahoma | Chickasha (722071-53935) | 2008-2024 (15 years) | NSRDB | 2011 / 2022 | `Chickasha_OK_RMY_2008-2024.epw` |
+| Oklahoma | Tahlequah (722199-53956) | 2010-2024 (15 years) | NSRDB | 2011 / 2011 | `Tahlequah_OK_RMY_2010-2024.epw` |
+| Kansas | Great Bend (724517-13940) | 2008-2024 (15 years) | NSRDB | 2012 / 2022 | `Great_Bend_KS_RMY_2008-2024.epw` |
+| Texas | Gatesville (722323-00362) | 2006-2024 (14 years) | NSRDB | 2011 / 2018 | `Gatesville_TX_RMY_2006-2024.epw` |
+| California | Ukiah (725905-23275) | 2010-2024 (15 years) | NSRDB | 2024 / 2013 | `Ukiah_CA_RMY_2010-2024.epw` |
+| North Carolina | Laurinburg-Maxton (723109-93782) | 2010-2024 (15 years) | NSRDB | 2022 / 2010 | `Laurinburg_NC_RMY_2010-2024.epw` |
+| Texas | Garner Field (722202-12985) | 2009-2024 (15 years) | NSRDB | 2023 / 2022 | `Uvalde_TX_RMY_2009-2024.epw` |
+| Maine | Waterville Lafleur (726073-14615) | 2006-2023 (13 years) | NSRDB | 2021 / 2014 | `Waterville_ME_RMY_2006-2023.epw` |
+| Mississippi | Natchez-Adams County Ap (722357-03961) | 2008-2024 (15 years) | NSRDB | 2023 / 2010 | `Natchez_MS_RMY_2008-2024.epw` |
+| Texas | Sulphur Springs (722362-93937) | 2009-2024 (15 years) | NSRDB | 2011 / 2014 | `Sulphur_Springs_TX_RMY_2009-2024.epw` |
+| Arkansas | Blytheville (723409-53869) | 2010-2024 (15 years) | NSRDB | 2010 / 2010 | `Blytheville_AR_RMY_2010-2024.epw` |
+| Michigan | Owosso (722346-54824) | 2009-2024 (15 years) | NSRDB | 2012 / 2015 | `Owosso_MI_RMY_2009-2024.epw` |
+| Nevada | Boulder (720741-00269) | 2011-2024 (14 years) | NSRDB | 2024 / 2011 | `Boulder_City_NV_RMY_2011-2024.epw` |
+| Washington | Columbia Gorge (726988-24219) | 2010-2024 (15 years) | NSRDB | 2021 / 2017 | `The_Dalles_OR_RMY_2010-2024.epw` |
+| New Mexico | Deming (722725-23078) | 2010-2024 (15 years) | NSRDB | 2023 / 2011 | `Deming_NM_RMY_2010-2024.epw` |
+| Texas | Moore County Ap (722214-03070) | 2009-2023 (15 years) | NSRDB | 2011 / 2022 | `Dumas_TX_RMY_2009-2023.epw` |
+| Alabama | Alexander City (720265-63833) | 2007-2024 (15 years) | NSRDB | 2011 / 2010 | `Alexander_City_AL_RMY_2007-2024.epw` |
+| Michigan | Traverse City Cherry Capital (726387-14850) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Traverse_City_MI_RMY_2010-2024.epw` |
+| Georgia | Waycross-Ware County Ap (722130-13861) | 2007-2023 (15 years) | NSRDB | 2011 / 2010 | `Waycross_GA_RMY_2007-2023.epw` |
+| South Dakota | Yankton Gurney (726525-94911) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Yankton_SD_RMY_2010-2024.epw` |
+| North Carolina | Rockingham County Shiloh Ap (742077-03763) | 2008-2024 (15 years) | NSRDB | 2010 / 2014 | `Eden_NC_RMY_2008-2024.epw` |
+| Minnesota | Bemidji (727550-14958) | 2010-2024 (15 years) | NSRDB | 2021 / 2022 | `Bemidji_MN_RMY_2010-2024.epw` |
+| Michigan | Sault Sainte Marie (727340-14847) | 2010-2024 (15 years) | NSRDB | 2011 / 2014 | `Sault_Ste_Marie_MI_RMY_2010-2024.epw` |
+| California | Red Bluff (725910-24216) | 2010-2024 (15 years) | NSRDB | 2024 / 2013 | `Red_Bluff_CA_RMY_2010-2024.epw` |
+| Florida | Leesburg (722213-12819) | 2010-2024 (15 years) | NSRDB | 2016 / 2010 | `Leesburg_FL_RMY_2010-2024.epw` |
+| Michigan | Houghton County Ap (727440-14858) | 2010-2024 (15 years) | NSRDB | 2021 / 2014 | `Houghton_MI_RMY_2010-2024.epw` |
+| South Carolina | Orangeburg (723115-53854) | 2010-2024 (15 years) | NSRDB | 2011 / 2010 | `Orangeburg_SC_RMY_2010-2024.epw` |
+| South Dakota | Pierre (726560-24025) | 2011-2024 (14 years) | NSRDB | 2021 / 2014 | `Pierre_SD_RMY_2011-2024.epw` |
+| Massachusetts | North Adams (725075-54768) | 2009-2024 (15 years) | NSRDB | 2022 / 2015 | `North_Adams_MA_RMY_2009-2024.epw` |
+| Minnesota | Brainerd Lakes (726555-94938) | 2010-2024 (15 years) | NSRDB | 2021 / 2022 | `Brainerd_MN_RMY_2010-2024.epw` |
+| Minnesota | New Ulm (726567-04980) | 2008-2024 (15 years) | NSRDB | 2012 / 2014 | `New_Ulm_MN_RMY_2008-2024.epw` |
+| Pennsylvania | Port Meadville (725104-04843) | 2010-2024 (15 years) | NSRDB | 2010 / 2014 | `Meadville_PA_RMY_2010-2024.epw` |
+| Oregon | La Grande (726884-24148) | 2007-2024 (15 years) | NSRDB | 2021 / 2019 | `La_Grande_OR_RMY_2007-2024.epw` |
+| Minnesota | Fergus Falls (726572-94966) | 2010-2024 (15 years) | NSRDB | 2021 / 2014 | `Fergus_Falls_MN_RMY_2010-2024.epw` |
+| Texas | Beeville Municipal (720391-00127) | 2008-2023 (14 years) | NSRDB | 2023 / 2022 | `Beeville_TX_RMY_2008-2023.epw` |
+| Mississippi | Mccomb Pike County Ap (722358-93919) | 2010-2024 (15 years) | NSRDB | 2023 / 2010 | `McComb_MS_RMY_2010-2024.epw` |
+| Texas | San Marcos (722539-12979) | 2007-2024 (15 years) | NSRDB | 2023 / 2022 | `San_Marcos_TX_RMY_2007-2024.epw` |
+| Michigan | Delta County Ap (726480-94853) | 2010-2024 (15 years) | NSRDB | 2016 / 2014 | `Escanaba_MI_RMY_2010-2024.epw` |
+| North Carolina | Shelby-Cleveland County Ap (720277-63843) | 2008-2024 (15 years) | NSRDB | 2008 / 2018 | `Shelby_NC_RMY_2008-2024.epw` |
+| North Carolina | Mackall Aaf (723034-93747) | 2009-2024 (15 years) | NSRDB | 2010 / 2010 | `Pinehurst_NC_RMY_2009-2024.epw` |
+| Georgia | Lee Gilmer (722185-53838) | 2009-2024 (15 years) | NSRDB | 2011 / 2010 | `Gainesville_GA_RMY_2009-2024.epw` |
+| Oklahoma | Okmulgee (722164-53949) | 2008-2024 (15 years) | NSRDB | 2012 / 2014 | `Okmulgee_OK_RMY_2008-2024.epw` |
+| Nebraska | Beatrice (725515-94947) | 2009-2023 (15 years) | NSRDB | 2012 / 2014 | `Beatrice_NE_RMY_2009-2023.epw` |
+| Ohio | Marion (725208-04855) | 2009-2024 (15 years) | NSRDB | 2012 / 2014 | `Marion_OH_RMY_2009-2024.epw` |
+| Missouri | West Plains (723484-53901) | 2009-2024 (15 years) | NSRDB | 2012 / 2014 | `West_Plains_MO_RMY_2009-2024.epw` |
+| Texas | Lago Vista (720542-00166) | 2009-2023 (14 years) | NSRDB | 2022 / 2022 | `Lago_Vista_TX_RMY_2009-2023.epw` |
+| Colorado | Steamboat Springs (724678-94033) | 2012-2023 (12 years) | NSRDB | 2012 / 2022 | `Steamboat_Springs_CO_RMY_2012-2023.epw` |
+| Washington | Kelso-Longview (727924-24223) | 2008-2024 (15 years) | NSRDB | 2021 / 2009 | `Longview_WA_RMY_2008-2024.epw` |
 
 ## Quality assurance
 
