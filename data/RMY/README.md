@@ -1,8 +1,8 @@
-# Representative Meteorological Years (RMYs): 796 cities
+# Representative Meteorological Years (RMYs): 847 cities
 
 20 US cities, one per US climate zone (ASHRAE 169, 1A to 8), 20 international cities, 56 world
 capitals, 20 US state capitals, 100 more capitals and major cities, 100 more US major cities, 184
-more US cities and 296 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
+more US cities and 347 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
 years inserted (Tarkhan et al. 2025), built end to end from a NOAA station number with this
 repository's code:
 
@@ -1065,6 +1065,69 @@ day, about 17 °C above ERA5). No station kept here has an hour more than 15 °C
 | Georgia | Winder Borrow (747809-03832) | 2006-2024 (14 years) | NSRDB | 2011 / 2010 | `Winder_GA_RMY_2006-2024.epw` |
 | Louisiana | Polk Aaf (722390-03931) | 2010-2024 (15 years) | NSRDB | 2011 / 2014 | `Leesville_LA_RMY_2010-2024.epw` |
 | Florida | Jacksonville Craig (747820-53860) | 2010-2024 (15 years) | NSRDB | 2011 / 2010 | `Jacksonville_FL_747820_RMY_2010-2024.epw` |
+
+## ASHRAE design-condition stations, batch 7 (51)
+
+The next 60 stations of the same ranking, built the same way and named after the town each station serves. Akron Fulton
+OH had only 9 complete years and was not built. 8 were left out for sensor failures in NOAA's records, each more than
+15 °C away from ERA5 at the station: Willmar MN (47 °C in March), Bowers Field, Ellensburg WA (-18 °C on an October
+afternoon), Currituck County Regional NC (-38 °C in January), Scott AFB, Belleville IL (53 °C on a July night), Defiance OH
+(-17 °C in September and June), Punta Gorda FL (1 °C in October), Red Wing MN (46 °C on a June morning) and Albertville AL
+(57 °C on a June night). No station kept here has an hour more than 15 °C from ERA5.
+
+| State | ASHRAE station (NOAA) | AMY years | Solar | Peak heat / cold year | File |
+|---|---|---|---|---|---|
+| Florida | Crestview (722215-13884) | 2009-2024 (15 years) | NSRDB | 2011 / 2010 | `Crestview_FL_RMY_2009-2024.epw` |
+| Wisconsin | Baraboo Wisconsin Dells (726503-54833) | 2009-2024 (15 years) | NSRDB | 2012 / 2014 | `Baraboo_WI_RMY_2009-2024.epw` |
+| California | Lake Tahoe (725847-93230) | 2009-2024 (15 years) | NSRDB | 2024 / 2022 | `South_Lake_Tahoe_CA_RMY_2009-2024.epw` |
+| Missouri | Sedalia (724453-03994) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Sedalia_MO_RMY_2010-2024.epw` |
+| Kansas | Chanute (724507-13981) | 2010-2024 (15 years) | NSRDB | 2011 / 2014 | `Chanute_KS_RMY_2010-2024.epw` |
+| Oregon | Klamath Falls (725895-94236) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `Klamath_Falls_OR_RMY_2010-2024.epw` |
+| Florida | St Augustine Ap (722212-92814) | 2008-2024 (15 years) | NSRDB | 2014 / 2010 | `St_Augustine_FL_RMY_2008-2024.epw` |
+| Michigan | Lenawee County Ap (725404-04847) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Adrian_MI_RMY_2010-2024.epw` |
+| Washington | Grant County Intl (727827-24110) | 2010-2024 (15 years) | NSRDB | 2021 / 2022 | `Moses_Lake_WA_RMY_2010-2024.epw` |
+| Kansas | Hays (724518-03968) | 2009-2024 (15 years) | NSRDB | 2012 / 2022 | `Hays_KS_RMY_2009-2024.epw` |
+| Kansas | Liberal (724516-23020) | 2009-2023 (15 years) | NSRDB | 2011 / 2022 | `Liberal_KS_RMY_2009-2023.epw` |
+| Michigan | Charlotte (720284-04877) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Charlotte_MI_RMY_2010-2024.epw` |
+| Colorado | Eagle County Regional (724675-23063) | 2008-2024 (15 years) | NSRDB | 2018 / 2013 | `Eagle_CO_RMY_2008-2024.epw` |
+| Montana | Glacier Park (727790-24146) | 2010-2024 (15 years) | NSRDB | 2021 / 2017 | `Kalispell_MT_RMY_2010-2024.epw` |
+| California | Blythe (747188-23158) | 2010-2024 (15 years) | NSRDB | 2024 / 2011 | `Blythe_CA_RMY_2010-2024.epw` |
+| Oklahoma | Altus Afb (723520-13902) | 2009-2024 (15 years) | NSRDB | 2011 / 2022 | `Altus_OK_RMY_2009-2024.epw` |
+| New York | Plattsburgh (726225-64776) | 2010-2024 (15 years) | NSRDB | 2010 / 2015 | `Plattsburgh_NY_RMY_2010-2024.epw` |
+| North Carolina | Mt Airy (723177-63807) | 2008-2024 (14 years) | NSRDB | 2016 / 2022 | `Mount_Airy_NC_RMY_2008-2024.epw` |
+| Missouri | Rolla (724420-13997) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Rolla_MO_RMY_2010-2024.epw` |
+| Texas | Alice (722517-12932) | 2009-2024 (15 years) | NSRDB | 2009 / 2022 | `Alice_TX_RMY_2009-2024.epw` |
+| Missouri | Warrensburg Skyhaven (722367-00363) | 2009-2023 (10 years) | NSRDB | 2012 / 2010 | `Warrensburg_MO_RMY_2009-2023.epw` |
+| Texas | Brownwood (722666-93943) | 2006-2023 (14 years) | NSRDB | 2023 / 2011 | `Brownwood_TX_RMY_2006-2023.epw` |
+| Washington | Port Angeles Fairchild (727885-94266) | 2009-2024 (15 years) | NSRDB | 2021 / 2017 | `Port_Angeles_WA_RMY_2009-2024.epw` |
+| Colorado | Montrose (724765-93013) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `Montrose_CO_RMY_2010-2024.epw` |
+| Wisconsin | Sparta Fort Mccoy (726437-94940) | 2009-2024 (15 years) | NSRDB | 2012 / 2014 | `Sparta_WI_RMY_2009-2024.epw` |
+| North Carolina | Western Carolina (722177-63811) | 2006-2023 (13 years) | NSRDB | 2006 / 2010 | `Andrews_NC_RMY_2006-2023.epw` |
+| Minnesota | Ely (727459-94964) | 2010-2024 (15 years) | NSRDB | 2021 / 2014 | `Ely_MN_RMY_2010-2024.epw` |
+| Oklahoma | Mcalester (723566-93950) | 2009-2024 (15 years) | NSRDB | 2011 / 2011 | `McAlester_OK_RMY_2009-2024.epw` |
+| Louisiana | Natchitoches (722319-53943) | 2008-2024 (15 years) | NSRDB | 2023 / 2022 | `Natchitoches_LA_RMY_2008-2024.epw` |
+| Nevada | Elko (725825-24121) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `Elko_NV_RMY_2010-2024.epw` |
+| Wisconsin | South Wood County Ap (726452-04826) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Wisconsin_Rapids_WI_RMY_2010-2024.epw` |
+| Texas | Stephenville Clark (722600-03969) | 2010-2024 (15 years) | NSRDB | 2023 / 2022 | `Stephenville_TX_RMY_2010-2024.epw` |
+| Texas | Pampa (720313-03052) | 2008-2024 (15 years) | NSRDB | 2020 / 2014 | `Pampa_TX_RMY_2008-2024.epw` |
+| Minnesota | Albert Lea (726589-94968) | 2007-2024 (15 years) | NSRDB | 2012 / 2014 | `Albert_Lea_MN_RMY_2007-2024.epw` |
+| Illinois | Mt Carmel (720330-63853) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Mount_Carmel_IL_RMY_2010-2024.epw` |
+| Washington | Olympia (727920-24227) | 2010-2024 (15 years) | NSRDB | 2021 / 2019 | `Tumwater_WA_RMY_2010-2024.epw` |
+| Arkansas | Batesville (723448-53934) | 2006-2023 (14 years) | NSRDB | 2012 / 2014 | `Batesville_AR_RMY_2006-2023.epw` |
+| Maine | Caribou (727120-14607) | 2010-2024 (15 years) | NSRDB | 2010 / 2014 | `Caribou_ME_RMY_2010-2024.epw` |
+| West Virginia | Raleigh County Ap (724120-03872) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Beckley_WV_RMY_2010-2024.epw` |
+| Missouri | Kirksville (724455-14938) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Kirksville_MO_RMY_2010-2024.epw` |
+| Illinois | Fairfield (744656-53891) | 2006-2024 (15 years) | NSRDB | 2012 / 2015 | `Fairfield_IL_RMY_2006-2024.epw` |
+| West Virginia | Eastern West Virginia (724177-13734) | 2010-2024 (15 years) | NSRDB | 2010 / 2015 | `Martinsburg_WV_RMY_2010-2024.epw` |
+| Ohio | Clever Field (725224-04852) | 2010-2024 (15 years) | NSRDB | 2016 / 2014 | `New_Philadelphia_OH_RMY_2010-2024.epw` |
+| Missouri | Poplar Bluff (723300-03975) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Poplar_Bluff_MO_RMY_2010-2024.epw` |
+| Tennessee | Dyersburg (723347-03809) | 2005-2023 (13 years) | NSRDB | 2007 / 2014 | `Dyersburg_TN_RMY_2005-2023.epw` |
+| Oregon | Hermiston (726883-04113) | 2010-2024 (15 years) | NSRDB | 2021 / 2017 | `Hermiston_OR_RMY_2010-2024.epw` |
+| North Carolina | Foothills (723148-63859) | 2006-2024 (11 years) | NSRDB | 2010 / 2010 | `Morganton_NC_RMY_2006-2024.epw` |
+| Texas | Mineral Wells (722597-93985) | 2010-2024 (15 years) | NSRDB | 2011 / 2011 | `Mineral_Wells_TX_RMY_2010-2024.epw` |
+| Oregon | Pendleton Eastern Oregon (726880-24155) | 2010-2024 (15 years) | NSRDB | 2021 / 2017 | `Pendleton_OR_RMY_2010-2024.epw` |
+| Pennsylvania | Altoona-Blair County Ap (725126-14736) | 2010-2024 (15 years) | NSRDB | 2011 / 2015 | `Altoona_PA_RMY_2010-2024.epw` |
+| Pennsylvania | Lafayette Hill (720304-64752) | 2007-2024 (15 years) | NSRDB | 2010 / 2015 | `Blue_Bell_PA_RMY_2007-2024.epw` |
 
 ## Quality assurance
 
