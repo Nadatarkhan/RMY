@@ -1,8 +1,8 @@
-# Representative Meteorological Years (RMYs): 900 cities
+# Representative Meteorological Years (RMYs): 947 cities
 
 20 US cities, one per US climate zone (ASHRAE 169, 1A to 8), 20 international cities, 56 world
 capitals, 20 US state capitals, 100 more capitals and major cities, 100 more US major cities, 184
-more US cities and 400 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
+more US cities and 447 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
 years inserted (Tarkhan et al. 2025), built end to end from a NOAA station number with this
 repository's code:
 
@@ -1193,6 +1193,69 @@ here has an hour more than 15 °C from ERA5.
 | Texas | Lago Vista (720542-00166) | 2009-2023 (14 years) | NSRDB | 2022 / 2022 | `Lago_Vista_TX_RMY_2009-2023.epw` |
 | Colorado | Steamboat Springs (724678-94033) | 2012-2023 (12 years) | NSRDB | 2012 / 2022 | `Steamboat_Springs_CO_RMY_2012-2023.epw` |
 | Washington | Kelso-Longview (727924-24223) | 2008-2024 (15 years) | NSRDB | 2021 / 2009 | `Longview_WA_RMY_2008-2024.epw` |
+
+## ASHRAE design-condition stations, batch 9 (47)
+
+The next 60 stations of the same ranking, built the same way and named after the town each station serves. This batch
+reaches Alaska, Hawaii and Puerto Rico. NSRDB covers southern Alaska (Kodiak, Ketchikan, Yakutat, Dutch Harbor, St Paul
+Island); where it does not, the AMYs use PVGIS-ERA5, as for Anchorage and Fairbanks, so they end by 2022 or earlier.
+Shemya Island, Savoonga, Kaltag and Indian Mountain AK had fewer than 10 complete years and were not built. 9 were left
+out for sensor failures in NOAA's records: Windom MN (52 °C in February), Red Oak IA (51 °C in May), Dodge Center MN
+(-44 °C in April), Show Low AZ (-39 °C in October), Gulf Shores AL (-19 °C in May), Cambridge MN (48 °C on a January
+night) and Deadhorse AK (48 °C in February), each more than 15 °C away from ERA5 at the station, and Port Heiden AK (31 °C
+in January) and Cold Bay AK (stuck at -17 °C for 8 hours), whose RMYs took those hours. No station kept here has an hour
+more than 15 °C from ERA5. At the coolest stations here (most of Alaska) no year's heat waves exceed 30 °C, so every year
+scores zero heat-wave severity and the first AMY year's warm spells are inserted.
+
+| State | ASHRAE station (NOAA) | AMY years | Solar | Peak heat / cold year | File |
+|---|---|---|---|---|---|
+| New York | Brookhaven Calabro (725016-54790) | 2010-2024 (15 years) | NSRDB | 2010 / 2015 | `Shirley_NY_RMY_2010-2024.epw` |
+| Oklahoma | Clinton Sherman (723526-03932) | 2010-2024 (15 years) | NSRDB | 2011 / 2014 | `Burns_Flat_OK_RMY_2010-2024.epw` |
+| Maine | Fryeburg Eastern Slope (726183-54772) | 2010-2024 (15 years) | NSRDB | 2021 / 2014 | `Fryeburg_ME_RMY_2010-2024.epw` |
+| Maine | Sanford (726064-64709) | 2008-2024 (15 years) | NSRDB | 2024 / 2015 | `Sanford_ME_RMY_2008-2024.epw` |
+| Oklahoma | Guymon (722095-03030) | 2010-2024 (15 years) | NSRDB | 2011 / 2022 | `Guymon_OK_RMY_2010-2024.epw` |
+| Washington | Pierce County Ap (720388-00469) | 2008-2024 (12 years) | NSRDB | 2022 / 2013 | `Puyallup_WA_RMY_2008-2024.epw` |
+| Illinois | Taylorville (744662-63817) | 2008-2023 (15 years) | NSRDB | 2012 / 2014 | `Taylorville_IL_RMY_2008-2023.epw` |
+| Tennessee | Millington-Memphis (723284-93839) | 2010-2024 (15 years) | NSRDB | 2010 / 2014 | `Millington_TN_RMY_2010-2024.epw` |
+| Tennessee | Crossville (723250-03847) | 2010-2024 (15 years) | NSRDB | 2012 / 2010 | `Crossville_TN_RMY_2010-2024.epw` |
+| New Jersey | Mcguire Afb (724096-14706) | 2010-2024 (15 years) | NSRDB | 2010 / 2015 | `Wrightstown_NJ_RMY_2010-2024.epw` |
+| Texas | Houston Hooks (722429-53910) | 2010-2024 (15 years) | NSRDB | 2023 / 2010 | `Tomball_TX_RMY_2010-2024.epw` |
+| Michigan | Branch County Ap (725414-04886) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Coldwater_MI_RMY_2010-2024.epw` |
+| Michigan | Menominee Regional (726487-94896) | 2005-2024 (14 years) | NSRDB | 2021 / 2019 | `Menominee_MI_RMY_2005-2024.epw` |
+| Iowa | Keokuk (725456-04921) | 2007-2023 (15 years) | NSRDB | 2012 / 2014 | `Keokuk_IA_RMY_2007-2023.epw` |
+| Texas | Wichita Falls Sheppard Afb (723510-13966) | 2010-2024 (15 years) | NSRDB | 2011 / 2022 | `Wichita_Falls_TX_RMY_2010-2024.epw` |
+| Michigan | Big Rapids Roben-Hood (725416-14864) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Big_Rapids_MI_RMY_2010-2024.epw` |
+| Washington | Skagit (720272-94282) | 2008-2024 (15 years) | NSRDB | 2008 / 2022 | `Mount_Vernon_WA_RMY_2008-2024.epw` |
+| Iowa | Storm Lake (725496-04976) | 2006-2024 (13 years) | NSRDB | 2006 / 2014 | `Storm_Lake_IA_RMY_2006-2024.epw` |
+| Minnesota | Fairmont (726586-94948) | 2007-2024 (12 years) | NSRDB | 2012 / 2014 | `Fairmont_MN_RMY_2007-2024.epw` |
+| North Carolina | Lincoln County Ap (722128-53899) | 2006-2024 (15 years) | NSRDB | 2007 / 2018 | `Lincolnton_NC_RMY_2006-2024.epw` |
+| Oklahoma | Guthrie (723537-53913) | 2009-2024 (15 years) | NSRDB | 2011 / 2022 | `Guthrie_OK_RMY_2009-2024.epw` |
+| West Virginia | Mercer County Ap (724125-03859) | 2010-2024 (15 years) | NSRDB | 2012 / 2010 | `Bluefield_WV_RMY_2010-2024.epw` |
+| Georgia | Vidalia (722134-63822) | 2010-2024 (15 years) | NSRDB | 2010 / 2010 | `Vidalia_GA_RMY_2010-2024.epw` |
+| Idaho | Burley (725867-24133) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `Burley_ID_RMY_2010-2024.epw` |
+| Michigan | Alpena County Regional (726390-94849) | 2010-2024 (15 years) | NSRDB | 2018 / 2014 | `Alpena_MI_RMY_2010-2024.epw` |
+| Michigan | Hillsdale (725409-04882) | 2009-2023 (15 years) | NSRDB | 2012 / 2014 | `Hillsdale_MI_RMY_2009-2023.epw` |
+| New Mexico | Grant County Ap (722721-93063) | 2006-2024 (15 years) | NSRDB | 2023 / 2011 | `Silver_City_NM_RMY_2006-2024.epw` |
+| Kentucky | Middlesboro-Bell County Ap (720353-63875) | 2008-2024 (15 years) | NSRDB | 2010 / 2014 | `Middlesboro_KY_RMY_2008-2024.epw` |
+| Illinois | Thomson Tri-Township (722204-04996) | 2006-2019 (13 years) | NSRDB | 2012 / 2014 | `Savanna_IL_RMY_2006-2019.epw` |
+| Kansas | Coffeyville (724519-93967) | 2010-2024 (15 years) | NSRDB | 2011 / 2014 | `Coffeyville_KS_RMY_2010-2024.epw` |
+| Michigan | Southwest Michigan Regional (726355-94871) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Benton_Harbor_MI_RMY_2010-2024.epw` |
+| Rhode Island | Westerly (722151-14794) | 2010-2024 (15 years) | NSRDB | 2018 / 2015 | `Westerly_RI_RMY_2010-2024.epw` |
+| Arizona | Sedona (723756-00375) | 2010-2023 (12 years) | NSRDB | 2020 / 2011 | `Sedona_AZ_RMY_2010-2023.epw` |
+| Puerto Rico | San Juan Marin Intl (785260-11641) | 2010-2024 (15 years) | NSRDB | 2024 / 2011 | `San_Juan_PR_RMY_2010-2024.epw` |
+| Alaska | Dutch Harbor (704890-25616) | 2010-2023 (13 years) | NSRDB | 2010 / 2012 | `Dutch_Harbor_AK_RMY_2010-2023.epw` |
+| Alaska | Wainwright (700300-27503) | 2006-2018 (10 years) | PVGIS-ERA5 | 2006 / 2008 | `Wainwright_AK_RMY_2006-2018.epw` |
+| Alaska | Adak (704540-25704) | 2007-2022 (12 years) | PVGIS-ERA5 | 2007 / 2011 | `Adak_AK_RMY_2007-2022.epw` |
+| Alaska | St Paul Island (703080-25713) | 2007-2024 (15 years) | NSRDB | 2007 / 2012 | `St_Paul_Island_AK_RMY_2007-2024.epw` |
+| Alaska | Bethel (702190-26615) | 2008-2022 (15 years) | PVGIS-ERA5 | 2008 / 2012 | `Bethel_AK_RMY_2008-2022.epw` |
+| Alaska | Kodiak (703500-25501) | 2010-2024 (15 years) | NSRDB | 2010 / 2012 | `Kodiak_AK_RMY_2010-2024.epw` |
+| Alaska | Ketchikan (703950-25325) | 2010-2024 (15 years) | NSRDB | 2010 / 2021 | `Ketchikan_AK_RMY_2010-2024.epw` |
+| Alaska | Kivalina (701486-26642) | 2006-2018 (12 years) | PVGIS-ERA5 | 2006 / 2012 | `Kivalina_AK_RMY_2006-2018.epw` |
+| Alaska | Northway (702910-26412) | 2006-2021 (14 years) | PVGIS-ERA5 | 2006 / 2008 | `Northway_AK_RMY_2006-2021.epw` |
+| Hawaii | Hilo Intl (912850-21504) | 2010-2024 (15 years) | NSRDB | 2015 / 2017 | `Hilo_HI_RMY_2010-2024.epw` |
+| Alaska | Yakutat (703610-25339) | 2010-2024 (15 years) | NSRDB | 2010 / 2012 | `Yakutat_AK_RMY_2010-2024.epw` |
+| Montana | Wolf Point Clayton (727686-94017) | 2010-2024 (15 years) | NSRDB | 2021 / 2011 | `Wolf_Point_MT_RMY_2010-2024.epw` |
+| Alaska | Sparrevohn (702350-26534) | 2006-2022 (13 years) | PVGIS-ERA5 | 2006 / 2009 | `Sparrevohn_AK_RMY_2006-2022.epw` |
 
 ## Quality assurance
 
