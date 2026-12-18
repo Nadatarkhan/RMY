@@ -139,6 +139,18 @@ def test_exceedance_severity_ranks_one_extreme_event_above_many_mild_ones():
     assert sev[2009] == pytest.approx(21.0) and sev[2013] == pytest.approx(10.0)
 
 
+def test_cool_sites_measure_heat_severity_above_their_own_hot_day_threshold():
+    from rmy.heatwaves import HeatThresholds, severity_reference
+    th = HeatThresholds(tmin_pct=8.0, tmax_pct=18.0, tmax_abs=30.0, warm_months=(7, 8))
+    # Kodiak-like: no event reaches 30 C, so 30 C would score every year 0
+    cool = pd.DataFrame({'year': [2010, 2016, 2019], 'avg_tmax': [19.0, 21.0, 24.0],
+                         'duration': [8, 3, 4]})
+    assert severity_reference(cool, th) == 18.0
+    # one event above 30 C keeps the fixed threshold
+    warm = pd.concat([cool, pd.DataFrame({'year': [2021], 'avg_tmax': [31.0], 'duration': [3]})])
+    assert severity_reference(warm, th) == 30.0
+
+
 def test_tmy_days_stay_in_calendar_order_and_events_name_their_source_years():
     from rmy.heatwaves import calculate_daily_tmin_tmax, calculate_event_stats
     # A TMY whose June is from 2018 and July from 2009, and an AMY-like April 2019.

@@ -424,6 +424,23 @@ def exceedance_severity(events_df, reference, value_col='avg_tmax', sign=1):
     return (excess * events_df['duration']).groupby(events_df['year']).sum()
 
 
+def severity_reference(events_df, thresholds):
+    """Tmax that heat-wave severity is measured above, for all AMY years together.
+
+    Normally the 'temperature' threshold (30 C, or the site's Tmax percentile
+    where higher). At cool sites, such as much of Alaska or the Pacific
+    Northwest coast, no event in any year averages above 30 C, so every year
+    would score 0 and the peak year would default to the first AMY year. There
+    the site's own hot-day threshold (Tmax percentile) is used instead, as for
+    cold spells.
+    """
+    if events_df is None or events_df.empty:
+        return thresholds.tmax_abs
+    if exceedance_severity(events_df, thresholds.tmax_abs).sum() > 0:
+        return thresholds.tmax_abs
+    return thresholds.tmax_pct
+
+
 def recompute_stats_from_events(events_df, reference=None):
     """
     Recompute yearly summary stats from the final overlap-resolved event list.
@@ -645,7 +662,11 @@ def run_full_pipeline(epw_dir, base_dir, output_dir, use_gnn=True, gnn_config=No
 
         ev_resolved = pd.concat(resolved_list, ignore_index=True) if resolved_list else pd.DataFrame()
 
-        epw_stats = recompute_stats_from_events(ev_resolved, thresholds.tmax_abs)
+        sev_ref = severity_reference(ev_resolved, thresholds)
+        if sev_ref != thresholds.tmax_abs:
+            print(f"No heat wave in any year averages above {thresholds.tmax_abs:.1f} C; "
+                  f"severity is measured above the site's hot-day threshold {sev_ref:.1f} C")
+        epw_stats = recompute_stats_from_events(ev_resolved, sev_ref)
 
         print("\n📈 Severity scores across all years:")
         for _, row in epw_stats[['year', 'severity']].iterrows():
@@ -656,7 +677,7 @@ def run_full_pipeline(epw_dir, base_dir, output_dir, use_gnn=True, gnn_config=No
         peak_events = ev_resolved[ev_resolved['year'] == peak_year].reset_index(drop=True)
         peak_events = resolve_strict_overlaps(peak_events)
 
-        peak_stats = recompute_stats_from_events(peak_events, thresholds.tmax_abs)
+        peak_stats = recompute_stats_from_events(peak_events, sev_ref)
         if not peak_stats.empty:
             peak_stats['year'] = peak_year
 
