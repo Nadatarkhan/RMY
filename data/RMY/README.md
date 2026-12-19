@@ -1,8 +1,8 @@
-# Representative Meteorological Years (RMYs): 994 cities
+# Representative Meteorological Years (RMYs): 1044 cities
 
 20 US cities, one per US climate zone (ASHRAE 169, 1A to 8), 20 international cities, 56 world
 capitals, 20 US state capitals, 100 more capitals and major cities, 100 more US major cities, 184
-more US cities and 494 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
+more US cities and 544 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
 years inserted (Tarkhan et al. 2025), built end to end from a NOAA station number with this
 repository's code:
 
@@ -1316,6 +1316,70 @@ here has an hour more than 15 °C from ERA5.
 | Michigan | Pointe Aux Barques (725386-94898) | 2008-2023 (15 years) | NSRDB | 2013 / 2015 | `Port_Austin_MI_RMY_2008-2023.epw` |
 | Utah | Canyonlands Field (724776-93075) | 2009-2024 (15 years) | NSRDB | 2020 / 2009 | `Moab_UT_RMY_2009-2024.epw` |
 | New York | Massena (726223-94725) | 2010-2024 (15 years) | NSRDB | 2020 / 2015 | `Massena_NY_RMY_2010-2024.epw` |
+
+## ASHRAE design-condition stations, batch 11 (50)
+
+The next 60 stations of the same ranking, built the same way and named after the town each station serves, mostly in
+the Great Plains, the Mountain West and the upper Midwest. Harrell Field (Camden AR), Ozona TX and Edwards County
+(Rocksprings TX) had fewer than 10 complete years and were not built. Wayne County KY and Mullan Pass ID lie where
+NSRDB's time zone differs from the station's, so the builder does not merge their solar data and they were not built. 5
+were left out for sensor failures in NOAA's records: Kailua-Kona HI (-41 °C in January), Brookings OR (-49 °C in
+August), McCook NE (-17 °C in May) and Mount Shasta CA (-18 °C in July), each more than 15 °C away from ERA5 at the
+station, and Apalachicola FL (a spike to 43 °C at 9 am), whose RMY took that hour. No station kept here has an hour
+more than 15 °C from ERA5.
+
+| State | ASHRAE station (NOAA) | AMY years | Solar | Peak heat / cold year | File |
+|---|---|---|---|---|---|
+| South Dakota | Huron (726540-14936) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Huron_SD_RMY_2010-2024.epw` |
+| Nevada | Derby Field (725805-24172) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `Fallon_NV_RMY_2010-2024.epw` |
+| Texas | Pecos (722169-03058) | 2009-2023 (15 years) | NSRDB | 2011 / 2011 | `Pecos_TX_RMY_2009-2023.epw` |
+| Montana | Sidney-Richland (727687-94028) | 2008-2023 (15 years) | NSRDB | 2021 / 2019 | `Sidney_MT_RMY_2008-2023.epw` |
+| Wyoming | Yellowstone (726664-94173) | 2006-2024 (15 years) | NSRDB | 2007 / 2022 | `Yellowstone_Lake_WY_RMY_2006-2024.epw` |
+| South Dakota | Philip (726516-24024) | 2009-2023 (15 years) | NSRDB | 2012 / 2011 | `Philip_SD_RMY_2009-2023.epw` |
+| New Mexico | Carlsbad Cavern City (722687-93033) | 2010-2024 (15 years) | NSRDB | 2011 / 2011 | `Carlsbad_NM_RMY_2010-2024.epw` |
+| Kentucky | Jackson Nws (724190-03889) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Jackson_KY_RMY_2010-2024.epw` |
+| Minnesota | Grand Marais Ap (727454-04911) | 2010-2024 (15 years) | NSRDB | 2021 / 2014 | `Grand_Marais_MN_RMY_2010-2024.epw` |
+| Kansas | Medicine Lodge (724520-03957) | 2006-2021 (15 years) | NSRDB | 2011 / 2014 | `Medicine_Lodge_KS_RMY_2006-2021.epw` |
+| Wisconsin | Sawyer County Ap (726508-94973) | 2010-2024 (15 years) | NSRDB | 2021 / 2014 | `Hayward_WI_RMY_2010-2024.epw` |
+| Michigan | Pellston (727347-14841) | 2010-2024 (15 years) | NSRDB | 2020 / 2014 | `Pellston_MI_RMY_2010-2024.epw` |
+| Utah | Carbon County Regional (724700-93141) | 2009-2024 (15 years) | NSRDB | 2020 / 2009 | `Price_UT_RMY_2009-2024.epw` |
+| Nevada | Eureka Ap (724770-03170) | 2011-2024 (14 years) | NSRDB | 2021 / 2013 | `Eureka_NV_RMY_2011-2024.epw` |
+| Wyoming | Worland (726665-24062) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Worland_WY_RMY_2010-2024.epw` |
+| Nebraska | Imperial (725626-24091) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Imperial_NE_RMY_2010-2024.epw` |
+| Minnesota | Ortonville (727515-04982) | 2009-2024 (15 years) | NSRDB | 2021 / 2014 | `Ortonville_MN_RMY_2009-2024.epw` |
+| South Dakota | Chamberlain (726530-94943) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Chamberlain_SD_RMY_2010-2024.epw` |
+| Iowa | Lamoni (725499-94991) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Lamoni_IA_RMY_2010-2024.epw` |
+| Colorado | Limon (724665-93010) | 2010-2024 (15 years) | NSRDB | 2012 / 2022 | `Limon_CO_RMY_2010-2024.epw` |
+| New Mexico | Taos (723663-03012) | 2008-2024 (15 years) | NSRDB | 2023 / 2013 | `Taos_NM_RMY_2008-2024.epw` |
+| Nebraska | Sidney (725610-24030) | 2006-2024 (15 years) | NSRDB | 2012 / 2022 | `Sidney_NE_RMY_2006-2024.epw` |
+| Arizona | Grand Canyon National Park (723783-03195) | 2010-2024 (15 years) | NSRDB | 2023 / 2013 | `Grand_Canyon_AZ_RMY_2010-2024.epw` |
+| South Dakota | Buffalo (726627-94037) | 2008-2023 (15 years) | NSRDB | 2021 / 2014 | `Buffalo_SD_RMY_2008-2023.epw` |
+| Texas | Cotulla-La Salle County Ap (722526-12947) | 2010-2024 (15 years) | NSRDB | 2023 / 2010 | `Cotulla_TX_RMY_2010-2024.epw` |
+| Nebraska | Norfolk (725560-14941) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Norfolk_NE_RMY_2010-2024.epw` |
+| Texas | Childress (723660-23007) | 2010-2024 (15 years) | NSRDB | 2011 / 2022 | `Childress_TX_RMY_2010-2024.epw` |
+| Maine | Greenville (726190-94626) | 2010-2024 (15 years) | NSRDB | 2024 / 2015 | `Greenville_ME_RMY_2010-2024.epw` |
+| Nebraska | Broken Bow (725555-94946) | 2009-2023 (15 years) | NSRDB | 2012 / 2014 | `Broken_Bow_NE_RMY_2009-2023.epw` |
+| New York | Wheeler-Sack Aaf (743700-14715) | 2010-2024 (15 years) | NSRDB | 2018 / 2015 | `Fort_Drum_NY_RMY_2010-2024.epw` |
+| Colorado | Meeker (724674-94050) | 2010-2024 (15 years) | NSRDB | 2018 / 2013 | `Meeker_CO_RMY_2010-2024.epw` |
+| Oklahoma | Mccurtain County Ap (723759-53990) | 2007-2024 (15 years) | NSRDB | 2012 / 2022 | `Idabel_OK_RMY_2007-2024.epw` |
+| New Mexico | Truth Or Consequences (722710-93045) | 2010-2024 (15 years) | NSRDB | 2020 / 2011 | `Truth_or_Consequences_NM_RMY_2010-2024.epw` |
+| Missouri | Chillicothe (724464-53916) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Chillicothe_MO_RMY_2010-2024.epw` |
+| Nebraska | Thedford (722211-94087) | 2009-2024 (15 years) | NSRDB | 2012 / 2014 | `Thedford_NE_RMY_2009-2024.epw` |
+| New Mexico | Tucumcari (723676-23048) | 2010-2024 (15 years) | NSRDB | 2011 / 2011 | `Tucumcari_NM_RMY_2010-2024.epw` |
+| Missouri | Farmington (724454-93996) | 2006-2022 (15 years) | NSRDB | 2012 / 2014 | `Farmington_MO_RMY_2006-2022.epw` |
+| Minnesota | Hallock (727478-04934) | 2009-2024 (15 years) | NSRDB | 2021 / 2014 | `Hallock_MN_RMY_2009-2024.epw` |
+| New York | Wellsville (725157-54757) | 2010-2024 (15 years) | NSRDB | 2010 / 2015 | `Wellsville_NY_RMY_2010-2024.epw` |
+| Vermont | Caledonia County Ap (720492-00151) | 2009-2024 (11 years) | NSRDB | 2011 / 2022 | `St_Johnsbury_VT_RMY_2009-2024.epw` |
+| Wyoming | Jackson Hole (725776-24166) | 2008-2024 (15 years) | NSRDB | 2020 / 2022 | `Jackson_WY_RMY_2008-2024.epw` |
+| Wyoming | Converse County Ap (725686-94057) | 2009-2024 (15 years) | NSRDB | 2012 / 2014 | `Douglas_WY_RMY_2009-2024.epw` |
+| New Mexico | Grants-Milan (723625-93057) | 2008-2023 (15 years) | NSRDB | 2023 / 2011 | `Grants_NM_RMY_2008-2023.epw` |
+| Oregon | Grant County Regional (726876-00387) | 2009-2024 (15 years) | NSRDB | 2021 / 2013 | `John_Day_OR_RMY_2009-2024.epw` |
+| Arkansas | Mena (720172-53996) | 2006-2024 (14 years) | NSRDB | 2011 / 2024 | `Mena_AR_RMY_2006-2024.epw` |
+| Wisconsin | Price County Ap (726468-54913) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Phillips_WI_RMY_2010-2024.epw` |
+| Colorado | Springfield Comanche (724646-03028) | 2008-2022 (15 years) | NSRDB | 2011 / 2011 | `Springfield_CO_RMY_2008-2022.epw` |
+| Nevada | Desert Rock (723870-03160) | 2010-2024 (15 years) | NSRDB | 2024 / 2011 | `Mercury_NV_RMY_2010-2024.epw` |
+| Wisconsin | Eagle River (726504-54838) | 2009-2024 (15 years) | NSRDB | 2011 / 2014 | `Eagle_River_WI_RMY_2009-2024.epw` |
+| Texas | Gaines County Ap (722107-03056) | 2010-2024 (15 years) | NSRDB | 2011 / 2011 | `Seminole_TX_RMY_2010-2024.epw` |
 
 ## Quality assurance
 
