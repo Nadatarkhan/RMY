@@ -1,8 +1,8 @@
-# Representative Meteorological Years (RMYs): 1044 cities
+# Representative Meteorological Years (RMYs): 1093 cities
 
 20 US cities, one per US climate zone (ASHRAE 169, 1A to 8), 20 international cities, 56 world
 capitals, 20 US state capitals, 100 more capitals and major cities, 100 more US major cities, 184
-more US cities and 544 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
+more US cities and 593 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
 years inserted (Tarkhan et al. 2025), built end to end from a NOAA station number with this
 repository's code:
 
@@ -1380,6 +1380,69 @@ more than 15 °C from ERA5.
 | Nevada | Desert Rock (723870-03160) | 2010-2024 (15 years) | NSRDB | 2024 / 2011 | `Mercury_NV_RMY_2010-2024.epw` |
 | Wisconsin | Eagle River (726504-54838) | 2009-2024 (15 years) | NSRDB | 2011 / 2014 | `Eagle_River_WI_RMY_2009-2024.epw` |
 | Texas | Gaines County Ap (722107-03056) | 2010-2024 (15 years) | NSRDB | 2011 / 2011 | `Seminole_TX_RMY_2010-2024.epw` |
+
+## ASHRAE design-condition stations, batch 12 (49)
+
+The next 60 stations of the same ranking, built the same way and named after the town each station serves, mostly in
+the upper Midwest, the Mountain West and Texas. Breckenridge TX had fewer than 10 complete years and was not built.
+Houlton ME lies where NSRDB's time zone differs from the station's, so the builder does not merge its solar data and it
+was not built. 9 were left out for sensor failures in NOAA's records: Ruidoso NM (48 °C in August), Cross City FL
+(50 °C in September), Ludington MI (-39 °C in September), Lakeview OR (58 °C in March), Hoquiam WA (-17 °C in January),
+Marathon FL (8 °C in March), Molokai HI (1 °C in April) and Webster NOLF MD (-46 °C in October), each more than 15 °C
+away from ERA5 at the station, and St Simons Island GA (a spike to 37 °C in January), whose RMY took that hour. No
+station kept here has an hour more than 15 °C from ERA5.
+
+| State | ASHRAE station (NOAA) | AMY years | Solar | Peak heat / cold year | File |
+|---|---|---|---|---|---|
+| Arizona | Winslow (723740-23194) | 2010-2024 (15 years) | NSRDB | 2020 / 2013 | `Winslow_AZ_RMY_2010-2024.epw` |
+| Michigan | Luce County Ap (726394-04874) | 2008-2024 (15 years) | NSRDB | 2023 / 2014 | `Newberry_MI_RMY_2008-2024.epw` |
+| Alabama | Evergreen (722276-53820) | 2010-2024 (15 years) | NSRDB | 2023 / 2010 | `Evergreen_AL_RMY_2010-2024.epw` |
+| New Mexico | Las Vegas (723677-23054) | 2010-2024 (15 years) | NSRDB | 2023 / 2011 | `Las_Vegas_NM_RMY_2010-2024.epw` |
+| North Dakota | Garrison (727677-94041) | 2010-2024 (15 years) | NSRDB | 2021 / 2019 | `Garrison_ND_RMY_2010-2024.epw` |
+| Wisconsin | Boscobel (726438-94994) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Boscobel_WI_RMY_2010-2024.epw` |
+| Michigan | Roscommon County Ap (726380-94814) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Houghton_Lake_MI_RMY_2010-2024.epw` |
+| Kansas | Concordia Blosser (724580-13984) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Concordia_KS_RMY_2010-2024.epw` |
+| Utah | Bryce Canyon (724756-23159) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `Bryce_Canyon_UT_RMY_2010-2024.epw` |
+| Mississippi | Greenville (747680-13939) | 2010-2024 (15 years) | NSRDB | 2011 / 2010 | `Greenville_MS_RMY_2010-2024.epw` |
+| Michigan | Munising (720198-54813) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Munising_MI_RMY_2010-2024.epw` |
+| North Dakota | Hettinger (727584-94038) | 2010-2024 (15 years) | NSRDB | 2021 / 2019 | `Hettinger_ND_RMY_2010-2024.epw` |
+| Colorado | Gunnison-Crested Butte (724677-93007) | 2010-2024 (15 years) | NSRDB | 2021 / 2019 | `Gunnison_CO_RMY_2010-2024.epw` |
+| Iowa | Audubon County Ap (725498-94998) | 2008-2024 (15 years) | NSRDB | 2020 / 2014 | `Audubon_IA_RMY_2008-2024.epw` |
+| Oklahoma | Ada (722044-53930) | 2006-2024 (15 years) | NSRDB | 2006 / 2011 | `Ada_OK_RMY_2006-2024.epw` |
+| Washington | Quillayute (727970-94240) | 2010-2024 (15 years) | NSRDB | 2016 / 2019 | `Forks_WA_RMY_2010-2024.epw` |
+| Michigan | Kingsford (727437-94893) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Iron_Mountain_MI_RMY_2010-2024.epw` |
+| Wyoming | Evanston (725775-04111) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `Evanston_WY_RMY_2010-2024.epw` |
+| Minnesota | Southwest Minnesota (726559-94976) | 2008-2023 (15 years) | NSRDB | 2021 / 2019 | `Marshall_MN_RMY_2008-2023.epw` |
+| Montana | Dawson Community Ap (726676-24087) | 2008-2024 (15 years) | NSRDB | 2012 / 2019 | `Glendive_MT_RMY_2008-2024.epw` |
+| Minnesota | Waskish (727486-04983) | 2007-2021 (15 years) | NSRDB | 2021 / 2014 | `Waskish_MN_RMY_2007-2021.epw` |
+| Montana | Glasgow (727680-94008) | 2010-2024 (15 years) | NSRDB | 2021 / 2019 | `Glasgow_MT_RMY_2010-2024.epw` |
+| Utah | Milford (724750-23176) | 2008-2022 (15 years) | NSRDB | 2020 / 2013 | `Milford_UT_RMY_2008-2022.epw` |
+| Texas | Jasper County Ap (720296-53945) | 2009-2023 (15 years) | NSRDB | 2011 / 2022 | `Jasper_TX_RMY_2009-2023.epw` |
+| Montana | Dillon (727700-24138) | 2010-2024 (15 years) | NSRDB | 2015 / 2019 | `Dillon_MT_RMY_2010-2024.epw` |
+| South Carolina | Georgetown (747918-00391) | 2010-2024 (13 years) | NSRDB | 2015 / 2010 | `Georgetown_SC_RMY_2010-2024.epw` |
+| New Mexico | Clines Corners (722677-03027) | 2010-2024 (15 years) | NSRDB | 2023 / 2011 | `Clines_Corners_NM_RMY_2010-2024.epw` |
+| Colorado | San Luis Valley (724620-23061) | 2009-2024 (15 years) | NSRDB | 2023 / 2013 | `Alamosa_CO_RMY_2009-2024.epw` |
+| Iowa | Decorah (725476-04916) | 2006-2024 (13 years) | NSRDB | 2011 / 2008 | `Decorah_IA_RMY_2006-2024.epw` |
+| Texas | Curtis Field (723628-93942) | 2006-2024 (14 years) | NSRDB | 2011 / 2014 | `Brady_TX_RMY_2006-2024.epw` |
+| Minnesota | Roseau (727477-04970) | 2006-2024 (15 years) | NSRDB | 2006 / 2014 | `Roseau_MN_RMY_2006-2024.epw` |
+| New York | Chautauqua County Ap (725235-04720) | 2006-2023 (15 years) | NSRDB | 2012 / 2014 | `Jamestown_NY_RMY_2006-2023.epw` |
+| Texas | Fort Stockton (722618-23091) | 2010-2024 (15 years) | NSRDB | 2023 / 2011 | `Fort_Stockton_TX_RMY_2010-2024.epw` |
+| Colorado | Wilkerson Pass (726396-00422) | 2006-2024 (10 years) | NSRDB | 2007 / 2007 | `Wilkerson_Pass_CO_RMY_2006-2024.epw` |
+| Oregon | Astoria (727910-94224) | 2009-2023 (15 years) | NSRDB | 2015 / 2013 | `Astoria_OR_RMY_2009-2023.epw` |
+| Minnesota | Thief River Falls (727555-94956) | 2008-2024 (15 years) | NSRDB | 2021 / 2022 | `Thief_River_Falls_MN_RMY_2008-2024.epw` |
+| Wisconsin | Burnett County Ap (722183-04972) | 2009-2024 (15 years) | NSRDB | 2021 / 2014 | `Siren_WI_RMY_2009-2024.epw` |
+| Minnesota | Bigfork (727468-04928) | 2009-2024 (15 years) | NSRDB | 2021 / 2014 | `Bigfork_MN_RMY_2009-2024.epw` |
+| Texas | Jim Hogg County Ap (722338-12994) | 2006-2023 (15 years) | NSRDB | 2023 / 2022 | `Hebbronville_TX_RMY_2006-2023.epw` |
+| Minnesota | Alexandria (726557-14910) | 2010-2024 (15 years) | NSRDB | 2021 / 2014 | `Alexandria_MN_RMY_2010-2024.epw` |
+| Pennsylvania | Indiana County Ap (725175-64706) | 2008-2023 (15 years) | NSRDB | 2020 / 2015 | `Indiana_PA_RMY_2008-2023.epw` |
+| Texas | Kimble County Ap (747400-13973) | 2010-2024 (15 years) | NSRDB | 2023 / 2022 | `Junction_TX_RMY_2010-2024.epw` |
+| Texas | Llano (720110-53983) | 2006-2024 (15 years) | NSRDB | 2011 / 2022 | `Llano_TX_RMY_2006-2024.epw` |
+| Nevada | Fallon Nas (724885-93102) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `Fallon_NAS_NV_RMY_2010-2024.epw` |
+| Texas | Perryton Ochiltree County Ap (720315-03045) | 2009-2023 (15 years) | NSRDB | 2011 / 2022 | `Perryton_TX_RMY_2009-2023.epw` |
+| South Carolina | Greenwood County Ap (723124-53874) | 2010-2024 (15 years) | NSRDB | 2016 / 2010 | `Greenwood_SC_RMY_2010-2024.epw` |
+| Maine | Millinocket (726196-14610) | 2010-2024 (15 years) | NSRDB | 2020 / 2015 | `Millinocket_ME_RMY_2010-2024.epw` |
+| Mississippi | University-Oxford (720541-53806) | 2009-2023 (11 years) | NSRDB | 2011 / 2014 | `Oxford_MS_RMY_2009-2023.epw` |
+| South Dakota | Watertown (726546-14946) | 2010-2024 (15 years) | NSRDB | 2021 / 2014 | `Watertown_SD_RMY_2010-2024.epw` |
 
 ## Quality assurance
 
