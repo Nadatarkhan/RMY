@@ -1,8 +1,8 @@
-# Representative Meteorological Years (RMYs): 1179 cities
+# Representative Meteorological Years (RMYs): 1214 cities
 
 20 US cities, one per US climate zone (ASHRAE 169, 1A to 8), 20 international cities, 56 world
 capitals, 20 US state capitals, 100 more capitals and major cities, 100 more US major cities, 184
-more US cities and 679 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
+more US cities and 714 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
 years inserted (Tarkhan et al. 2025), built end to end from a NOAA station number with this
 repository's code:
 
@@ -1543,6 +1543,54 @@ morning), whose RMY took that hour. No station kept here has an hour more than 1
 | Michigan | Copper Harbor (725387-94899) | 2008-2023 (15 years) | NSRDB | 2010 / 2015 | `Copper_Harbor_MI_RMY_2008-2023.epw` |
 | Colorado | Craig-Moffat (725700-24046) | 2008-2023 (15 years) | NSRDB | 2018 / 2013 | `Craig_CO_RMY_2008-2023.epw` |
 | Texas | Sonora (747335-03059) | 2007-2023 (12 years) | NSRDB | 2023 / 2011 | `Sonora_TX_RMY_2007-2023.epw` |
+
+## ASHRAE design-condition stations, batch 14 (35)
+
+The next 40 stations of the same ranking, built the same way and named after the town each station serves, which take
+the count of US RMYs at stations with ASHRAE design conditions past 1,000. Lowcountry Regional (Walterboro SC) and
+Blakely GA had fewer than 10 complete years and were not built. 3 were left out for sensor failures in NOAA's records:
+Marianna FL (-34 °C in May), Chandler OK (-37 °C in August) and Graham TX (56 °C in September), each more than 15 °C
+away from ERA5 at the station. No station kept here has an hour more than 15 °C from ERA5. The Mammoth Yosemite station
+takes the name `Mammoth_Lakes_CA`; the RMY of Bishop Airport (Eastern Sierra, batch 10), which had that name, is now
+`Bishop_CA`.
+
+| State | ASHRAE station (NOAA) | AMY years | Solar | Peak heat / cold year | File |
+|---|---|---|---|---|---|
+| West Virginia | Elkins Randolph County Ap (724170-13729) | 2009-2024 (15 years) | NSRDB | 2024 / 2015 | `Elkins_WV_RMY_2009-2024.epw` |
+| Nebraska | Tekamah (725527-94978) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Tekamah_NE_RMY_2010-2024.epw` |
+| Vermont | Barre Knapp (726145-94705) | 2010-2024 (15 years) | NSRDB | 2010 / 2015 | `Barre_VT_RMY_2010-2024.epw` |
+| Virginia | Mecklenburg-Brunswick (724118-93797) | 2008-2024 (15 years) | NSRDB | 2010 / 2015 | `South_Hill_VA_RMY_2008-2024.epw` |
+| Nebraska | Ainsworth (725556-94975) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Ainsworth_NE_RMY_2010-2024.epw` |
+| Georgia | Thomson (720289-63836) | 2006-2023 (15 years) | NSRDB | 2015 / 2010 | `Thomson_GA_RMY_2006-2023.epw` |
+| Maryland | Cambridge Dorchester (722218-00356) | 2007-2024 (11 years) | NSRDB | 2010 / 2014 | `Cambridge_MD_RMY_2007-2024.epw` |
+| Minnesota | Grand Rapids (727458-94919) | 2009-2024 (15 years) | NSRDB | 2021 / 2014 | `Grand_Rapids_MN_RMY_2009-2024.epw` |
+| Michigan | Gratiot (725405-54816) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Alma_MI_RMY_2010-2024.epw` |
+| Texas | Cox Field (722587-93955) | 2006-2023 (15 years) | NSRDB | 2011 / 2011 | `Paris_TX_RMY_2006-2023.epw` |
+| Alabama | Greenville (720362-63874) | 2007-2024 (14 years) | NSRDB | 2019 / 2014 | `Greenville_AL_RMY_2007-2024.epw` |
+| Minnesota | Hutchinson (726569-04933) | 2010-2024 (15 years) | NSRDB | 2021 / 2014 | `Hutchinson_MN_RMY_2010-2024.epw` |
+| Indiana | Huntingburg (724365-53896) | 2008-2024 (15 years) | NSRDB | 2010 / 2010 | `Huntingburg_IN_RMY_2008-2024.epw` |
+| South Carolina | Cheraw (720605-00197) | 2009-2024 (11 years) | NSRDB | 2024 / 2010 | `Cheraw_SC_RMY_2009-2024.epw` |
+| Missouri | Ft Leonard Wood (724457-03938) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Fort_Leonard_Wood_MO_RMY_2010-2024.epw` |
+| South Carolina | Williamsburg (720604-00196) | 2009-2024 (15 years) | NSRDB | 2015 / 2018 | `Kingstree_SC_RMY_2009-2024.epw` |
+| Wisconsin | Tomahawk (722332-54953) | 2008-2023 (15 years) | NSRDB | 2021 / 2014 | `Tomahawk_WI_RMY_2008-2023.epw` |
+| Florida | Okeechobee County Ap (722261-00360) | 2008-2023 (11 years) | NSRDB | 2008 / 2010 | `Okeechobee_FL_RMY_2008-2023.epw` |
+| Minnesota | Pipestone (726566-04965) | 2006-2018 (12 years) | NSRDB | 2012 / 2014 | `Pipestone_MN_RMY_2006-2018.epw` |
+| Mississippi | Tunica (722364-23903) | 2005-2024 (15 years) | NSRDB | 2010 / 2014 | `Tunica_MS_RMY_2005-2024.epw` |
+| Alabama | Posey Field (720413-00138) | 2009-2024 (13 years) | NSRDB | 2010 / 2010 | `Haleyville_AL_RMY_2009-2024.epw` |
+| Vermont | Rutland Southern Vermont (725165-94737) | 2007-2023 (15 years) | NSRDB | 2018 / 2014 | `Rutland_VT_RMY_2007-2023.epw` |
+| Texas | Winkler County Ap (722656-23040) | 2007-2024 (15 years) | NSRDB | 2011 / 2011 | `Kermit_TX_RMY_2007-2024.epw` |
+| Maine | Hancock County Bar Harbor Ap (726077-14616) | 2009-2024 (15 years) | NSRDB | 2013 / 2015 | `Bar_Harbor_ME_RMY_2009-2024.epw` |
+| Kansas | Goodland (724650-23065) | 2009-2024 (15 years) | NSRDB | 2012 / 2014 | `Goodland_KS_RMY_2009-2024.epw` |
+| Kentucky | Stuart Powell Field (720448-00144) | 2009-2024 (12 years) | NSRDB | 2024 / 2014 | `Danville_KY_RMY_2009-2024.epw` |
+| Minnesota | Redwood Falls (726556-14992) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Redwood_Falls_MN_RMY_2010-2024.epw` |
+| South Carolina | Barnwell (720602-00194) | 2010-2024 (12 years) | NSRDB | 2015 / 2010 | `Barnwell_SC_RMY_2010-2024.epw` |
+| Wisconsin | Taylor County Ap (726417-54911) | 2010-2024 (15 years) | NSRDB | 2011 / 2014 | `Medford_WI_RMY_2010-2024.epw` |
+| California | Mammoth Yosemite (723894-03181) | 2009-2024 (15 years) | NSRDB | 2024 / 2023 | `Mammoth_Lakes_CA_RMY_2009-2024.epw` |
+| Wisconsin | Rusk County Ap (723758-54928) | 2010-2022 (12 years) | NSRDB | 2021 / 2014 | `Ladysmith_WI_RMY_2010-2022.epw` |
+| Michigan | Wexford County Ap (726384-14817) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Cadillac_MI_RMY_2010-2024.epw` |
+| Minnesota | Staples (727514-54910) | 2010-2024 (15 years) | NSRDB | 2021 / 2014 | `Staples_MN_RMY_2010-2024.epw` |
+| Michigan | Tuscola Area Ap (722007-54828) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Caro_MI_RMY_2010-2024.epw` |
+| Oklahoma | Grove (722092-53941) | 2006-2024 (13 years) | NSRDB | 2011 / 2011 | `Grove_OK_RMY_2006-2024.epw` |
 
 ## ASHRAE design conditions (US)
 
