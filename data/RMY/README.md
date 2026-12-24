@@ -1,8 +1,8 @@
-# Representative Meteorological Years (RMYs): 1093 cities
+# Representative Meteorological Years (RMYs): 1179 cities
 
 20 US cities, one per US climate zone (ASHRAE 169, 1A to 8), 20 international cities, 56 world
 capitals, 20 US state capitals, 100 more capitals and major cities, 100 more US major cities, 184
-more US cities and 593 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
+more US cities and 679 US stations with ASHRAE design conditions. Each is the city's ISO 15927-4 TMY with the heat waves and cold spells of its peak
 years inserted (Tarkhan et al. 2025), built end to end from a NOAA station number with this
 repository's code:
 
@@ -1443,6 +1443,106 @@ station kept here has an hour more than 15 °C from ERA5.
 | Maine | Millinocket (726196-14610) | 2010-2024 (15 years) | NSRDB | 2020 / 2015 | `Millinocket_ME_RMY_2010-2024.epw` |
 | Mississippi | University-Oxford (720541-53806) | 2009-2023 (11 years) | NSRDB | 2011 / 2014 | `Oxford_MS_RMY_2009-2023.epw` |
 | South Dakota | Watertown (726546-14946) | 2010-2024 (15 years) | NSRDB | 2021 / 2014 | `Watertown_SD_RMY_2010-2024.epw` |
+
+## ASHRAE design-condition stations, batch 13 (86)
+
+The next 100 stations of the same ranking, built the same way and named after the town each station serves, mostly in
+the Great Plains, the upper Midwest and the Mountain West. Hereford TX and North Bend WA had fewer than 10 complete
+years and were not built. 12 were left out for sensor failures in NOAA's records: South Lafourche LA (-35 °C in
+September), Clinton AR (42 °C on December 25), Oscoda-Wurtsmith MI (-25 °C in July), Detroit Lakes MN (38 °C at 1 am in
+July), Custer SD (-46 °C on December 31), Illinois Valley IL (58 °C in January), Newport OR (-37 °C in September), Dare
+County NC (-29 °C in April), Kimball NE (-13 °C in July), Allen Parish LA (56 °C in December) and Alva OK (-36 °C in
+November), each more than 15 °C away from ERA5 at the station, and Stuttgart AR (a spike to 21 °C on a November
+morning), whose RMY took that hour. No station kept here has an hour more than 15 °C from ERA5.
+
+| State | ASHRAE station (NOAA) | AMY years | Solar | Peak heat / cold year | File |
+|---|---|---|---|---|---|
+| Colorado | La Junta (724635-23067) | 2010-2024 (15 years) | NSRDB | 2012 / 2011 | `La_Junta_CO_RMY_2010-2024.epw` |
+| Colorado | Cortez (724767-93069) | 2010-2024 (15 years) | NSRDB | 2020 / 2013 | `Cortez_CO_RMY_2010-2024.epw` |
+| Arizona | Bisbee Douglas (722720-93026) | 2011-2024 (11 years) | NSRDB | 2023 / 2011 | `Douglas_AZ_RMY_2011-2024.epw` |
+| Maryland | Greater Cumberland (720355-03732) | 2007-2024 (14 years) | NSRDB | 2024 / 2022 | `Cumberland_MD_RMY_2007-2024.epw` |
+| Georgia | Heart Of Georgia (720962-00337) | 2012-2024 (12 years) | NSRDB | 2016 / 2022 | `Eastman_GA_RMY_2012-2024.epw` |
+| Oregon | Roseburg (726904-24231) | 2010-2024 (15 years) | NSRDB | 2015 / 2013 | `Roseburg_OR_RMY_2010-2024.epw` |
+| Idaho | Lemhi County Ap (726865-24196) | 2007-2024 (10 years) | NSRDB | 2024 / 2022 | `Salmon_ID_RMY_2007-2024.epw` |
+| Michigan | Drummond Island (720375-54844) | 2010-2024 (15 years) | NSRDB | 2024 / 2014 | `Drummond_Island_MI_RMY_2010-2024.epw` |
+| New Hampshire | Lebanon (726116-94765) | 2010-2024 (15 years) | NSRDB | 2022 / 2015 | `Lebanon_NH_RMY_2010-2024.epw` |
+| Minnesota | Silver Bay (727556-04905) | 2006-2020 (13 years) | NSRDB | 2006 / 2014 | `Silver_Bay_MN_RMY_2006-2020.epw` |
+| Texas | Palestine (720314-93983) | 2008-2023 (15 years) | NSRDB | 2011 / 2022 | `Palestine_TX_RMY_2008-2023.epw` |
+| Ohio | Albany (720397-00131) | 2009-2024 (15 years) | NSRDB | 2010 / 2014 | `Athens_OH_RMY_2009-2024.epw` |
+| Minnesota | Crane Lake Scotts Spb (727473-94977) | 2007-2024 (15 years) | NSRDB | 2013 / 2014 | `Crane_Lake_MN_RMY_2007-2024.epw` |
+| Colorado | Leadville Lake County Ap (724673-93009) | 2010-2024 (15 years) | NSRDB | 2023 / 2013 | `Leadville_CO_RMY_2010-2024.epw` |
+| South Dakota | Mitchell (726545-94950) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Mitchell_SD_RMY_2010-2024.epw` |
+| Nebraska | Searle Field (725621-94063) | 2009-2024 (15 years) | NSRDB | 2012 / 2014 | `Ogallala_NE_RMY_2009-2024.epw` |
+| Idaho | Stanley Ranger Station (726824-04112) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `Stanley_ID_RMY_2010-2024.epw` |
+| Nebraska | Alliance (725635-24044) | 2008-2024 (15 years) | NSRDB | 2012 / 2022 | `Alliance_NE_RMY_2008-2024.epw` |
+| Virginia | Farmville (724017-03707) | 2006-2023 (15 years) | NSRDB | 2010 / 2022 | `Farmville_VA_RMY_2006-2023.epw` |
+| Nebraska | Nebraska City (725541-04993) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Nebraska_City_NE_RMY_2010-2024.epw` |
+| Minnesota | Park Rapids (727453-94967) | 2010-2024 (15 years) | NSRDB | 2021 / 2014 | `Park_Rapids_MN_RMY_2010-2024.epw` |
+| Minnesota | Mcgregor (720258-04997) | 2010-2024 (15 years) | NSRDB | 2021 / 2014 | `McGregor_MN_RMY_2010-2024.epw` |
+| Nebraska | Hebron (722124-04998) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Hebron_NE_RMY_2010-2024.epw` |
+| New Hampshire | Berlin (726160-94700) | 2010-2024 (15 years) | NSRDB | 2020 / 2015 | `Berlin_NH_RMY_2010-2024.epw` |
+| Texas | Zapata County Ap (720584-00181) | 2009-2023 (12 years) | NSRDB | 2023 / 2011 | `Zapata_TX_RMY_2009-2023.epw` |
+| California | Campo (747186-03164) | 2007-2019 (12 years) | NSRDB | 2016 / 2007 | `Campo_CA_RMY_2007-2019.epw` |
+| New York | Adirondack (726228-94740) | 2010-2024 (15 years) | NSRDB | 2018 / 2014 | `Saranac_Lake_NY_RMY_2010-2024.epw` |
+| California | Columbia (720615-00206) | 2010-2024 (12 years) | NSRDB | 2021 / 2013 | `Columbia_CA_RMY_2010-2024.epw` |
+| Minnesota | Longville (727497-04984) | 2008-2023 (15 years) | NSRDB | 2021 / 2014 | `Longville_MN_RMY_2008-2023.epw` |
+| Alabama | Weedon Field (720363-63872) | 2009-2024 (13 years) | NSRDB | 2011 / 2010 | `Eufaula_AL_RMY_2009-2024.epw` |
+| Nebraska | Lexington (725624-14994) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Lexington_NE_RMY_2010-2024.epw` |
+| Missouri | Brumley Fine (724459-53931) | 2006-2020 (10 years) | NSRDB | 2012 / 2014 | `Lake_Ozark_MO_RMY_2006-2020.epw` |
+| Idaho | Mountain Home Afb (726815-24106) | 2009-2024 (15 years) | NSRDB | 2024 / 2013 | `Mountain_Home_ID_RMY_2009-2024.epw` |
+| North Carolina | Northeastern (723074-03703) | 2008-2024 (15 years) | NSRDB | 2010 / 2010 | `Edenton_NC_RMY_2008-2024.epw` |
+| Arizona | St Johns (723754-93027) | 2007-2021 (15 years) | NSRDB | 2020 / 2011 | `St_Johns_AZ_RMY_2007-2021.epw` |
+| Pennsylvania | Bradford (725266-04751) | 2010-2024 (15 years) | NSRDB | 2024 / 2014 | `Bradford_PA_RMY_2010-2024.epw` |
+| Minnesota | Baudette (727476-94961) | 2009-2024 (15 years) | NSRDB | 2022 / 2014 | `Baudette_MN_RMY_2009-2024.epw` |
+| Nebraska | Brenner Field (725533-94957) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Falls_City_NE_RMY_2010-2024.epw` |
+| Arkansas | Montcelo (720175-53919) | 2010-2024 (15 years) | NSRDB | 2011 / 2010 | `Monticello_AR_RMY_2010-2024.epw` |
+| Arkansas | Boone County Ap (723450-13971) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Harrison_AR_RMY_2010-2024.epw` |
+| Texas | Hemphill County Ap (722637-93046) | 2007-2024 (15 years) | NSRDB | 2022 / 2022 | `Canadian_TX_RMY_2007-2024.epw` |
+| Iowa | Chariton (725469-04913) | 2006-2024 (12 years) | NSRDB | 2012 / 2014 | `Chariton_IA_RMY_2006-2024.epw` |
+| Idaho | Sandpoint (720322-04129) | 2010-2024 (15 years) | NSRDB | 2021 / 2017 | `Sandpoint_ID_RMY_2010-2024.epw` |
+| Wyoming | Greybull (726667-24048) | 2009-2024 (15 years) | NSRDB | 2021 / 2017 | `Greybull_WY_RMY_2009-2024.epw` |
+| Maine | Knox County Regional (726079-94601) | 2007-2024 (15 years) | NSRDB | 2013 / 2015 | `Rockland_ME_RMY_2007-2024.epw` |
+| New York | Sullivan County Ap (725145-54746) | 2007-2022 (11 years) | NSRDB | 2019 / 2015 | `Monticello_NY_RMY_2007-2022.epw` |
+| Texas | Giddings Lee County Ap (722113-53979) | 2009-2023 (15 years) | NSRDB | 2023 / 2022 | `Giddings_TX_RMY_2009-2023.epw` |
+| Colorado | Telluride (724627-03011) | 2008-2024 (15 years) | NSRDB | 2020 / 2013 | `Telluride_CO_RMY_2008-2024.epw` |
+| Michigan | Beaver Island (722186-04892) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Beaver_Island_MI_RMY_2010-2024.epw` |
+| Michigan | Gaylord (725407-04854) | 2010-2024 (15 years) | NSRDB | 2018 / 2014 | `Gaylord_MI_RMY_2010-2024.epw` |
+| Georgia | Thomaston (747806-63809) | 2007-2023 (15 years) | NSRDB | 2011 / 2010 | `Thomaston_GA_RMY_2007-2023.epw` |
+| Texas | Mt Pleasant (720311-53962) | 2008-2023 (15 years) | NSRDB | 2011 / 2022 | `Mount_Pleasant_TX_RMY_2008-2023.epw` |
+| Iowa | Spencer (726500-14972) | 2010-2024 (15 years) | NSRDB | 2012 / 2010 | `Spencer_IA_RMY_2010-2024.epw` |
+| Alabama | Troy (722267-03878) | 2010-2024 (15 years) | NSRDB | 2023 / 2010 | `Troy_AL_RMY_2010-2024.epw` |
+| Illinois | Harrisburg-Raleigh (744652-53897) | 2007-2021 (15 years) | NSRDB | 2012 / 2014 | `Harrisburg_IL_RMY_2007-2021.epw` |
+| Kentucky | London-Corbin (724243-03849) | 2010-2024 (15 years) | NSRDB | 2012 / 2010 | `London_KY_RMY_2010-2024.epw` |
+| Colorado | Durango-La Plata County Ap (724625-93005) | 2010-2024 (15 years) | NSRDB | 2023 / 2013 | `Durango_CO_RMY_2010-2024.epw` |
+| Minnesota | Fosston (727505-04929) | 2006-2020 (14 years) | NSRDB | 2006 / 2014 | `Fosston_MN_RMY_2006-2020.epw` |
+| Nebraska | Ord Sharp (725524-94958) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Ord_NE_RMY_2010-2024.epw` |
+| Louisiana | Hammond (722312-03908) | 2007-2024 (14 years) | NSRDB | 2011 / 2010 | `Hammond_LA_RMY_2007-2024.epw` |
+| Iowa | Iowa Falls (722331-54941) | 2009-2024 (13 years) | NSRDB | 2012 / 2014 | `Iowa_Falls_IA_RMY_2009-2024.epw` |
+| Wisconsin | Ashland Jfk (726419-94929) | 2010-2024 (15 years) | NSRDB | 2021 / 2014 | `Ashland_WI_RMY_2010-2024.epw` |
+| Alabama | South Alabama (722275-53843) | 2010-2024 (15 years) | NSRDB | 2015 / 2010 | `Andalusia_AL_RMY_2010-2024.epw` |
+| Nebraska | Columbus (725565-94951) | 2006-2024 (15 years) | NSRDB | 2012 / 2007 | `Columbus_NE_RMY_2006-2024.epw` |
+| South Dakota | Sisseton (726519-94993) | 2010-2024 (15 years) | NSRDB | 2021 / 2019 | `Sisseton_SD_RMY_2010-2024.epw` |
+| Colorado | Trinidad Stokes (724645-23070) | 2009-2024 (15 years) | NSRDB | 2012 / 2011 | `Trinidad_CO_RMY_2009-2024.epw` |
+| South Dakota | Winner (726518-94990) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Winner_SD_RMY_2010-2024.epw` |
+| Colorado | Rifle Garfield County Ap (725717-03016) | 2010-2024 (15 years) | NSRDB | 2020 / 2013 | `Rifle_CO_RMY_2010-2024.epw` |
+| Iowa | Algona (725457-04904) | 2006-2024 (13 years) | NSRDB | 2012 / 2014 | `Algona_IA_RMY_2006-2024.epw` |
+| Wisconsin | Rice Lake (726467-54909) | 2009-2024 (15 years) | NSRDB | 2021 / 2014 | `Rice_Lake_WI_RMY_2009-2024.epw` |
+| Oregon | Tillamook (720202-00118) | 2008-2024 (12 years) | NSRDB | 2016 / 2009 | `Tillamook_OR_RMY_2008-2024.epw` |
+| Iowa | Northeast Iowa (725463-14966) | 2006-2024 (15 years) | NSRDB | 2011 / 2014 | `Charles_City_IA_RMY_2006-2024.epw` |
+| Nebraska | Albion (723441-54921) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Albion_NE_RMY_2010-2024.epw` |
+| Georgia | Moultrie (722147-53817) | 2008-2024 (15 years) | NSRDB | 2010 / 2010 | `Moultrie_GA_RMY_2008-2024.epw` |
+| Iowa | Creston (725474-04915) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Creston_IA_RMY_2010-2024.epw` |
+| Nebraska | York (725512-14989) | 2006-2024 (15 years) | NSRDB | 2012 / 2009 | `York_NE_RMY_2006-2024.epw` |
+| Arizona | Kingman (723700-93167) | 2010-2024 (15 years) | NSRDB | 2020 / 2013 | `Kingman_AZ_RMY_2010-2024.epw` |
+| Texas | Hondo (722533-12962) | 2010-2024 (15 years) | NSRDB | 2023 / 2022 | `Hondo_TX_RMY_2010-2024.epw` |
+| Virginia | Lonesome Pine (724117-63802) | 2010-2024 (15 years) | NSRDB | 2012 / 2010 | `Wise_VA_RMY_2010-2024.epw` |
+| Iowa | Grinnell (725292-14976) | 2008-2024 (15 years) | NSRDB | 2012 / 2014 | `Grinnell_IA_RMY_2008-2024.epw` |
+| Montana | Mission Field (726798-24150) | 2009-2024 (15 years) | NSRDB | 2012 / 2019 | `Livingston_MT_RMY_2009-2024.epw` |
+| Michigan | Schoolcraft County Ap (725408-04881) | 2010-2024 (15 years) | NSRDB | 2012 / 2014 | `Manistique_MI_RMY_2010-2024.epw` |
+| New York | Dansville (724988-94704) | 2010-2024 (15 years) | NSRDB | 2016 / 2015 | `Dansville_NY_RMY_2010-2024.epw` |
+| Michigan | Copper Harbor (725387-94899) | 2008-2023 (15 years) | NSRDB | 2010 / 2015 | `Copper_Harbor_MI_RMY_2008-2023.epw` |
+| Colorado | Craig-Moffat (725700-24046) | 2008-2023 (15 years) | NSRDB | 2018 / 2013 | `Craig_CO_RMY_2008-2023.epw` |
+| Texas | Sonora (747335-03059) | 2007-2023 (12 years) | NSRDB | 2023 / 2011 | `Sonora_TX_RMY_2007-2023.epw` |
 
 ## Quality assurance
 
