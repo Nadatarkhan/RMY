@@ -1296,7 +1296,7 @@ here has an hour more than 15 °C from ERA5.
 | Minnesota | International Falls (727470-14918) | 2009-2024 (15 years) | NSRDB | 2021 / 2014 | `International_Falls_MN_RMY_2009-2024.epw` |
 | Wyoming | Rawlins (726690-24057) | 2011-2024 (13 years) | NSRDB | 2021 / 2013 | `Rawlins_WY_RMY_2011-2024.epw` |
 | Colorado | Lamar (724636-03013) | 2010-2024 (15 years) | NSRDB | 2012 / 2011 | `Lamar_CO_RMY_2010-2024.epw` |
-| California | Eastern Sierra (724800-23157) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `Mammoth_Lakes_CA_RMY_2010-2024.epw` |
+| California | Eastern Sierra (724800-23157) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `Bishop_CA_RMY_2010-2024.epw` |
 | South Dakota | Pine Ridge (726517-94039) | 2008-2024 (15 years) | NSRDB | 2012 / 2014 | `Pine_Ridge_SD_RMY_2008-2024.epw` |
 | Utah | Vernal (725705-94030) | 2010-2024 (15 years) | NSRDB | 2021 / 2013 | `Vernal_UT_RMY_2010-2024.epw` |
 | Idaho | Lowell (725784-04109) | 2009-2024 (15 years) | NSRDB | 2015 / 2009 | `Lowell_ID_RMY_2009-2024.epw` |
@@ -1543,6 +1543,16 @@ morning), whose RMY took that hour. No station kept here has an hour more than 1
 | Michigan | Copper Harbor (725387-94899) | 2008-2023 (15 years) | NSRDB | 2010 / 2015 | `Copper_Harbor_MI_RMY_2008-2023.epw` |
 | Colorado | Craig-Moffat (725700-24046) | 2008-2023 (15 years) | NSRDB | 2018 / 2013 | `Craig_CO_RMY_2008-2023.epw` |
 | Texas | Sonora (747335-03059) | 2007-2023 (12 years) | NSRDB | 2023 / 2011 | `Sonora_TX_RMY_2007-2023.epw` |
+
+## ASHRAE design conditions (US)
+
+[`ashrae_design_conditions_us.csv`](ashrae_design_conditions_us.csv) gives the ASHRAE Handbook design conditions of every
+US RMY's station: heating, humidification, cooling, evaporation, dehumidification and enthalpy design values and the
+extreme annual dry- and wet-bulb temperatures with their 5- to 50-year return values, plus the EPW `DESIGN CONDITIONS`
+line. They come from the station's TMYx file on Climate.OneBuilding.org (2025 ASHRAE Handbook, one station 2021). Where
+OneBuilding lists the airport under another NOAA number, the column `same_station` is False and `ashrae_station` names
+the station used, all at the same airport. The RMYs' own `DESIGN CONDITIONS` lines are left as they were: calculated from
+their AMYs with the ASHRAE method.
 
 ## Quality assurance
 
