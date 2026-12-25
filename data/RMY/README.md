@@ -1609,6 +1609,12 @@ Every city's AMYs, TMY, RMY and FRMY pass about 85 checks; see [`../QA.md`](../Q
 
 ## Updates
 
+**Ventura sensor fault removed (December 2026).** The coldest hour of the Ventura CA RMY was -17.2 °C, from a NOAA
+block on the night of 3-4 September 2018 at Point Mugu in which dry bulb and dew point were both reported as -17.2 °C
+for 5 hours. It sat just after a gap in the record, so the spike filter, which needs a valid hour on each side, missed
+it. Those hours are now interpolated in the 2018 AMY (dew point, relative humidity and infrared recomputed), and the TMY
+and RMY were rebuilt. Only September changed (149 hours). The RMY's coldest hour is now 0.6 °C.
+
 **Heat-wave severity at cool stations (December 2026).** Severity is the cumulative excess of heat-wave Tmax above the
 'temperature' threshold, 30 °C or the station's 90th-percentile daily Tmax where that is higher. At stations where no
 heat wave in any AMY year averages above 30 °C, every year scored zero and the peak heat year defaulted to the first AMY
